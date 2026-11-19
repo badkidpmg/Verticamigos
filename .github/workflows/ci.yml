@@ -35,26 +35,20 @@ jobs:
           echo "$HOME/go/bin" >> "$GITHUB_PATH"
 
       - name: Export Modrinth pack
-        run: |
-          # Solo exportamos si tenemos el token de CurseForge o si no hay mods de CF
-          packwiz mr export -o "$RUNNER_TEMP/modpack.mrpack"
+        run: packwiz mr export -o "$RUNNER_TEMP/modpack.mrpack"
 
       - name: Unpack and Collect Jars
         run: |
           python - <<'PY'
-          import zipfile
-          import json
-          import shutil
-          import urllib.request
+          import json, shutil, urllib.request, zipfile
           from pathlib import Path
 
           temp = Path("${{ runner.temp }}")
-          mrpack = temp / "modpack.mrpack"
           unpacked = temp / "modpack-unpacked"
           collected = temp / "collected-mods"
           collected.mkdir(parents=True, exist_ok=True)
 
-          with zipfile.ZipFile(mrpack) as zf:
+          with zipfile.ZipFile(temp / "modpack.mrpack") as zf:
               zf.extractall(unpacked)
 
           for folder in ("overrides", "client-overrides", "server-overrides"):
@@ -63,101 +57,144 @@ jobs:
                   for jar in mods_dir.glob("*.jar"):
                       shutil.copy2(jar, collected / jar.name)
 
-          index_path = unpacked / "modrinth.index.json"
-          data = json.loads(index_path.read_text(encoding="utf-8"))
-          for file_entry in data.get("files", []):
-              path = file_entry.get("path", "")
+          data = json.loads((unpacked / "modrinth.index.json").read_text(encoding="utf-8"))
+          for entry in data.get("files", []):
+              path = entry.get("path", "")
               if path.startswith("mods/"):
-                  destination = collected / Path(path).name
-                  if not destination.exists():
+                  dest = collected / Path(path).name
+                  if not dest.exists():
                       print(f"Downloading {path}...")
-                      urllib.request.urlretrieve(file_entry["downloads"][0], destination)
+                      urllib.request.urlretrieve(entry["downloads"][0], dest)
           PY
 
       - name: Dependency Check
         run: |
           python - <<'PY'
-          import io
-          import json
-          import re
-          import sys
-          import tomllib
-          import zipfile
+          import io, json, operator, re, sys, tomllib, zipfile
           from pathlib import Path
 
           jars_dir = Path("${{ runner.temp }}") / "collected-mods"
-          pack_toml = Path("pack.toml")
-
-          # Solo APIs internas del loader y módulos integrados de Fabric API
-          ignore_list = {
-              "java", "fabric", "forge", "neoforge", "quilt_loader",
-              "mixinextras"
-          }
-          ignore_prefixes = ["fabric-", "quilt-", "canvas-"]
+          ignore_list = {"java", "fabric", "forge", "neoforge", "quilt_loader", "mixinextras"}
+          ignore_prefixes = ("fabric-", "quilt-", "canvas-")
+          ops = ((">=", operator.ge), ("<=", operator.le), (">", operator.gt), ("<", operator.lt), ("==", operator.eq), ("=", operator.eq))
 
           provided_versions = {}
           required = {}
 
           def add_provided(mod_id, version):
-              if not mod_id:
-                  return
-              mod_id = mod_id.lower()
-              provided_versions.setdefault(mod_id, set())
-              if version:
-                  provided_versions[mod_id].add(str(version).strip())
+              if mod_id:
+                  s = provided_versions.setdefault(mod_id.lower(), set())
+                  if version:
+                      s.add(str(version).strip())
 
-          def _version_parts(version):
-              cleaned = str(version).strip().lower().lstrip("v")
-              cleaned = cleaned.split("+", 1)[0]
-              cleaned = cleaned.split("-", 1)[0]
-              segments = []
-              for part in cleaned.split("."):
-                  match = re.match(r"(\d+)", part)
-                  segments.append(int(match.group(1)) if match else 0)
-              return tuple(segments)
+          def _parts(v):
+              cleaned = str(v).strip().lower().lstrip("v").split("+", 1)[0].split("-", 1)[0]
+              return tuple(int(m.group(1)) if (m := re.match(r"(\d+)", p)) else 0 for p in cleaned.split("."))
 
-          def _cmp_versions(a, b):
-              aa = list(_version_parts(a))
-              bb = list(_version_parts(b))
-              max_len = max(len(aa), len(bb))
-              aa.extend([0] * (max_len - len(aa)))
-              bb.extend([0] * (max_len - len(bb)))
+          def _cmp(a, b):
+              aa, bb = list(_parts(a)), list(_parts(b))
+              n = max(len(aa), len(bb))
+              aa.extend([0] * (n - len(aa)))
+              bb.extend([0] * (n - len(bb)))
               return (aa > bb) - (aa < bb)
 
-          def _caret_upper(version):
-              parts = list(_version_parts(version)[:3])
-              parts.extend([0] * (3 - len(parts)))
-              if parts[0] != 0:
-                  return f"{parts[0] + 1}.0.0"
-              return "1.0.0"
+          def _caret_upper(v):
+              p = (list(_parts(v)) + [0, 0, 0])[:3]
+              return f"{p[0] + 1}.0.0" if p[0] != 0 else "1.0.0"
 
-          def _tilde_upper(version):
-              parts = list(_version_parts(version)[:3])
-              parts.extend([0] * (3 - len(parts)))
-              if len(str(version).strip().split(".")) <= 1:
-                  return f"{parts[0] + 1}.0.0"
-              return f"{parts[0]}.{parts[1] + 1}.0"
+          def _tilde_upper(v):
+              p = (list(_parts(v)) + [0, 0, 0])[:3]
+              return f"{p[0] + 1}.0.0" if len(str(v).strip().split(".")) <= 1 else f"{p[0]}.{p[1] + 1}.0"
 
-          def _match_token(version, token):
-              token = token.strip()
-              if not token or token == "*":
+          def _match_token(ver, tok):
+              tok = tok.strip()
+              if not tok or tok == "*":
                   return True
-              if token.endswith((".x", ".X", ".*")):
-                  prefix = token[:-2]
-                  return version == prefix or version.startswith(prefix + ".")
-              if token.startswith("^"):
-                  lower = token[1:].strip()
-                  return _cmp_versions(version, lower) >= 0 and _cmp_versions(version, _caret_upper(lower)) < 0
-              if token.startswith("~"):
-                  lower = token[1:].strip()
-                  return _cmp_versions(version, lower) >= 0 and _cmp_versions(version, _tilde_upper(lower)) < 0
+              if tok.endswith((".x", ".X", ".*")):
+                  pref = tok[:-2]
+                  return ver == pref or ver.startswith(pref + ".")
+              if tok.startswith("^"):
+                  lo = tok[1:].strip()
+                  return _cmp(ver, lo) >= 0 and _cmp(ver, _caret_upper(lo)) < 0
+              if tok.startswith("~"):
+                  lo = tok[1:].strip()
+                  return _cmp(ver, lo) >= 0 and _cmp(ver, _tilde_upper(lo)) < 0
+              for sym, fn in ops:
+                  if tok.startswith(sym):
+                      return fn(_cmp(ver, tok[len(sym):].strip()), 0)
+              return _cmp(ver, tok) == 0
 
-              for operator in (">=", "<=", ">", "<", "==", "="):
-                  if token.startswith(operator):
-                      target = token[len(operator):].strip()
-                      cmp_result = _cmp_versions(version, target)
-                      return {
-                          ">=": cmp_result >= 0,
-                          "<=": cmp_result <= 0,
-                          ">": cmp_result > 0,
-                          "<": cmp_result < 0,
+          def satisfies(ver, constraint):
+              if not constraint:
+                  return True
+              if isinstance(constraint, list):
+                  return any(satisfies(ver, c) for c in constraint)
+              c = str(constraint).strip()
+              if not c or c == "*":
+                  return True
+              for opt in c.split("||"):
+                  toks = [t for t in opt.replace(",", " ").split() if t]
+                  if not toks or all(_match_token(ver, t) for t in toks):
+                      return True
+              return False
+
+          def scan_jar(zf):
+              if "fabric.mod.json" in zf.namelist():
+                  data = json.loads(zf.read("fabric.mod.json").decode("utf-8", errors="ignore"), strict=False)
+                  mod_id = data.get("id", "").lower()
+                  ver = data.get("version")
+                  if mod_id:
+                      add_provided(mod_id, ver)
+                      for alias in data.get("provides", []):
+                          add_provided(str(alias).lower(), ver)
+                      deps = data.get("depends", {})
+                      if isinstance(deps, dict):
+                          for dep, req in deps.items():
+                              d = str(dep).lower()
+                              if not d.startswith(ignore_prefixes) and d not in ignore_list:
+                                  required.setdefault(mod_id, []).append((d, req))
+              for entry in zf.namelist():
+                  if entry.startswith("META-INF/jars/") and entry.endswith(".jar"):
+                      try:
+                          with zipfile.ZipFile(io.BytesIO(zf.read(entry))) as nested:
+                              scan_jar(nested)
+                      except Exception as err:
+                          print(f"Skipping nested jar {entry}: {err}")
+
+          versions = tomllib.loads(Path("pack.toml").read_text(encoding="utf-8")).get("versions", {})
+          add_provided("fabricloader", versions.get("fabric"))
+          add_provided("minecraft", versions.get("minecraft"))
+
+          print("--- Scanning Jars ---")
+          for jar in jars_dir.glob("*.jar"):
+              try:
+                  with zipfile.ZipFile(jar) as zf:
+                      scan_jar(zf)
+              except Exception as e:
+                  print(f"Skipping {jar.name}: {e}")
+
+          missing, mismatched = {}, {}
+          for mod, deps in required.items():
+              for dep_id, req in deps:
+                  cands = {dep_id, dep_id[:-7] if dep_id.endswith("-fabric") else f"{dep_id}-fabric"}
+                  found = {v for c in cands for v in provided_versions.get(c, ()) if v}
+                  if not found:
+                      missing.setdefault(mod, []).append(dep_id)
+                  elif req and not any(satisfies(v, req) for v in found):
+                      mismatched.setdefault(mod, []).append(f"{dep_id} (required '{req}', found {', '.join(sorted(found))})")
+
+          if missing:
+              print("\n❌ MISSING DEPENDENCIES FOUND:")
+              for mod, deps in sorted(missing.items()):
+                  print(f"  - {mod} requires: {', '.join(sorted(set(deps)))}")
+          if mismatched:
+              print("\n❌ VERSION MISMATCHES FOUND:")
+              for mod, deps in sorted(mismatched.items()):
+                  print(f"  - {mod}:")
+                  for d in sorted(set(deps)):
+                      print(f"      - {d}")
+          if missing or mismatched:
+              sys.exit(1)
+
+          print("\n✅ All dependencies and version constraints satisfied!")
+          PY
