@@ -1,0 +1,13 @@
+name = "Verticamigos"
+author = "badkidpmg"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "860823787e92a6db1a9668c0cb19abe1b92f9860635ba3f7319a305360b31548"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

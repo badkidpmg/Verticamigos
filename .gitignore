@@ -1,0 +1,4 @@
+*.mrpack
+.DS_Store
+thumbs.db
+index.toml.tmp

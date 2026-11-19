@@ -1,0 +1,21 @@
+[flavor_groups.rendimiento]
+name = "Perfil de Rendimiento y Gráficos"
+description = "Elige la versión del modpack que mejor se adapte a tu ordenador."
+side = "both"
+
+[[flavor_groups.rendimiento.choices]]
+id = "low_end"
+name = "Low End"
+description = "<b>Rendimiento Máximo</b>\nSin shaders ni físicas pesadas."
+
+[[flavor_groups.rendimiento.choices]]
+id = "high_end"
+name = "High End"
+description = "<b>Experiencia Completa</b>\nIncluye shaders, Distant Horizons y efectos visuales."
+
+# Asigna los mods opcionales usando el nombre exacto de su archivo .pw.toml (sin la extensión)
+[metafile.irisshaders]
+flavors = "high_end"
+
+[metafile.distanthorizons]
+flavors = "high_end"
