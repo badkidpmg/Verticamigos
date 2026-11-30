@@ -1,13 +1,33 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/aileron.pw.toml"
+hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
 
 [[files]]
+file = "mods/crouch-cushion.pw.toml"
+hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
+metafile = true
+
+[[files]]
 file = "mods/duchessentials.pw.toml"
 hash = "6ea2c50a5bfcf77985af8ad84cf8f29013338c0b95a5bbaf470e99d4daea9499"
+metafile = true
+
+[[files]]
+file = "mods/elytra-bounce.pw.toml"
+hash = "2ff038d51a665876878759d170c13d3226e9acb83380f1f1b77f154f9f479ea9"
+metafile = true
+
+[[files]]
+file = "mods/elytra-drag.pw.toml"
+hash = "811112bffd7ecb0647709b72d649408dd059a5baa6ad67a6234c595ded0489b4"
 metafile = true
 
 [[files]]
@@ -78,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-elytra.pw.toml"
 hash = "ff1d46d9e11d9de873ebffed1053fac2e917f44eaa1d9e564c4f9fe62d5d09d3"
+metafile = true
+
+[[files]]
+file = "mods/ladder-sprint.pw.toml"
+hash = "26c9ac5e893f015c6f46099e11fdcef4b7fd4c21592063fd3449d729b0de92a5"
 metafile = true
 
 [[files]]

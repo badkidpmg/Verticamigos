@@ -1,0 +1,13 @@
+name = "Ladder Sprint"
+filename = "ladder-sprint-fabric-0.0.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YSVVKdlP/versions/HC8A3RDm/ladder-sprint-fabric-0.0.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "cf401a6dc6d291c80543242905bc74a36d2276f8e60ba705af485bf9fd8c8f1e9ba7a30f301cc607d06f09048aee6cff984a6e8ae1230ba4dd2ba26c0314a61f"
+
+[update]
+[update.modrinth]
+mod-id = "YSVVKdlP"
+version = "HC8A3RDm"

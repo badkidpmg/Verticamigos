@@ -1,0 +1,13 @@
+name = "Crouch Cushion"
+filename = "crouch_cushion-1.0.0-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sS2OeY9R/versions/KGaJ6OPO/crouch_cushion-1.0.0-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "1d0145e179fbc249f39f2e8f644f76097de44cdc0885b6b1a83f5c15119ea007eacc6057e8a649957963e93e0177426098bdcc383ef09a67181dbd83eb9e7d21"
+
+[update]
+[update.modrinth]
+mod-id = "sS2OeY9R"
+version = "KGaJ6OPO"
