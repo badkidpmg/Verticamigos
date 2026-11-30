@@ -1,0 +1,16 @@
+{
+  "enableActionBarText": true,
+  "playExplosionSound": true,
+  "targetingRadius": 10.037950124172186,
+  "baseDamage": 9.0,
+  "ricoshotText": "§6§l+ RICOSHOT",
+  "ricoshotNoTargetsText": "§6§l+ RICOSHOT §7(NO TARGETS)",
+  "ultraRicoshotText": "§b§l+ ULTRARICOSHOT §a§l(x{chain})",
+  "ultraRicoshotPerfectText": "§d§l+ ULTRARICOSHOT §e§l(PERFECT SPLIT!)",
+  "shieldParryText": "§e§l+ SHIELD PARRY!",
+  "ricoshotBlockedText": "§c§l+ RICOSHOT BLOCKED!",
+  "closeDistance": 12.0,
+  "farDistance": 40.0,
+  "closeDamage": 1.0,
+  "farDamage": 0.5
+}

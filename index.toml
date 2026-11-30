@@ -1,6 +1,22 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/firstperson.json"
+hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
+
+[[files]]
+file = "config/ricoshot.json"
+hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
+
+[[files]]
+file = "config/yo_hooks/yo_hooks-client.json"
+hash = "d504094710bdd020737243945b5b47e6ab5b750e02c6b86a210b103ec4b08d56"
+
+[[files]]
+file = "config/zipline.json"
+hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
+
+[[files]]
 file = "mods/aileron.pw.toml"
 hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
