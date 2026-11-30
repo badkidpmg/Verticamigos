@@ -1,0 +1,13 @@
+name = "Modular Muskets"
+filename = "modular-muskets-fabric-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ojquhSwl/versions/yrTRprg8/modular-muskets-fabric-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "27c20bd3f5cfe79e8cda5925d917c29c92bf4af6a874234a3b5f8aebb47906a5b96a16556b46de06d60d685c90a1d99445595d8c5dd4c20f4aaaa9246e7722b6"
+
+[update]
+[update.modrinth]
+mod-id = "ojquhSwl"
+version = "yrTRprg8"

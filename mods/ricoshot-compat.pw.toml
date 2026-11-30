@@ -1,0 +1,15 @@
+name = "ricoshot-compat"
+filename = "ricoshot-1.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/badkidpmg/ricoshot-compat/releases/download/1.0.0/ricoshot-1.0.0%2Bmc1.21.1.jar"
+hash-format = "sha256"
+hash = "5304d62b726d117b730bbf2e457fe6797bb533fd246851a43efc24c4f9304d06"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "badkidpmg/ricoshot-compat"
+tag = "1.0.0"

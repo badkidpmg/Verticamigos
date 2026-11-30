@@ -6,6 +6,16 @@ hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
 metafile = true
 
 [[files]]
+file = "mods/modular-muskets.pw.toml"
+hash = "e14003a01527c44aededec240755152b414e786ffc37332b90ff3b9f469a0a27"
+metafile = true
+
+[[files]]
+file = "mods/ricoshot-compat.pw.toml"
+hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
 metafile = true
