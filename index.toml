@@ -96,11 +96,6 @@ hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
 metafile = true
 
 [[files]]
-file = "mods/handcrafted-elytra.pw.toml"
-hash = "ff1d46d9e11d9de873ebffed1053fac2e917f44eaa1d9e564c4f9fe62d5d09d3"
-metafile = true
-
-[[files]]
 file = "mods/ladder-sprint.pw.toml"
 hash = "26c9ac5e893f015c6f46099e11fdcef4b7fd4c21592063fd3449d729b0de92a5"
 metafile = true
