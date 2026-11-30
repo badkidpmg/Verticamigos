@@ -1,0 +1,13 @@
+name = "Gouge"
+filename = "gouge-1.8.5-mc1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7ZwT9z3D/versions/8ZwAYSWX/gouge-1.8.5-mc1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "355dffc8bbb2528c3afe53007d53f34a011fe2c1136a7aa94c59be2a1f3ff3ec03feab6cc3a5083da63efd28e50141ecbd7424e550cf6a75b94b2d90293661f6"
+
+[update]
+[update.modrinth]
+mod-id = "7ZwT9z3D"
+version = "8ZwAYSWX"
