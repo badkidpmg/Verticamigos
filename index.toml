@@ -13,6 +13,10 @@ file = "config/yo_hooks/yo_hooks-client.json"
 hash = "d504094710bdd020737243945b5b47e6ab5b750e02c6b86a210b103ec4b08d56"
 
 [[files]]
+file = "config/yosbr/options.txt"
+hash = "73522c21c45cbfbc2fc03bb79a0d27f25c14f30afd6a5fd7a534ee728c3dcea5"
+
+[[files]]
 file = "config/zipline.json"
 hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
 
@@ -34,11 +38,6 @@ metafile = true
 [[files]]
 file = "mods/duchessentials.pw.toml"
 hash = "6ea2c50a5bfcf77985af8ad84cf8f29013338c0b95a5bbaf470e99d4daea9499"
-metafile = true
-
-[[files]]
-file = "mods/elytra-bounce.pw.toml"
-hash = "2ff038d51a665876878759d170c13d3226e9acb83380f1f1b77f154f9f479ea9"
 metafile = true
 
 [[files]]
