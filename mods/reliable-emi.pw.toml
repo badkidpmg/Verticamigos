@@ -1,0 +1,13 @@
+name = "Reliable EMI (REMI)"
+filename = "remi-fabric-1.21.1-4.9.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9WucjHL/versions/TxRRkWaI/remi-fabric-1.21.1-4.9.0.jar"
+hash-format = "sha512"
+hash = "632aaa930f5dfe96dd6824f7916590aa3837818ec0f36a3fb7da8f0ad9ef0ed6182a4b27c7f84fa2c54031d5669a8357dc3537198a546f9d522ddb77d50c31e6"
+
+[update]
+[update.modrinth]
+mod-id = "N9WucjHL"
+version = "TxRRkWaI"
