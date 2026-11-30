@@ -156,11 +156,6 @@ hash = "f484103e1e9d500cbe26d27c2579d0960be3e780197c2624dc07ba6b4dc09dea"
 metafile = true
 
 [[files]]
-file = "mods/slime-plus-plus.pw.toml"
-hash = "98825f7a96d7e684eeef0fba25fde4251c17b8103782d73fea9f6d07c74378ea"
-metafile = true
-
-[[files]]
 file = "mods/sodium.pw.toml"
 hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
 metafile = true
