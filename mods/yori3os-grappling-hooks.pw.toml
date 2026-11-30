@@ -1,0 +1,13 @@
+name = "Yori3o's Grappling Hooks"
+filename = "yo_hooks-fabric-5.4.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t1p8V2nl/versions/ZXoPfxhw/yo_hooks-fabric-5.4.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "f0f46b763c4027e313000d14a3406d057e8d467b416190a14c997186e1688160760a2920530e73ea07383b58f3763039371bfa109c8d41c9caf9cc4a0d0e6a13"
+
+[update]
+[update.modrinth]
+mod-id = "t1p8V2nl"
+version = "ZXoPfxhw"

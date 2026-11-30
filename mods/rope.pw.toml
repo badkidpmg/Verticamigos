@@ -1,0 +1,13 @@
+name = "Rope"
+filename = "rope-fabric-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mUgX2qFG/versions/ZFaphX2p/rope-fabric-1.21.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "f5be55b8e6c8e021af432258d8b461e27a10f437d0f82a2ca2f653c46117800a7326fe26217ff81d32cfdcf8c09121e8bf6affd0a3a00064a1c303f6b7cbece7"
+
+[update]
+[update.modrinth]
+mod-id = "mUgX2qFG"
+version = "ZFaphX2p"

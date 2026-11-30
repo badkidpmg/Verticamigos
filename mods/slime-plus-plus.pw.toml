@@ -1,0 +1,13 @@
+name = "slime ++"
+filename = "slime-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NJRfkx5q/versions/N972fh94/slime-1.0.0.jar"
+hash-format = "sha512"
+hash = "0903fd86d4bbeab4b945c64d7a374cfdd47e18403411a1436cf06497b6a30d221c29d4ba9e31a5b12b1fb070fd82b800d15a66472ae577c918c318f36eb68453"
+
+[update]
+[update.modrinth]
+mod-id = "NJRfkx5q"
+version = "N972fh94"

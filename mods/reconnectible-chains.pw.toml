@@ -1,0 +1,13 @@
+name = "Reconnectible Chains"
+filename = "connectiblechains-2.6.1+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/CPebKwoN/connectiblechains-2.6.1%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "49a77d689d19650c322b0b98c12dafee222e3b88d345460b9e43353aabd8552485b4e939a0926df9499c268b00dca05ae20c11e45aeeca7e1f4e9b5e1cde2f90"
+
+[update]
+[update.modrinth]
+mod-id = "5pzBXDS3"
+version = "CPebKwoN"

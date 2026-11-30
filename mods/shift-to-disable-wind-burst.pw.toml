@@ -1,0 +1,13 @@
+name = "Shift to Disable Wind Burst"
+filename = "shift-to-disable-wind-burst-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vM10OY7d/versions/Bgndic8F/shift-to-disable-wind-burst-1.jar"
+hash-format = "sha512"
+hash = "fa1c7b94096c03fe21d14b1062420033c0b4a5935d6e49a6a6524e3dd76cba583a176218e1a80c9e049b192b4b4cefa250640f466b1f756172dfdea64f428c54"
+
+[update]
+[update.modrinth]
+mod-id = "vM10OY7d"
+version = "Bgndic8F"

@@ -1,0 +1,13 @@
+name = "Wind Charged Weaponry"
+filename = "wind-charged-weaponry-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VwxbZNXb/versions/sqVbw6b1/wind-charged-weaponry-1.1.5.jar"
+hash-format = "sha512"
+hash = "68527d22a1953a59b404c55cd593de71bce9b7f3e5adff2d46b376bcbc4c56b4eeb090d7868196be299cb0d45faab8b839569fdc6fa17b72af6025a86763d0f9"
+
+[update]
+[update.modrinth]
+mod-id = "VwxbZNXb"
+version = "sqVbw6b1"

@@ -1,0 +1,13 @@
+name = "Duchessentials"
+filename = "duchessentials-fabric-mc1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/K3IlWN3B/versions/kHeira63/duchessentials-fabric-mc1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "b038ba708dcd2e846e381a9db226883f6250b2f0a4a720f75edc349da995ce77bd730bcb189ef7371e08e7cc2320e2cff3b82f5f7e871c9119d70b26947d416d"
+
+[update]
+[update.modrinth]
+mod-id = "K3IlWN3B"
+version = "kHeira63"

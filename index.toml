@@ -1,6 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
+metafile = true
+
+[[files]]
+file = "mods/duchessentials.pw.toml"
+hash = "6ea2c50a5bfcf77985af8ad84cf8f29013338c0b95a5bbaf470e99d4daea9499"
+metafile = true
+
+[[files]]
 file = "mods/emi-enchanting.pw.toml"
 hash = "1f9cd4e83ced98ba9f8ccff164ce108990e1e8f8f8205b6c549f7db26f1d8c11"
 metafile = true
@@ -36,6 +46,11 @@ hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
 metafile = true
 
 [[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+metafile = true
+
+[[files]]
 file = "mods/first-person-model.pw.toml"
 hash = "d9d0bff1323756fa790fb054fe9d5ce616d3c3879205e8fddd0ca8b4a0fac445"
 metafile = true
@@ -43,6 +58,31 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "e0b62a60499db50353cae316fabd20e29ffa56cd198451a2d26488f6b0b029e0"
+metafile = true
+
+[[files]]
+file = "mods/gliders.pw.toml"
+hash = "00c297ac149ba938cd102ce2ec50939b9bf8c64c68fe6f3b7bc9f1f168d489de"
+metafile = true
+
+[[files]]
+file = "mods/gouge.pw.toml"
+hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted-elytra.pw.toml"
+hash = "ff1d46d9e11d9de873ebffed1053fac2e917f44eaa1d9e564c4f9fe62d5d09d3"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
 
 [[files]]
@@ -56,6 +96,16 @@ hash = "013dca1bafa6658c3a25872ee02c35d268e1632c6fb8a694504e283c829c5e64"
 metafile = true
 
 [[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
+metafile = true
+
+[[files]]
+file = "mods/reconnectible-chains.pw.toml"
+hash = "5b4fd9d58570b576884cab3f7d65faadd0456cd51e675fd345f5c7719034a00b"
+metafile = true
+
+[[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "02c55a830a7f19081fca1b9298d21e583dc6bd742520db4504c3f7e7da8bcdc3"
 metafile = true
@@ -66,8 +116,23 @@ hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
 metafile = true
 
 [[files]]
+file = "mods/rope.pw.toml"
+hash = "68f01c31c5fa2cb41085afd7e0c6c88dbf4284aabd8f05ac6fdee6524e4500bd"
+metafile = true
+
+[[files]]
+file = "mods/shift-to-disable-wind-burst.pw.toml"
+hash = "4120911411ca3ca3bbe5b0058fa8b22f2f3438de2b025201e9203add5d94c957"
+metafile = true
+
+[[files]]
 file = "mods/slide.pw.toml"
 hash = "f484103e1e9d500cbe26d27c2579d0960be3e780197c2624dc07ba6b4dc09dea"
+metafile = true
+
+[[files]]
+file = "mods/slime-plus-plus.pw.toml"
+hash = "98825f7a96d7e684eeef0fba25fde4251c17b8103782d73fea9f6d07c74378ea"
 metafile = true
 
 [[files]]
@@ -76,11 +141,39 @@ hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
 metafile = true
 
 [[files]]
+file = "mods/wind-charged-weaponry.pw.toml"
+hash = "18d647dabd807e9e7cf1b9a38b5104151cb8cc67b596b49111fe83dd83e04e4d"
+metafile = true
+
+[[files]]
+file = "mods/windcharge-reset.pw.toml"
+hash = "53f7f8c0db58cd6c08afd745a80c1632a04b388a072cee41274582b006f7e72c"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
+metafile = true
+
+[[files]]
+file = "mods/yori3os-grappling-hooks.pw.toml"
+hash = "b5efd2e844be4af49f46a195fea2ea61d31ba8ee3e6fa85c99277b5fe750084f"
 metafile = true
 
 [[files]]
 file = "mods/yosbr.pw.toml"
 hash = "649c259a4777ba1b544b69d04a79f2b1b0e1a3c520033cc86a3c14d5fa53564a"
 metafile = true
+
+[[files]]
+file = "mods/ziplines-rezipped.pw.toml"
+hash = "f884d34b92a6ee6dda5409f398643dee29a5e20cb2a9284abfc18d2be90af806"
+metafile = true
+
+[[files]]
+file = "prismpack/Verticamigos base.zip"
+hash = "0515bb5f220a706199f44e6e2a0ed980138c177348ffe0778aa29dc8fc51bdbf"
+
+[[files]]
+file = "unsup.toml"
+hash = "714a9ba15e22c9c6c2bbb18eaba08297c767502103e6047cf8ec560103c3141d"

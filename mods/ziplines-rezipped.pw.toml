@@ -1,0 +1,13 @@
+name = "Ziplines: Rezipped!"
+filename = "zipline-1.5.3+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C1MoWQlb/versions/Vp7yC44O/zipline-1.5.3%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "a8590359df2a32715f06f0ff7dbeb40a160e27ee456ab086004a084ef903f321b936fa5e37e987a56480f82aab2d27db3798fdb2fbd2a757007a46f9aab99bd7"
+
+[update]
+[update.modrinth]
+mod-id = "C1MoWQlb"
+version = "Vp7yC44O"

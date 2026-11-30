@@ -1,0 +1,13 @@
+name = "Geckolib"
+filename = "geckolib-fabric-1.21.1-4.9.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/ET6x3zyz/geckolib-fabric-1.21.1-4.9.5.jar"
+hash-format = "sha512"
+hash = "b6e631a37e9cac9669ab4e6fef63f61b2f8080f2ff399c2b7961c8256f9b392c37d4fa6aec2e6d6e01e1283e627745ab67fbc5bd6c650f0b009ad52f38e1dd5c"
+
+[update]
+[update.modrinth]
+mod-id = "8BmcQJ2H"
+version = "ET6x3zyz"
