@@ -1,0 +1,13 @@
+name = "Visible Toggle Sprint"
+filename = "visible_toggle_sprint-1.8.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kwcjLDqx/versions/UfW8t2nl/visible_toggle_sprint-1.8.1-fabric.jar"
+hash-format = "sha512"
+hash = "7f8aa2ba9ad14662eabc4dc97e16bf436a2a856b5d8fac1d1fc0b2da9bbab1eab29075867664ee39ef7bfa35bbf9453643b4cb53d95f710648d1f6ae367dc382"
+
+[update]
+[update.modrinth]
+mod-id = "kwcjLDqx"
+version = "UfW8t2nl"

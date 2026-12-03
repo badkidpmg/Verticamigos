@@ -1,0 +1,46 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+
+[sprint]
+crosshairEnable = false
+crosshairX = -10
+crosshairY = 10
+crosshairIcon = "sprint_alt"
+rotation = 45.0
+hotbarEnable = true
+hotbarX = 125
+hotbarY = 18
+textEnable = false
+textX = 10
+textY = 10
+indicator = "KEY_ONLY"
+
+[sprint.textColor]
+# Red component, 0 to 255
+r = 255
+# Green component, 0 to 255
+g = 255
+# Blue component, 0 to 255
+b = 255
+
+[sneak]
+crosshairEnable = false
+crosshairX = 10
+crosshairY = 10
+crosshairIcon = "zig_zag"
+rotation = 0.0
+hotbarEnable = true
+hotbarX = 147
+hotbarY = 18
+textEnable = false
+textX = 10
+textY = 30
+indicator = "KEY_ONLY"
+
+[sneak.textColor]
+# Red component, 0 to 255
+r = 255
+# Green component, 0 to 255
+g = 255
+# Blue component, 0 to 255
+b = 255
