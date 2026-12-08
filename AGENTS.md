@@ -110,6 +110,10 @@ git branch -D test/mi-mod
 
 Antes del merge, la nota debe estar en `Elegido` y su configuración resuelta.
 
+Si `pack.toml` o `index.toml` dan conflicto al mergear, no resuelvas hashes a
+mano: elige una versión, ejecuta `packwiz refresh`, revisa el diff y commitea el
+índice regenerado.
+
 ## Configuración de mods
 
 Cada nota de mod puede tener:
@@ -165,6 +169,10 @@ Opciones:
 
 `Packwiz.md` es una nota normal del vault (`tipo: indice`), así que Syncthing la
 sincroniza aunque el `.git` del vault sea local.
+
+Para la nota canónica, ejecuta el script desde el checkout de `main`. Desde un
+worktree `test/*`, usa `--dry-run` si sólo quieres revisar el estado de prueba
+sin sobrescribir el inventario del pack publicado.
 
 ## Git
 
