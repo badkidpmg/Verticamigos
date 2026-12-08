@@ -56,12 +56,15 @@ remote ni copiarse dentro del repo packwiz.
 | Refrescar índice | `packwiz refresh` |
 | Servidor local | `packwiz serve` |
 | Exportar | `packwiz mr export -o /tmp/verticamigos.mrpack` |
-| Sincronizar vault | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT"` |
-| Comprobar vault | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --check` |
-| Modo estricto | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --strict --check` |
+| Sincronizar vault | `python3 scripts/vault_sync.py` |
+| Comprobar vault | `python3 scripts/vault_sync.py --check` |
+| Modo estricto | `python3 scripts/vault_sync.py --strict --check` |
 
 `packwiz update --all` cambia muchas versiones a la vez. Ejecútalo sólo si el
 usuario pide una actualización completa.
+
+El script usa `$OBSIDIAN_VAULT` o, si no está definida,
+`$HOME/Obsidian/Minecraft/Minecraft`. Para otro vault, pasa `--vault RUTA`.
 
 ## Flujo de desarrollo
 
@@ -150,7 +153,7 @@ El flujo es unidireccional: **packwiz → vault**.
 
 ```bash
 cd /home/badkidpmg/Proyectos/Verticamigos
-python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT"
+python3 scripts/vault_sync.py
 ```
 
 El script:
@@ -172,8 +175,7 @@ Opciones:
   moverte de `main`:
 
 ```bash
-python3 scripts/vault_sync.py --repo ../Verticamigos-test \
-  --vault "$OBSIDIAN_VAULT" --dry-run
+python3 scripts/vault_sync.py --repo ../Verticamigos-test --dry-run
 ```
 
 `Packwiz.md` es una nota normal del vault (`tipo: indice`), así que Syncthing la
@@ -227,14 +229,16 @@ servidores:
 
 1. `packwiz refresh` si tocaste archivos del pack a mano.
 2. `packwiz list` y `git diff` para revisar el cambio.
-3. `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --check`.
+3. `python3 scripts/vault_sync.py --check`.
 4. Revisar `Servidores/Navidad 2026/Packwiz.md` y el diff del vault.
 5. Commitear el repo packwiz.
 6. Commitear el vault por separado:
 
 ```bash
-git -C "$OBSIDIAN_VAULT" add "Servidores/Navidad 2026/Packwiz.md" "Servidores/Navidad 2026/Mods"
-git -C "$OBSIDIAN_VAULT" commit -m "Actualizado inventario de packwiz"
+git -C "${OBSIDIAN_VAULT:-$HOME/Obsidian/Minecraft/Minecraft}" \
+  add "Servidores/Navidad 2026/Packwiz.md" "Servidores/Navidad 2026/Mods"
+git -C "${OBSIDIAN_VAULT:-$HOME/Obsidian/Minecraft/Minecraft}" \
+  commit -m "Actualizado inventario de packwiz"
 ```
 
 El vault no tiene remote: no hagas `push`.

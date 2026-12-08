@@ -947,8 +947,8 @@ def render_note(
     lines.append("")
     lines.append("```bash")
     lines.append("cd /home/badkidpmg/Proyectos/Verticamigos")
-    lines.append('python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT"')
-    lines.append('python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --check')
+    lines.append("python3 scripts/vault_sync.py")
+    lines.append("python3 scripts/vault_sync.py --check")
     lines.append("```")
     lines.append("")
     lines.append(
