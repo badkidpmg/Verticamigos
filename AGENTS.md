@@ -5,6 +5,8 @@
 Verticamigos es un modpack Fabric 1.21.1 gestionado con packwiz.
 
 - Repo packwiz: `/home/badkidpmg/Proyectos/Verticamigos`
+- Instancia de Minecraft (PrismLauncher): `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local`
+- Configs del cliente: `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local/minecraft/config/`
 - Vault Obsidian: `$OBSIDIAN_VAULT` (por defecto `$HOME/Obsidian/Minecraft/Minecraft`)
 - Servidor documentado: `Servidores/Navidad 2026`
 - Notas de mods: `Servidores/Navidad 2026/Mods/`
@@ -42,6 +44,23 @@ remote ni copiarse dentro del repo packwiz.
 - `scripts/vault_sync.py` — sincronización unidireccional packwiz → vault.
 - `.packwizignore` — excluye `AGENTS.md`, `scripts/` y cachés del `.mrpack`.
 - `.gitignore` — excluye exports y cachés de Python del repo.
+
+## Configs desde la instancia
+
+La instancia de pruebas de PrismLauncher está en
+`/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local/`.
+
+- Las configs reales del cliente viven en `minecraft/config/`.
+- Para llevar una config al pack, copia el archivo exacto a `config/` y
+  documenta su contenido en la nota del mod.
+- Si el mod está en `main`, la config va a `main`; si es `Candidato`, va al
+  worktree `test/*` (por ejemplo, `../Verticamigos-test/config/`), no a `main`.
+- `minecraft/emi.json` es historial/favoritos de EMI, no configuración. La
+  config de EMI es `minecraft/config/emi.css`.
+- No copies el `options.txt` global: YOSBR usa `config/yosbr/options.txt` y está
+  en la lista de excepciones.
+- Después de copiar: `packwiz refresh`, actualizar la nota y ejecutar
+  `scripts/vault_sync.py`.
 
 ## Comandos
 
@@ -136,6 +155,7 @@ config_estado: Pendiente   # Pendiente | Implementado | No aplica
 Si `config_estado` falta, `scripts/vault_sync.py` lo infiere:
 
 - parsea bloques JSON/TOML de `## Configuración necesaria`;
+- consulta `CONFIG_EXCEPTIONS` para las configs que se ignoran;
 - los compara como subconjunto contra `config/` en `main`;
 - si coinciden, `Implementado`; si no, `Pendiente`;
 - las instrucciones en prosa se consideran manuales y quedan `Pendiente`.
@@ -146,6 +166,19 @@ una nota. Las configs pendientes aparecen en `Packwiz.md` y en la vista
 
 No promociones un mod a `Elegido` con una config pendiente salvo que el usuario
 acepte explícitamente dejarla para después.
+
+## Excepciones de configuración
+
+`scripts/vault_sync.py` no verifica automáticamente algunas configs. La lista
+está en `CONFIG_EXCEPTIONS` y debe mantenerse sincronizada con este apartado:
+
+- `yosbr`: `options.txt` cambia con el cliente; se ignora la verificación y no
+  hace falta actualizar la copia en cada cambio.
+- `emi`: `emi.css` no es JSON/TOML; se ignora la verificación.
+
+Para añadir una excepción, añade el slug a `CONFIG_EXCEPTIONS` y documenta aquí
+el motivo. Si el mod deja de necesitarla, elimínala de ambos sitios. No uses
+excepciones para ocultar configs pendientes reales.
 
 ## Sincronización con el vault
 

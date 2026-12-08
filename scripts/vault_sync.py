@@ -44,6 +44,13 @@ CONFIG_NA = "No aplica"
 VALID_CONFIG = {CONFIG_PENDING, CONFIG_DONE, CONFIG_NA}
 VALID_STATES = {"Pendiente", "Candidato", "Elegido", "Rechazado"}
 
+# Configs documentadas que no se verifican automáticamente.
+# Mantener sincronizado con AGENTS.md > "Excepciones de configuración".
+CONFIG_EXCEPTIONS = {
+    "yosbr": "options.txt cambia con el cliente; se ignora la verificación",
+    "emi": "emi.css no es JSON/TOML; se ignora la verificación",
+}
+
 
 # ---------------------------------------------------------------------------
 # Utilidades
@@ -391,6 +398,20 @@ def annotate_config(
     main_configs: dict[str, Any],
     work_configs: dict[str, Any],
 ) -> None:
+    slug = note.slug.strip().strip('"').strip("'").lower()
+    if slug in CONFIG_EXCEPTIONS:
+        explicit = normalize_config_status(note.config_explicit)
+        if explicit == CONFIG_PENDING:
+            note.config_status = CONFIG_PENDING
+            note.config_reason = "config manual; no verificable automáticamente"
+        elif explicit == CONFIG_NA:
+            note.config_status = CONFIG_NA
+            note.config_reason = "no aplica"
+        else:
+            note.config_status = CONFIG_DONE
+            note.config_reason = f"excepción: {CONFIG_EXCEPTIONS[slug]}"
+        return
+
     parsed, manual = extract_documented_config(config_section(note.text))
     inferred = CONFIG_NA
     reason = "sin configuración documentada"
