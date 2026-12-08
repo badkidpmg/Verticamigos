@@ -1082,9 +1082,13 @@ def main(argv: list[str] | None = None) -> int:
         print("\n===== Packwiz.md (dry-run) =====\n")
         print(content)
     else:
+        changed = False
         if not args.check:
-            output_path.parent.mkdir(parents=True, exist_ok=True)
-            output_path.write_text(content, encoding="utf-8")
+            existing = output_path.read_text(encoding="utf-8") if output_path.exists() else None
+            if existing != content:
+                output_path.parent.mkdir(parents=True, exist_ok=True)
+                output_path.write_text(content, encoding="utf-8")
+                changed = True
         print_messages(report)
         if args.check:
             failures = len(report.hard_errors) + len(report.strict_errors)
@@ -1093,7 +1097,7 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 print("Check correcto: inventario y estados coherentes.")
         else:
-            print(f"Actualizado: {output_path}")
+            print(("Actualizado" if changed else "Sin cambios") + f": {output_path}")
             print(
                 f"{sum(1 for mod in mods.values() if mod.in_main)} mods en main, "
                 f"{len(report.work_added)} en pruebas, "
