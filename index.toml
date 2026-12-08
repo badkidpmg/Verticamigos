@@ -13,6 +13,10 @@ file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
 hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
 [[files]]
+file = "config/windchargereset.json"
+hash = "308ab241009fd7cac5cd91db158a083484d34a606094852847d28230b3e9bcc1"
+
+[[files]]
 file = "config/yo_hooks/yo_hooks-client.json"
 hash = "d504094710bdd020737243945b5b47e6ab5b750e02c6b86a210b103ec4b08d56"
 
