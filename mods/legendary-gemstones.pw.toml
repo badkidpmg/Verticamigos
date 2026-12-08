@@ -1,0 +1,13 @@
+name = "Legendary Gemstones"
+filename = "1.21.1-fabric-gemstones-1.1.6b.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kGYu2jPw/versions/6fbFWvB7/1.21.1-fabric-gemstones-1.1.6b.jar"
+hash-format = "sha512"
+hash = "8a410e897a9c62adfbc8a049e3aa8f18128ed0699ed893abd9d8144f586798f47c3a9cb22d314f8a6cbfa31deaafb164c8f9f546a21d7836287e7c8f47760e98"
+
+[update]
+[update.modrinth]
+mod-id = "kGYu2jPw"
+version = "6fbFWvB7"

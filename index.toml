@@ -33,6 +33,11 @@ file = "config/zipline.json"
 hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
 
 [[files]]
+file = "mods/adaptive-difficulty-fabric-compat.pw.toml"
+hash = "9f855add6f314b9de2789c31b8d5b40552814a069d09a1b15a0558d325119578"
+metafile = true
+
+[[files]]
 file = "mods/aileron.pw.toml"
 hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
@@ -40,6 +45,16 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
 metafile = true
 
 [[files]]
@@ -128,6 +143,16 @@ hash = "26c9ac5e893f015c6f46099e11fdcef4b7fd4c21592063fd3449d729b0de92a5"
 metafile = true
 
 [[files]]
+file = "mods/legendary-gemstones.pw.toml"
+hash = "9c0b0e1572f3add7d612502a4ca0e3ca759f84bc60ccd6a96ee6a8cedcdbf022"
+metafile = true
+
+[[files]]
+file = "mods/libz.pw.toml"
+hash = "fca1e3549c91656de49241b967d3e693d3ed11d1181a6b651f0aef38c5aa2c65"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
@@ -180,6 +205,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
+metafile = true
+
+[[files]]
+file = "mods/tieredz.pw.toml"
+hash = "ee6c20ec310168b0939c2024c92582fde4e3b17f029bbdfe4ef8719ad94b10c2"
 metafile = true
 
 [[files]]

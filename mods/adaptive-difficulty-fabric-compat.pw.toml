@@ -1,0 +1,15 @@
+name = "Fabricated Difficulty"
+filename = "adaptive-difficulty-1.0.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/badkidpmg/adaptive-difficulty-fabric-compat/releases/download/1.0.3/adaptive-difficulty-1.0.3%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "ca5400d417876d24475888ecf5c25d33467935042b5ac053a5680b34604b6f00"
+
+[update]
+[update.github]
+branch = "1.21.1"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "badkidpmg/adaptive-difficulty-fabric-compat"
+tag = "1.0.3"
