@@ -1,0 +1,223 @@
+# AGENTS.md
+
+## Contexto
+
+Verticamigos es un modpack Fabric 1.21.1 gestionado con packwiz.
+
+- Repo packwiz: `/home/badkidpmg/Proyectos/Verticamigos`
+- Vault Obsidian: `$OBSIDIAN_VAULT` (por defecto `$HOME/Obsidian/Minecraft/Minecraft`)
+- Servidor documentado: `Servidores/Navidad 2026`
+- Notas de mods: `Servidores/Navidad 2026/Mods/`
+- Plantilla: `Plantillas/mod.md`
+- Dashboard: `Servidores/Navidad 2026/Verticamigos.base`
+- Inventario generado: `Servidores/Navidad 2026/Packwiz.md`
+
+El repo packwiz es público. El vault es local y **no** debe añadirse como submódulo,
+remote ni copiarse dentro del repo packwiz.
+
+## Regla de oro: `main` es el pack publicado
+
+`estado` en la nota es la decisión humana; `main` es el hecho.
+
+| `estado` | Significado | ¿En `main`? |
+| --- | --- | --- |
+| `Pendiente` | Idea, sin probar | No |
+| `Candidato` | En pruebas | **No** |
+| `Elegido` | Elegido y commiteado | Sí |
+| `Rechazado` | Descartado | No |
+
+- Nunca commitees un mod `Candidato` en `main`.
+- Prueba candidatos en ramas `test/<nombre>` o worktrees.
+- Un commit en una rama de prueba está bien; lo que importa es `main`.
+- No cambies `estado` salvo que el usuario diga que el mod se eligió o se rechazó.
+- `Pendiente` y `Rechazado` tampoco deben estar en `main`.
+
+## Estructura del repo
+
+- `pack.toml` — metadatos y versiones de Minecraft/Fabric.
+- `mods/*.pw.toml` — un metafichero por mod; fuente de verdad.
+- `index.toml` — índice generado; no editar a mano.
+- `config/` — overrides de configuración incluidos en el pack.
+- `.github/workflows/ci.yml` — exporta el `.mrpack` y comprueba dependencias.
+- `scripts/vault_sync.py` — sincronización unidireccional packwiz → vault.
+
+## Comandos
+
+| Tarea | Comando |
+| --- | --- |
+| Listar mods | `packwiz list` |
+| Añadir desde Modrinth | `packwiz modrinth add <slug-o-url>` |
+| Añadir desde GitHub | `packwiz github add <owner/repo>` |
+| Actualizar uno | `packwiz update <slug>` |
+| Actualizar todos | `packwiz update --all` |
+| Quitar | `packwiz remove <slug>` |
+| Refrescar índice | `packwiz refresh` |
+| Servidor local | `packwiz serve` |
+| Exportar | `packwiz mr export -o /tmp/verticamigos.mrpack` |
+| Sincronizar vault | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT"` |
+| Comprobar vault | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --check` |
+| Modo estricto | `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --strict --check` |
+
+`packwiz update --all` cambia muchas versiones a la vez. Ejecútalo sólo si el
+usuario pide una actualización completa.
+
+## Flujo de desarrollo
+
+1. **Idea** → nota con `estado: Pendiente`.
+2. **Prueba** → `estado: Candidato`, rama `test/<nombre>` o worktree, `packwiz add`,
+   configurar, `packwiz serve`.
+3. **Aceptar** → `estado: Elegido`, merge de la rama en `main`, commit y push.
+4. **Rechazar** → `estado: Rechazado`, borrar rama/worktree, nunca merge.
+5. **Config** → documentar en la nota, implementar en `config/`, commitear con el
+   mod y poner `config_estado: Implementado`.
+
+Ejemplo de prueba aislada:
+
+```bash
+cd /home/badkidpmg/Proyectos/Verticamigos
+git switch main
+git worktree add ../Verticamigos-test -b test/mi-mod main
+cd ../Verticamigos-test
+
+# Añadir el mod y su config
+packwiz modrinth add <slug>
+packwiz refresh
+packwiz serve
+```
+
+Si se acepta:
+
+```bash
+cd ../Verticamigos-test
+git add -A
+git commit -m "Prueba: <mod>"
+
+cd ../Verticamigos
+git switch main
+git merge --no-ff test/mi-mod
+git worktree remove ../Verticamigos-test
+git branch -d test/mi-mod
+git push
+```
+
+Si se rechaza:
+
+```bash
+cd /home/badkidpmg/Proyectos/Verticamigos
+git worktree remove --force ../Verticamigos-test
+git branch -D test/mi-mod
+```
+
+Antes del merge, la nota debe estar en `Elegido` y su configuración resuelta.
+
+## Configuración de mods
+
+Cada nota de mod puede tener:
+
+```yaml
+config_estado: Pendiente   # Pendiente | Implementado | No aplica
+```
+
+- `Pendiente`: la nota documenta ajustes que todavía no están en el pack, o que
+  son manuales y no se pueden verificar automáticamente.
+- `Implementado`: los ajustes están en `config/` o el usuario confirma que ya
+  están aplicados.
+- `No aplica`: no hay configuración que hacer.
+
+Si `config_estado` falta, `scripts/vault_sync.py` lo infiere:
+
+- parsea bloques JSON/TOML de `## Configuración necesaria`;
+- los compara como subconjunto contra `config/` en `main`;
+- si coinciden, `Implementado`; si no, `Pendiente`;
+- las instrucciones en prosa se consideran manuales y quedan `Pendiente`.
+
+El script nunca cambia `estado`, `categoria`, `mecanica`, `url` ni el cuerpo de
+una nota. Las configs pendientes aparecen en `Packwiz.md` y en la vista
+`Configs pendientes` de `Verticamigos.base`.
+
+No promociones un mod a `Elegido` con una config pendiente salvo que el usuario
+acepte explícitamente dejarla para después.
+
+## Sincronización con el vault
+
+El flujo es unidireccional: **packwiz → vault**.
+
+```bash
+cd /home/badkidpmg/Proyectos/Verticamigos
+python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT"
+```
+
+El script:
+
+- lee `main` y el working tree;
+- empareja mods con notas por `slug_packwiz`, nombre normalizado o URL;
+- comprueba `estado` contra `main`;
+- comprueba configs documentadas contra `config/`;
+- regenera `Servidores/Navidad 2026/Packwiz.md`.
+
+Opciones:
+
+- `--dry-run`: no escribe; imprime la nota generada.
+- `--check`: falla si el inventario está desactualizado o hay inconsistencias.
+- `--strict`: también falla por configs pendientes en `Elegido`/`Candidato`.
+- `--link-notes`: rellena un `slug_packwiz` vacío sólo si el emparejamiento es
+  inequívoco. No cambia notas ya enlazadas.
+
+`Packwiz.md` es una nota normal del vault (`tipo: indice`), así que Syncthing la
+sincroniza aunque el `.git` del vault sea local.
+
+## Git
+
+- Repo packwiz: commits en español, siguiendo el historial (`Añadido X`,
+  `Actualizado Y`, `Quitado Z`). No commitees `*.mrpack`, exports, cachés ni
+  secretos.
+- Vault: repositorio Git **local-only**. No añadir remote ni hacer push.
+- El `.git` del vault está excluido de Syncthing con `/Minecraft/Minecraft/.git`
+  en `~/Obsidian/.stignore`. No cambies esa línea sin pedirlo.
+- `discord-mc-chat.json` contiene un token y está ignorado. No lo commitees.
+- Commitea los dos repos por separado; no mezcles notas del vault en el repo
+  público.
+
+## Notas de mods
+
+Usa `Plantillas/mod.md`. La forma del frontmatter es:
+
+```yaml
+---
+tipo: mod
+estado: Pendiente
+config_estado: ""
+categoria: Utilidad
+mecanica: []
+perfil_unsup: base
+lado: both
+slug_packwiz: ""
+url: ""
+servidores:
+  - Navidad2026
+---
+```
+
+- `slug_packwiz` es el nombre del `.pw.toml` sin `.pw.toml` (por ejemplo `aileron`).
+- Es el enlace estable entre la nota y el pack; rellénalo al crear la nota.
+- Las librerías y addons de EMI normalmente no necesitan nota. No crees stubs
+  automáticamente; sólo cuando el usuario lo pida o la tarea incluya documentar
+  ese mod.
+- Las notas `Rechazado`/`Pendiente` pueden conservar su `slug_packwiz` como
+  histórico aunque el mod ya no esté instalado.
+
+## Checklist antes de commitear
+
+1. `packwiz refresh` si tocaste archivos del pack a mano.
+2. `packwiz list` y `git diff` para revisar el cambio.
+3. `python3 scripts/vault_sync.py --vault "$OBSIDIAN_VAULT" --check`.
+4. Revisar `Servidores/Navidad 2026/Packwiz.md` y el diff del vault.
+5. Commitear el repo packwiz.
+6. Commitear el vault por separado:
+
+```bash
+git -C "$OBSIDIAN_VAULT" add "Servidores/Navidad 2026/Packwiz.md" "Servidores/Navidad 2026/Mods"
+git -C "$OBSIDIAN_VAULT" commit -m "Actualizado inventario de packwiz"
+```
+
+El vault no tiene remote: no hagas `push`.
