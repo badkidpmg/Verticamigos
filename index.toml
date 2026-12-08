@@ -29,6 +29,11 @@ file = "config/zipline.json"
 hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
 
 [[files]]
+file = "mods/adaptive-difficulty-fabric-compat.pw.toml"
+hash = "9f855add6f314b9de2789c31b8d5b40552814a069d09a1b15a0558d325119578"
+metafile = true
+
+[[files]]
 file = "mods/aileron.pw.toml"
 hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
