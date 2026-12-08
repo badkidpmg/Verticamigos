@@ -166,6 +166,13 @@ Opciones:
 - `--strict`: también falla por configs pendientes en `Elegido`/`Candidato`.
 - `--link-notes`: rellena un `slug_packwiz` vacío sólo si el emparejamiento es
   inequívoco. No cambia notas ya enlazadas.
+- `--repo RUTA`: analiza otro checkout, por ejemplo un worktree de prueba, sin
+  moverte de `main`:
+
+```bash
+python3 scripts/vault_sync.py --repo ../Verticamigos-test \
+  --vault "$OBSIDIAN_VAULT" --dry-run
+```
 
 `Packwiz.md` es una nota normal del vault (`tipo: indice`), así que Syncthing la
 sincroniza aunque el `.git` del vault sea local.
