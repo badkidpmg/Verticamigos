@@ -40,6 +40,8 @@ remote ni copiarse dentro del repo packwiz.
 - `config/` — overrides de configuración incluidos en el pack.
 - `.github/workflows/ci.yml` — exporta el `.mrpack` y comprueba dependencias.
 - `scripts/vault_sync.py` — sincronización unidireccional packwiz → vault.
+- `.packwizignore` — excluye `AGENTS.md`, `scripts/` y cachés del `.mrpack`.
+- `.gitignore` — excluye exports y cachés de Python del repo.
 
 ## Comandos
 

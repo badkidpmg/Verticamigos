@@ -9,6 +9,10 @@ file = "config/ricoshot.json"
 hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
 
 [[files]]
+file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
+hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
+
+[[files]]
 file = "config/yo_hooks/yo_hooks-client.json"
 hash = "d504094710bdd020737243945b5b47e6ab5b750e02c6b86a210b103ec4b08d56"
 
@@ -168,6 +172,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6"
+metafile = true
+
+[[files]]
+file = "mods/visible-toggle-sprint.pw.toml"
+hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
 metafile = true
 
 [[files]]
