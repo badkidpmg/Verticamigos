@@ -5,8 +5,9 @@
 Verticamigos es un modpack Fabric 1.21.1 gestionado con packwiz.
 
 - Repo packwiz: `/home/badkidpmg/Proyectos/Verticamigos`
-- Instancia de Minecraft (PrismLauncher): `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local`
-- Configs del cliente: `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local/minecraft/config/`
+- Instancia de escritorio (PrismLauncher): `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local`
+- Instancia de portátil (ElyPrismLauncher): `/home/badkidpmg/.local/share/ElyPrismLauncher/instances/Verticamigos base local`
+- Configs del cliente: `<instancia>/minecraft/config/`
 - Vault Obsidian: `$OBSIDIAN_VAULT` (por defecto `$HOME/Obsidian/Minecraft/Minecraft`)
 - Servidor documentado: `Servidores/Navidad 2026`
 - Notas de mods: `Servidores/Navidad 2026/Mods/`
@@ -47,8 +48,11 @@ remote ni copiarse dentro del repo packwiz.
 
 ## Configs desde la instancia
 
-La instancia de pruebas de PrismLauncher está en
-`/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local/`.
+Hay dos instancias:
+- Escritorio (PrismLauncher): `/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local/`
+- Portátil (ElyPrismLauncher): `/home/badkidpmg/.local/share/ElyPrismLauncher/instances/Verticamigos base local/`
+
+Usa la instancia que exista en la máquina actual.
 
 - Las configs reales del cliente viven en `minecraft/config/`.
 - Para llevar una config al pack, copia el archivo exacto a `config/` y

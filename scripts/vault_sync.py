@@ -44,6 +44,10 @@ CONFIG_NA = "No aplica"
 VALID_CONFIG = {CONFIG_PENDING, CONFIG_DONE, CONFIG_NA}
 VALID_STATES = {"Pendiente", "Candidato", "Elegido", "Rechazado"}
 
+REPO_PATH = "/home/badkidpmg/Proyectos/Verticamigos"
+DESKTOP_INSTANCE_PATH = "/home/badkidpmg/.local/share/PrismLauncher/instances/Verticamigos test local"
+LAPTOP_INSTANCE_PATH = "/home/badkidpmg/.local/share/ElyPrismLauncher/instances/Verticamigos base local"
+
 # Configs documentadas que no se verifican automáticamente.
 # Mantener sincronizado con AGENTS.md > "Excepciones de configuración".
 CONFIG_EXCEPTIONS = {
@@ -815,6 +819,15 @@ def render_note(
     lines.append(f"| Inconsistencias | {len(report.hard_errors)} |")
     lines.append("")
 
+    lines.append("## Entornos")
+    lines.append("")
+    lines.append("| Entorno | Ruta |")
+    lines.append("| --- | --- |")
+    lines.append(f"| Repo packwiz | `{REPO_PATH}` |")
+    lines.append(f"| Escritorio (PrismLauncher) | `{DESKTOP_INSTANCE_PATH}` |")
+    lines.append(f"| Portátil (ElyPrismLauncher) | `{LAPTOP_INSTANCE_PATH}` |")
+    lines.append("")
+
     state_counts: dict[str, int] = {}
     for note in notes:
         state_counts[note.state or "sin estado"] = state_counts.get(note.state or "sin estado", 0) + 1
@@ -967,7 +980,7 @@ def render_note(
     lines.append("## Cómo actualizar")
     lines.append("")
     lines.append("```bash")
-    lines.append("cd /home/badkidpmg/Proyectos/Verticamigos")
+    lines.append(f"cd {REPO_PATH}")
     lines.append("python3 scripts/vault_sync.py")
     lines.append("python3 scripts/vault_sync.py --check")
     lines.append("```")
