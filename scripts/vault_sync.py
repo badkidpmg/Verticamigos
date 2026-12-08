@@ -557,6 +557,7 @@ def propose_links(
 @dataclass
 class Report:
     hard_errors: list[str] = field(default_factory=list)
+    strict_errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     infos: list[str] = field(default_factory=list)
     config_pending: list[tuple[Note, str]] = field(default_factory=list)
@@ -570,6 +571,10 @@ class Report:
     def error(self, message: str) -> None:
         if message not in self.hard_errors:
             self.hard_errors.append(message)
+
+    def strict_error(self, message: str) -> None:
+        if message not in self.strict_errors:
+            self.strict_errors.append(message)
 
     def warn(self, message: str) -> None:
         if message not in self.warnings:
@@ -688,7 +693,7 @@ def build_report(
             report.config_pending.append((note, note.config_reason))
             if note.state in {"Elegido", "Candidato"}:
                 if strict:
-                    report.error(
+                    report.strict_error(
                         f"{wikilink(note.name)} tiene config pendiente: {note.config_reason}."
                     )
                 else:
@@ -848,12 +853,23 @@ def render_note(
         lines.append("No hay mods en pruebas en el checkout actual.")
         lines.append("")
 
-    if report.candidate_notes:
-        lines.append("### Candidatos en ramas de prueba")
+    work_added_slugs = {mod.slug for mod in work_added}
+    extra_candidates = [
+        note
+        for note in report.candidate_notes
+        if not (note.matched_slugs and note.matched_slugs[0] in work_added_slugs)
+    ]
+    if extra_candidates:
+        lines.append("### Candidatos fuera de `main`")
+        lines.append("")
+        lines.append(
+            "No están en el checkout actual; pueden estar en otra rama `test/*` "
+            "o pendientes de instalar."
+        )
         lines.append("")
         lines.append("| Nota | Slug | Dónde está | Config |")
         lines.append("| --- | --- | --- | --- |")
-        for note in report.candidate_notes:
+        for note in extra_candidates:
             if note.matched_slugs:
                 mod = mods[note.matched_slugs[0]]
                 location = mod.location
@@ -967,6 +983,8 @@ def apply_links(proposals: list[tuple[Note, str]]) -> None:
 def print_messages(report: Report) -> None:
     for message in report.hard_errors:
         print(f"ERROR: {message}", file=sys.stderr)
+    for message in report.strict_errors:
+        print(f"ERROR (strict): {message}", file=sys.stderr)
     for message in report.warnings:
         print(f"AVISO: {message}", file=sys.stderr)
     for message in report.infos:
@@ -1069,20 +1087,9 @@ def main(argv: list[str] | None = None) -> int:
             output_path.write_text(content, encoding="utf-8")
         print_messages(report)
         if args.check:
-            if report.hard_errors:
-                print(f"Check fallido: {len(report.hard_errors)} inconsistencia(s).", file=sys.stderr)
-            elif args.strict and any(
-                note.state in {"Elegido", "Candidato"} for note, _ in report.config_pending
-            ):
-                pending = [
-                    (note, reason)
-                    for note, reason in report.config_pending
-                    if note.state in {"Elegido", "Candidato"}
-                ]
-                print(
-                    f"Check fallido: {len(pending)} config(s) pendiente(s).",
-                    file=sys.stderr,
-                )
+            failures = len(report.hard_errors) + len(report.strict_errors)
+            if failures:
+                print(f"Check fallido: {failures} problema(s).", file=sys.stderr)
             else:
                 print("Check correcto: inventario y estados coherentes.")
         else:
@@ -1093,11 +1100,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"{len(report.config_pending)} config(s) pendiente(s)."
             )
 
-    if report.hard_errors:
-        return 1
-    if args.strict and any(
-        note.state in {"Elegido", "Candidato"} for note, _ in report.config_pending
-    ):
+    if report.hard_errors or report.strict_errors:
         return 1
     return 0
 
