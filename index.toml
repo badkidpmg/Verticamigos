@@ -176,11 +176,6 @@ hash = "18d647dabd807e9e7cf1b9a38b5104151cb8cc67b596b49111fe83dd83e04e4d"
 metafile = true
 
 [[files]]
-file = "mods/windcharge-reset.pw.toml"
-hash = "53f7f8c0db58cd6c08afd745a80c1632a04b388a072cee41274582b006f7e72c"
-metafile = true
-
-[[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
