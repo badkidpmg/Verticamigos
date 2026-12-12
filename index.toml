@@ -14,7 +14,7 @@ hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
 [[files]]
 file = "config/windchargereset.json"
-hash = "68dd79f190f2b42e17f255b57164469b4c92737b1a06c7d910bde267728f9a97"
+hash = "69a07906870f058ee587e1156c3ff4c6ced5e4dedadc1f69b22a934d6cdbe412"
 
 [[files]]
 file = "config/yo_hooks/yo_hooks-client.json"
@@ -232,6 +232,10 @@ metafile = true
 file = "mods/windcharge-reset.pw.toml"
 hash = "53f7f8c0db58cd6c08afd745a80c1632a04b388a072cee41274582b006f7e72c"
 metafile = true
+
+[[files]]
+file = "mods/windchargereset-velocity-fix-1.0.0.jar"
+hash = "ff290bb45d1e0df3c053023548a98f4b2e7b451aeb8dba54498941bdcad970ca"
 
 [[files]]
 file = "mods/yacl.pw.toml"
