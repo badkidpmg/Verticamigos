@@ -1,6 +1,6 @@
 name = "Duchessentials"
 filename = "duchessentials-fabric-mc1.21.1-1.0.0.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/K3IlWN3B/versions/kHeira63/duchessentials-fabric-mc1.21.1-1.0.0.jar"
