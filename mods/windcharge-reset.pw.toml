@@ -1,0 +1,13 @@
+name = "WindCharge Reset"
+filename = "windchargereset-fabric-1.21.1-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PFd9RaTT/versions/oKBSNRIx/windchargereset-fabric-1.21.1-2.0.jar"
+hash-format = "sha512"
+hash = "74b37d36d50b9994a42d802ccacc0c69c60a6812b69401b6d64108a452258c73bf4b070dc6ed3bc12a74a4b8fcc98bb75e044961c876c68c42c47e8ee2089168"
+
+[update]
+[update.modrinth]
+mod-id = "PFd9RaTT"
+version = "oKBSNRIx"

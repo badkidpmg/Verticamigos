@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "requireAirborne": true,
+  "requireFalling": true,
+  "minFallVelocity": -0.25,
+  "minPitchDown": 55.0,
+  "minGroundDistance": 2.0,
+  "cooldownMs": 400,
+  "verticalBrakeMultiplier": 0.25,
+  "minUpwardVelocity": 0.12,
+  "maxUpwardVelocity": 0.45,
+  "horizontalMultiplier": 0.85,
+  "soundEnabled": true,
+  "soundVolume": 1.0,
+  "soundPitch": 0.67,
+  "momentumCarryoverEnabled": false,
+  "momentumTimeoutMs": 10000,
+  "carryHorizontalMomentum": true,
+  "carryVerticalMomentum": true,
+  "carryFallDistance": true
+}
