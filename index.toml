@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/aileron.json"
-hash = "df5ae243f289a2ad1321c288d88a7bdbe85371983ae9daf5fdad4571cc42bb4c"
+hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
 
 [[files]]
 file = "config/emi.css"
