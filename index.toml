@@ -67,6 +67,11 @@ hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
 metafile = true
 
 [[files]]
+file = "mods/double-jump-enchant.pw.toml"
+hash = "8f123c19c53b3a85f6bfa2a6e932d3eab3bcfde5c2b971aef138275bf2edcea6"
+metafile = true
+
+[[files]]
 file = "mods/duchessentials.pw.toml"
 hash = "0f144a54a538954f1c0ef216e95a7370b4a7e8413836b73aa012e9b2e9131c45"
 metafile = true
