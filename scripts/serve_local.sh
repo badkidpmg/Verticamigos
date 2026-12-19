@@ -9,5 +9,8 @@ if ! command -v pasta >/dev/null 2>&1; then
 fi
 
 # packwiz serve escucha en todas las interfaces. pasta lo aísla en un
-# namespace de red y sólo expone 127.0.0.1:8080 en la máquina.
-exec pasta --config-net -t "127.0.0.1/${PORT}:${PORT}" -- packwiz serve --port "${PORT}"
+# namespace de red y sólo expone 127.0.0.1 y ::1 en el puerto 8080.
+exec pasta --config-net \
+    -t "127.0.0.1/${PORT}:${PORT}" \
+    -t "::1/${PORT}:${PORT}" \
+    -- packwiz serve --port "${PORT}"
