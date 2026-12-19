@@ -275,6 +275,35 @@ servidores:
 - Las notas `Rechazado`/`Pendiente` pueden conservar su `slug_packwiz` como
   histórico aunque el mod ya no esté instalado.
 
+## Añadir mods al pack y al vault
+
+Al añadir un mod, aunque sea como candidato:
+
+1. Añádelo al checkout de pruebas (`../Verticamigos-test`, rama `test/candidates`)
+   con `packwiz modrinth add <slug>`. No lo pongas en `main` hasta que se acepte.
+2. Crea o actualiza su nota en `Servidores/<servidor>/Mods/` usando
+   `Plantillas/mod.md`. Mientras se prueba usa `estado: Candidato`; al aceptarlo,
+   `Elegido`.
+3. Documéntalo con el estilo del vault: 1-3 bullets cortos en
+   `## Qué aporta y por qué entra (o se descarta)` sobre lo que lo hace útil o
+   distinto, sin listar todas sus características. Rellena
+   `## Configuración necesaria` y `## Dependencias e incompatibilidades` con lo real.
+4. Enlaza la nota (`[[Nombre]]`) en `## Mods` del documento de diseño que le
+   corresponda dentro de `Servidores/<servidor>/Diseño/` (Social, QOL, Utilidades,
+   Administración, Worldgen, Movimiento, Progresión...). Si no existe un documento
+   adecuado, créalo con `Plantillas/diseño.md` en la carpeta temática que toque.
+5. Si el mod viene de las listas generales de `/Mods/`, mantén también su ficha en
+   `/Mods/Mods/` y su wikilink en el índice general. Si el nombre coincide con otra
+   nota del vault, enlaza con ruta para evitar ambigüedad:
+   `[[Mods/Mods/Nombre|Nombre]]` o
+   `[[Servidores/Navidad 2026/Mods/Nombre|Nombre]]`.
+6. Si el mod necesita un datapack global, usa Paxi y déjalo en
+   `config/paxi/datapacks/<nombre>/`.
+7. Ejecuta `python3 scripts/vault_sync.py`, revisa el diff y pasa
+   `python3 scripts/vault_sync.py --check`. Commitea el pack y el vault por separado.
+
+No hace falta nota para librerías o dependencias automáticas.
+
 ## Checklist antes de commitear
 
 1. `packwiz refresh` si tocaste archivos del pack a mano.
