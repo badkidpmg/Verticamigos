@@ -5,6 +5,10 @@ file = "config/aileron.json"
 hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
 
 [[files]]
+file = "config/crouch_cushion.properties"
+hash = "d654e3347515f11f89e2920cccf57104bebb812b5a3d0c634311b568f2dd442e"
+
+[[files]]
 file = "config/emi.css"
 hash = "53b389db7248573b87b23a60e59014a35270405dd4a637b98c546e5c289186fd"
 
@@ -318,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/verticamigos-companion.pw.toml"
-hash = "3dceea49f8917223f9600c4b4dc1f71f5daf93787ae9558afddcceb593e72e61"
+hash = "62cdc78d36431132ed85f9b520dbda89d3f7626767171414609a314755d8ebd1"
 metafile = true
 
 [[files]]
