@@ -88,6 +88,11 @@ hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "891ba2b03af05a2d03a969edea12c3c868f177dc2deff8ea322dc0ce66345ae3"
+metafile = true
+
+[[files]]
 file = "mods/double-jump-enchant.pw.toml"
 hash = "8f123c19c53b3a85f6bfa2a6e932d3eab3bcfde5c2b971aef138275bf2edcea6"
 metafile = true
@@ -175,6 +180,11 @@ metafile = true
 [[files]]
 file = "mods/gouge.pw.toml"
 hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
 
 [[files]]
