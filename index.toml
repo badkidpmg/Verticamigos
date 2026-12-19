@@ -57,6 +57,11 @@ hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
 metafile = true
 
 [[files]]
+file = "mods/clifftree.pw.toml"
+hash = "b80a524900a2ad74fcd515d81b4764aa5dfb43fdaa9f308a55076d17707541eb"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
 metafile = true
@@ -112,6 +117,11 @@ hash = "8dadb4e8c8b43618f4f06c5e1dcda3309e2c1f33128d6d2f283a877987200ab9"
 metafile = true
 
 [[files]]
+file = "mods/emoji-type.pw.toml"
+hash = "deb2af943ebcceb5b2d5d50c1c50b9d5921d75d30170dfe1f019a9c1e596ef60"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "1ed7a6439d9c3cd9bc8e7db6a4362eb710de0f4da90b619f883e99f5765e96c0"
 metafile = true
@@ -162,6 +172,11 @@ hash = "fca1e3549c91656de49241b967d3e693d3ed11d1181a6b651f0aef38c5aa2c65"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
@@ -169,6 +184,11 @@ metafile = true
 [[files]]
 file = "mods/modular-muskets.pw.toml"
 hash = "e14003a01527c44aededec240755152b414e786ffc37332b90ff3b9f469a0a27"
+metafile = true
+
+[[files]]
+file = "mods/no-telemetry.pw.toml"
+hash = "c5e7e0a3de03c138f587fc56dca70013978677e0cde2ad19024dc798178a49bd"
 metafile = true
 
 [[files]]
@@ -212,6 +232,11 @@ hash = "4120911411ca3ca3bbe5b0058fa8b22f2f3438de2b025201e9203add5d94c957"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "de46d84147e489e654a3627c40bfeaff66af7896fb7b9bc87eb7ea4cccf30a85"
+metafile = true
+
+[[files]]
 file = "mods/slide.pw.toml"
 hash = "f484103e1e9d500cbe26d27c2579d0960be3e780197c2624dc07ba6b4dc09dea"
 metafile = true
@@ -224,6 +249,11 @@ metafile = true
 [[files]]
 file = "mods/tieredz.pw.toml"
 hash = "ee6c20ec310168b0939c2024c92582fde4e3b17f029bbdfe4ef8719ad94b10c2"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "a8d6d924b7b2b2e6c0cdfaf76bc54e1d4a7cf04351b06b66a2fa6dc959beeb93"
 metafile = true
 
 [[files]]
@@ -252,6 +282,11 @@ hash = "53f7f8c0db58cd6c08afd745a80c1632a04b388a072cee41274582b006f7e72c"
 metafile = true
 
 [[files]]
+file = "mods/wits.pw.toml"
+hash = "df224cc503e7289ffc13de4a6a443c1e2a5c7c6050d70b9fcafc69400c1e715a"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
@@ -269,6 +304,11 @@ metafile = true
 [[files]]
 file = "mods/ziplines-rezipped.pw.toml"
 hash = "f884d34b92a6ee6dda5409f398643dee29a5e20cb2a9284abfc18d2be90af806"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "96f866de9f3ebaa42dfcb92392684c241ff189f82ce24c3e7a32c1d0b8f37db8"
 metafile = true
 
 [[files]]
