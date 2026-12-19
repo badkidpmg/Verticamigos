@@ -13,6 +13,18 @@ file = "config/firstperson.json"
 hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
 
 [[files]]
+file = "config/paxi/datapacks/navidad_fall_distance/data/minecraft/tags/function/tick.json"
+hash = "af2355b602c913e16822a51c40427abe6741b8dba961ba21c9328da3fff899ef"
+
+[[files]]
+file = "config/paxi/datapacks/navidad_fall_distance/data/verticamigos/function/tick.mcfunction"
+hash = "badb025e7dc6400af4e0a26b8e3aff4b48c2ac9c7e79f7ca26bc54586247035b"
+
+[[files]]
+file = "config/paxi/datapacks/navidad_fall_distance/pack.mcmeta"
+hash = "a9da386a0b8444a102d6e5481a908a9803f7e104a8ea6c59162b2f2f27b26aba"
+
+[[files]]
 file = "config/ricoshot.json"
 hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
 
@@ -202,6 +214,11 @@ hash = "013dca1bafa6658c3a25872ee02c35d268e1632c6fb8a694504e283c829c5e64"
 metafile = true
 
 [[files]]
+file = "mods/paxi.pw.toml"
+hash = "4d327db95d15a81aa38ca20bcdfd573a0537360c898622d13b263b2d9c06cd8d"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
@@ -304,6 +321,11 @@ metafile = true
 [[files]]
 file = "mods/yosbr.pw.toml"
 hash = "649c259a4777ba1b544b69d04a79f2b1b0e1a3c520033cc86a3c14d5fa53564a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "b30757f7f10735b8eb53112494685bf9e5934d8df8729472f2827e1aa2197949"
 metafile = true
 
 [[files]]
