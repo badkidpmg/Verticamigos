@@ -162,11 +162,6 @@ hash = "fca1e3549c91656de49241b967d3e693d3ed11d1181a6b651f0aef38c5aa2c65"
 metafile = true
 
 [[files]]
-file = "mods/mermod.pw.toml"
-hash = "ad40ee8780147f0600ac1559991acde55b0f35bff282cb26bc3df0b6ec34ae8f"
-metafile = true
-
-[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
