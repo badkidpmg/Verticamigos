@@ -1,0 +1,13 @@
+name = "Double Jump Enchant"
+filename = "doublejumpenchant-fabric-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ktu67fXz/versions/cmqTObCd/doublejumpenchant-fabric-1.21.1-1.4.1.jar"
+hash-format = "sha512"
+hash = "7804727be7600d44315b7be8d7ada53c6c21d7f1fa8bbfe69386af947333fdcec71f69777484a3cc90cf339062660123cb56998a669188f443e6f248ed001f3d"
+
+[update]
+[update.modrinth]
+mod-id = "Ktu67fXz"
+version = "cmqTObCd"

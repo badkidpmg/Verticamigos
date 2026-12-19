@@ -47,11 +47,6 @@ hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
 
 [[files]]
-file = "mods/air-jump-enchantment.pw.toml"
-hash = "30c60fb397a9d0ed349a5a7630d8dca84dfe7f482a4b3f4f83d158d6feec5c74"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -69,6 +64,11 @@ metafile = true
 [[files]]
 file = "mods/crouch-cushion.pw.toml"
 hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
+metafile = true
+
+[[files]]
+file = "mods/double-jump-enchant.pw.toml"
+hash = "8f123c19c53b3a85f6bfa2a6e932d3eab3bcfde5c2b971aef138275bf2edcea6"
 metafile = true
 
 [[files]]
