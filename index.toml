@@ -373,7 +373,7 @@ metafile = true
 
 [[files]]
 file = "prismpack/Verticamigos base.zip"
-hash = "0515bb5f220a706199f44e6e2a0ed980138c177348ffe0778aa29dc8fc51bdbf"
+hash = "4f3b7912896b4230d158f288d4f18c450fd54e9300e738ffe6475a5928ca6609"
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
