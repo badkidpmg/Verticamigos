@@ -196,6 +196,11 @@ hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
 metafile = true
 
 [[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "95b8b79bfbf4b8c00ab75f6f2026da22f800908cb577068dacf789beb9eb8e03"
+metafile = true
+
+[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
@@ -223,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "20da4126e52abaf61ada60d0d933a0b8b843b3b314351985b0edadfb28ca180e"
 metafile = true
 
 [[files]]

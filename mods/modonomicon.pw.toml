@@ -1,0 +1,13 @@
+name = "Modonomicon"
+filename = "modonomicon-1.21.1-fabric-1.123.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/692GClaE/versions/bM1rrVPP/modonomicon-1.21.1-fabric-1.123.4.jar"
+hash-format = "sha512"
+hash = "1687bce040ab1cceac54fc4be453728868f7f331327debb5b5bd3e29e290e36b226d51dba32c85ffef48380850346091b6f93e254f4da3ca5031fcc72a363c4f"
+
+[update]
+[update.modrinth]
+mod-id = "692GClaE"
+version = "bM1rrVPP"
