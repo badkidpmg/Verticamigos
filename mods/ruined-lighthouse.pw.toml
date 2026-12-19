@@ -1,0 +1,13 @@
+name = "Ruined Lighthouse"
+filename = "ruined_lighthouse-1.0.0 Fabric 1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iL1XCFN3/versions/DiTOxTDD/ruined_lighthouse-1.0.0%20Fabric%201.21.1.jar"
+hash-format = "sha512"
+hash = "d566559f219c69bfe9c8a8a4c040b015ae8b8d0ade3d4a55a4a66c2e693a99062c61c182864eaaf17845675706ff3719e70b6f8ce9c8372bb7e2a487a14af305"
+
+[update]
+[update.modrinth]
+mod-id = "iL1XCFN3"
+version = "DiTOxTDD"

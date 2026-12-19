@@ -96,6 +96,11 @@ hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
 metafile = true
 
 [[files]]
+file = "mods/decubed-dungeons.pw.toml"
+hash = "2e5af28ae32fb72048e8bbe0e21e49193885e51a448107b8bb29c76713c24ff6"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "891ba2b03af05a2d03a969edea12c3c868f177dc2deff8ea322dc0ce66345ae3"
 metafile = true
@@ -273,6 +278,16 @@ metafile = true
 [[files]]
 file = "mods/rope.pw.toml"
 hash = "68f01c31c5fa2cb41085afd7e0c6c88dbf4284aabd8f05ac6fdee6524e4500bd"
+metafile = true
+
+[[files]]
+file = "mods/ruined-lighthouse.pw.toml"
+hash = "f4f4122050d97b44e62cfdbab5e35095a7e0c73a572bb478cbc90c796c3830cd"
+metafile = true
+
+[[files]]
+file = "mods/shellbound-for-airship.pw.toml"
+hash = "ed6d9e8704c1144f9c60604a246b1a838d6a5d57d0c54fdd17322afb32f3cc4a"
 metafile = true
 
 [[files]]
