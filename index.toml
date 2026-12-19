@@ -29,6 +29,10 @@ file = "config/ricoshot.json"
 hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
 
 [[files]]
+file = "config/tectonic.json"
+hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
+
+[[files]]
 file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
 hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
@@ -66,6 +70,11 @@ metafile = true
 [[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
+file = "mods/clifftree.pw.toml"
+hash = "b80a524900a2ad74fcd515d81b4764aa5dfb43fdaa9f308a55076d17707541eb"
 metafile = true
 
 [[files]]
@@ -129,6 +138,11 @@ hash = "deb2af943ebcceb5b2d5d50c1c50b9d5921d75d30170dfe1f019a9c1e596ef60"
 metafile = true
 
 [[files]]
+file = "mods/endercon.pw.toml"
+hash = "acd5b50545fa0291f143ace731c25a562961afe5428845b51d2683199ecbf564"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
@@ -176,6 +190,11 @@ metafile = true
 [[files]]
 file = "mods/libz.pw.toml"
 hash = "fca1e3549c91656de49241b967d3e693d3ed11d1181a6b651f0aef38c5aa2c65"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "df8cbeefda24df6919470003477fcd478ee7916b30b7b3f6de4fef5153315226"
 metafile = true
 
 [[files]]
@@ -249,6 +268,11 @@ hash = "de46d84147e489e654a3627c40bfeaff66af7896fb7b9bc87eb7ea4cccf30a85"
 metafile = true
 
 [[files]]
+file = "mods/sky-villages.pw.toml"
+hash = "f4380ece762512153d946f207cb73702c6d1ca3a884a15df386bc6f12e08789e"
+metafile = true
+
+[[files]]
 file = "mods/slide.pw.toml"
 hash = "f484103e1e9d500cbe26d27c2579d0960be3e780197c2624dc07ba6b4dc09dea"
 metafile = true
@@ -256,6 +280,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "f1bfac1c5060b9e0ec9166de25bce8305d16dee48fb31583380567c37ee6b349"
 metafile = true
 
 [[files]]
