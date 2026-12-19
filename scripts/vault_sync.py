@@ -1005,6 +1005,40 @@ def default_vault() -> Path:
     return Path.home() / "Obsidian/Minecraft/Minecraft"
 
 
+def prune_rejected_links(design_dir: Path, names: list[str]) -> dict[Path, str]:
+    """Calcula los archivos de Diseño sin enlaces a notas Rechazado."""
+    if not design_dir.is_dir() or not names:
+        return {}
+    patterns = [
+        re.compile(
+            rf"\[\[\s*{re.escape(name)}(?:\s*\\?[#|][^\]]*)?\s*\]\]",
+            re.IGNORECASE,
+        )
+        for name in sorted(set(names))
+        if name.strip()
+    ]
+    changes: dict[Path, str] = {}
+    for path in sorted(design_dir.rglob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        kept: list[str] = []
+        changed = False
+        for line in original.splitlines(keepends=True):
+            updated = line
+            for pattern in patterns:
+                updated = pattern.sub("", updated)
+            if updated == line:
+                kept.append(line)
+                continue
+            changed = True
+            content = re.sub(r"^\s*(?:[-*+]|\d+[.)])?\s*", "", updated).strip()
+            if content:
+                kept.append(updated)
+        updated_text = "".join(kept)
+        if changed and updated_text != original:
+            changes[path] = updated_text
+    return changes
+
+
 def apply_links(proposals: list[tuple[Note, str]]) -> None:
     for note, slug in proposals:
         if note.slug:
@@ -1095,6 +1129,10 @@ def main(argv: list[str] | None = None) -> int:
             resolved, mod_to_notes, candidates = match_notes(notes, mods)
             proposals = propose_links(notes, candidates, mod_to_notes)
 
+    design_dir = vault / "Servidores" / args.server / "Diseño"
+    rejected_names = sorted({note.name for note in notes if note.state == "Rechazado"})
+    design_changes = prune_rejected_links(design_dir, rejected_names)
+
     report = build_report(notes, mods, resolved, mod_to_notes, candidates, args.strict)
     content = render_note(pack, mods, notes, resolved, report, args.server)
 
@@ -1110,8 +1148,17 @@ def main(argv: list[str] | None = None) -> int:
                 f"{len(proposals)} nota(s) con `slug_packwiz` vacío y emparejamiento único; "
                 "puedes ejecutar `--link-notes`."
             )
+        for path in design_changes:
+            report.error(
+                f"`{path.relative_to(vault)}` enlaza a un mod `Rechazado`; "
+                "ejecuta el script sin `--check` para quitar el enlace."
+            )
 
     if args.dry_run:
+        for path in design_changes:
+            report.info(
+                f"Se quitarían enlaces a mods rechazados en `{path.relative_to(vault)}`."
+            )
         print_messages(report)
         print("\n===== Packwiz.md (dry-run) =====\n")
         print(content)
@@ -1123,6 +1170,13 @@ def main(argv: list[str] | None = None) -> int:
                 output_path.parent.mkdir(parents=True, exist_ok=True)
                 output_path.write_text(content, encoding="utf-8")
                 changed = True
+            for path, updated_text in design_changes.items():
+                path.write_text(updated_text, encoding="utf-8")
+            if design_changes:
+                print(
+                    f"Eliminados enlaces a mods rechazados en "
+                    f"{len(design_changes)} archivo(s) de Diseño."
+                )
         print_messages(report)
         if args.check:
             failures = len(report.hard_errors) + len(report.strict_errors)
