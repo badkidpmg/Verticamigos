@@ -95,9 +95,9 @@ El script usa `$OBSIDIAN_VAULT` o, si no está definida,
 - No sirvas `main` y candidatos a la vez: sólo puede haber un servidor en
   `8080`.
 - Sirve sólo en local con `scripts/serve_local.sh` y la URL
-  `http://localhost:8080/pack.toml`. El script usa `pasta` para aislar
-  `packwiz serve` y exponer únicamente `127.0.0.1:8080`; no abras el puerto en
-  el firewall.
+  `http://localhost:8080/pack.toml` (escucha en `127.0.0.1` y `::1`). El script
+  usa `pasta` para aislar `packwiz serve` y no abrir el puerto al exterior; no
+  abras el puerto en el firewall.
 - Deja el servidor en segundo plano cuando el usuario vaya a probar; el usuario
   no debe tener que mantener otra terminal.
 
