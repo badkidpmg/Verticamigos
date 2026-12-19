@@ -77,7 +77,7 @@ Usa la instancia que exista en la máquina actual.
 | Actualizar todos | `packwiz update --all` |
 | Quitar | `packwiz remove <slug>` |
 | Refrescar índice | `packwiz refresh` |
-| Servidor local | `packwiz serve` |
+| Servidor local | `scripts/serve_local.sh` |
 | Exportar | `packwiz mr export -o /tmp/verticamigos.mrpack` |
 | Sincronizar vault | `python3 scripts/vault_sync.py` |
 | Comprobar vault | `python3 scripts/vault_sync.py --check` |
@@ -89,11 +89,23 @@ usuario pide una actualización completa.
 El script usa `$OBSIDIAN_VAULT` o, si no está definida,
 `$HOME/Obsidian/Minecraft/Minecraft`. Para otro vault, pasa `--vault RUTA`.
 
+## Servidor local de pruebas
+
+- Usa siempre el puerto `8080`, tanto para `main` como para `test/*`.
+- No sirvas `main` y candidatos a la vez: sólo puede haber un servidor en
+  `8080`.
+- Sirve sólo en local con `scripts/serve_local.sh` y la URL
+  `http://localhost:8080/pack.toml`. El script usa `pasta` para aislar
+  `packwiz serve` y exponer únicamente `127.0.0.1:8080`; no abras el puerto en
+  el firewall.
+- Deja el servidor en segundo plano cuando el usuario vaya a probar; el usuario
+  no debe tener que mantener otra terminal.
+
 ## Flujo de desarrollo
 
 1. **Idea** → nota con `estado: Pendiente`.
 2. **Prueba** → `estado: Candidato`, rama `test/<nombre>` o worktree, `packwiz add`,
-   configurar, `packwiz serve`.
+   configurar, `scripts/serve_local.sh`.
 3. **Aceptar** → `estado: Elegido`, merge de la rama en `main`, commit y push.
 4. **Rechazar** → `estado: Rechazado`, borrar rama/worktree, nunca merge.
 5. **Config** → documentar en la nota, implementar en `config/`, commitear con el
@@ -110,7 +122,7 @@ cd ../Verticamigos-test
 # Añadir el mod y su config
 packwiz modrinth add <slug>
 packwiz refresh
-packwiz serve
+scripts/serve_local.sh
 ```
 
 Si se acepta:
