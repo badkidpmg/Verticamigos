@@ -45,6 +45,10 @@ file = "config/yo_hooks/yo_hooks-client.json"
 hash = "d504094710bdd020737243945b5b47e6ab5b750e02c6b86a210b103ec4b08d56"
 
 [[files]]
+file = "config/yosbr/config/iris.properties"
+hash = "7588e4725aca888818cf7b9f6e1216f130fa047a92c47fc0042855ac5e319ce5"
+
+[[files]]
 file = "config/yosbr/options.txt"
 hash = "73522c21c45cbfbc2fc03bb79a0d27f25c14f30afd6a5fd7a534ee728c3dcea5"
 
