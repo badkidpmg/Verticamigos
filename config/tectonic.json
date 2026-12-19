@@ -1,0 +1,12 @@
+{
+  "minor_version": 1,
+  "general": {
+    "mod_enabled": true
+  },
+  "global_terrain": {
+    "vertical_scale": 1.125
+  },
+  "continents": {
+    "erosion_scale": 0.4
+  }
+}
