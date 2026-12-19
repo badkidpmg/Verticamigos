@@ -211,6 +211,7 @@ El script:
 - empareja mods con notas por `slug_packwiz`, nombre normalizado o URL;
 - comprueba `estado` contra `main`;
 - comprueba configs documentadas contra `config/`;
+- elimina enlaces `[[...]]` a mods `Rechazado` en `Servidores/<servidor>/Diseño/`;
 - regenera `Servidores/Navidad 2026/Packwiz.md`.
 
 Opciones:
