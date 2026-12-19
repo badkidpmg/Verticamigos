@@ -69,11 +69,6 @@ hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
 metafile = true
 
 [[files]]
-file = "mods/clifftree.pw.toml"
-hash = "b80a524900a2ad74fcd515d81b4764aa5dfb43fdaa9f308a55076d17707541eb"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
@@ -181,11 +176,6 @@ metafile = true
 [[files]]
 file = "mods/libz.pw.toml"
 hash = "fca1e3549c91656de49241b967d3e693d3ed11d1181a6b651f0aef38c5aa2c65"
-metafile = true
-
-[[files]]
-file = "mods/lithostitched.pw.toml"
-hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
 metafile = true
 
 [[files]]
