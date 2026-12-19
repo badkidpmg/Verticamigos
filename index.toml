@@ -284,6 +284,10 @@ hash = "a17763690bb43a875602809d78127c96482bebd5e4eebdc2889f625cc9460e96"
 metafile = true
 
 [[files]]
+file = "mods/verticamigos-companion-2.0.0.jar"
+hash = "78d8a338afd4211661f4c96d4090052fb40562fb4818452e97645dfd4ef27799"
+
+[[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
 metafile = true
@@ -291,11 +295,6 @@ metafile = true
 [[files]]
 file = "mods/wind-charged-weaponry.pw.toml"
 hash = "18d647dabd807e9e7cf1b9a38b5104151cb8cc67b596b49111fe83dd83e04e4d"
-metafile = true
-
-[[files]]
-file = "mods/windcharge-reset-companion.pw.toml"
-hash = "298c14741f78adcae517cb6937507745f67ab541a76f3691e23638ab2ef3c296"
 metafile = true
 
 [[files]]
