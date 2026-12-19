@@ -1,3 +1,6 @@
 .github/
 .gitignore
+AGENTS.md
 scripts/
+__pycache__/
+*.pyc

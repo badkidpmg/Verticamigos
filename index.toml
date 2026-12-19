@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aileron.json"
+hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
+
+[[files]]
+file = "config/emi.css"
+hash = "53b389db7248573b87b23a60e59014a35270405dd4a637b98c546e5c289186fd"
+
+[[files]]
 file = "config/firstperson.json"
 hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
 
