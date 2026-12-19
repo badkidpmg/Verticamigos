@@ -372,5 +372,25 @@ file = "prismpack/Verticamigos base.zip"
 hash = "0515bb5f220a706199f44e6e2a0ed980138c177348ffe0778aa29dc8fc51bdbf"
 
 [[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "d8818f61290c3c9dfec723e8505ee24c8952437b3c3f02a0628350286cf5ae20"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "1e4109987a9d4b0bab4302601e08b365b0e3d5b3a39b14b7134f8655c29a6bcc"
+metafile = true
+
+[[files]]
+file = "shaderpacks/rethinking-voxels.pw.toml"
+hash = "0a3f01f56afd065dc65dffb073b4fc5f9ae031aaef08d95d9df92e0093ac8504"
+metafile = true
+
+[[files]]
 file = "unsup.toml"
-hash = "714a9ba15e22c9c6c2bbb18eaba08297c767502103e6047cf8ec560103c3141d"
+hash = "72b7f374bbbf08bf98002ff220e720d09a17f9085f12c54a053ae6748db97c9e"

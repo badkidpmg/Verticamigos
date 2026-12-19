@@ -19,3 +19,15 @@ flavors = "high_end"
 
 [metafile.distanthorizons]
 flavors = "high_end"
+
+[metafile.complementary-reimagined]
+flavors = "high_end"
+
+[metafile.bsl-shaders]
+flavors = "high_end"
+
+[metafile.photon-shader]
+flavors = "high_end"
+
+[metafile.rethinking-voxels]
+flavors = "high_end"
