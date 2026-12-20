@@ -61,6 +61,14 @@ file = "config/zipline.json"
 hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
 
 [[files]]
+file = "images/prismlaunchericon.png"
+hash = "45c4ec9e9e7a09dc98c5ccdc3ce34f0e1529b088d51368a67a08989cef3a15fa"
+
+[[files]]
+file = "images/server-icon.png"
+hash = "91aa918a7b6d65b680e8436daebb68fa451b2ab628fcff5b8dda623ed66a0ee2"
+
+[[files]]
 file = "mods/adaptive-difficulty-fabric-compat.pw.toml"
 hash = "9f855add6f314b9de2789c31b8d5b40552814a069d09a1b15a0558d325119578"
 metafile = true
@@ -401,8 +409,12 @@ hash = "96f866de9f3ebaa42dfcb92392684c241ff189f82ce24c3e7a32c1d0b8f37db8"
 metafile = true
 
 [[files]]
-file = "prismpack/Verticamigos base.zip"
-hash = "4f3b7912896b4230d158f288d4f18c450fd54e9300e738ffe6475a5928ca6609"
+file = "prismpack/Verticamigos.zip"
+hash = "e7a04cbda0d600af426561ccb5ad1b687a2f12a6b0f6882166aa78beb2daa889"
+
+[[files]]
+file = "server-icon.png"
+hash = "91aa918a7b6d65b680e8436daebb68fa451b2ab628fcff5b8dda623ed66a0ee2"
 
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
