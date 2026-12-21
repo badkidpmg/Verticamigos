@@ -121,6 +121,11 @@ hash = "015053563a1d8ef3334560cd27f8e832935a26a96f151f059f814092b8db50a2"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "17fc9c6cab5ae0ea6973440f143ad6ffa4e5d373749c80077b631dbbe4df3f3b"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -138,6 +143,16 @@ metafile = true
 [[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/boat-through-lilies.pw.toml"
+hash = "af675dde9d89ac29b830ca2ce28c92d8364a80cbead1e48ca8bdd635cde6e376"
+metafile = true
+
+[[files]]
+file = "mods/bundle-as-quiver.pw.toml"
+hash = "7010e7233694242c654bf8b2bf8bfb9f4a872f6f08a28fd5e14a8dadcdc6048d"
 metafile = true
 
 [[files]]
@@ -161,8 +176,23 @@ hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
 
 [[files]]
+file = "mods/companion.pw.toml"
+hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
+metafile = true
+
+[[files]]
 file = "mods/crouch-cushion.pw.toml"
 hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
+metafile = true
+
+[[files]]
+file = "mods/crowbar.pw.toml"
+hash = "573f78ec7d24154890c128b3f56f3e84794073e6aad554eeffd64fbedcda00a7"
+metafile = true
+
+[[files]]
+file = "mods/death-stone.pw.toml"
+hash = "81a6efd99eec49639b073d2a5edd53694c2825539baa1543fe0658989faf8b39"
 metafile = true
 
 [[files]]
@@ -276,6 +306,11 @@ hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
 metafile = true
 
 [[files]]
+file = "mods/frostbytes-skip-server-movement-check.pw.toml"
+hash = "c1984329d0f4f69cec92b2d3a80b88092642db35c338500579516a534998b915"
+metafile = true
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
 metafile = true
@@ -308,6 +343,11 @@ metafile = true
 [[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
+metafile = true
+
+[[files]]
+file = "mods/kiwi.pw.toml"
+hash = "498994551f645611883f8fe3aca15bb2a16844e024904405c9bbfb5ec749fc84"
 metafile = true
 
 [[files]]
@@ -436,6 +476,11 @@ hash = "88d0940d7ad2c7dc63b1ce6b6b260587bcc3063a7e7ac4db670223b933e8336d"
 metafile = true
 
 [[files]]
+file = "mods/remember-me.pw.toml"
+hash = "b2c0edf23c68dbe97497edb8ca473f44e955a1d404ca8383aa019f5e271c719a"
+metafile = true
+
+[[files]]
 file = "mods/ricoshot-compat.pw.toml"
 hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
 metafile = true
@@ -453,6 +498,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "fc0eeaed7e90e314b14359b6c1bfcca60668d134ae31744c5da1d457e54a5b20"
 metafile = true
 
 [[files]]
@@ -538,6 +588,11 @@ metafile = true
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
+metafile = true
+
+[[files]]
+file = "mods/wind-charge-optimizer.pw.toml"
+hash = "bfc99fe7cea4dc331e8863ec265a3309f10485ac4f3fc2ec1055863059e5a04a"
 metafile = true
 
 [[files]]
