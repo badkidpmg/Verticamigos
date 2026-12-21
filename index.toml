@@ -642,6 +642,11 @@ hash = "76d0b0edc32c0ff12d2bff9a5c1e6422d2849f37721baaa536f87c92735579de"
 metafile = true
 
 [[files]]
+file = "mods/pirate-shop-token-animation.pw.toml"
+hash = "c42dc1f9442bd78debc21c682ad91ca115f72ff5e75697d9b10b0a58ff6c02bc"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
