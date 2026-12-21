@@ -337,6 +337,21 @@ hash = "78616952a07e7a09c80301e2780018183655a248d0a06a51efa75f546c25d16f"
 metafile = true
 
 [[files]]
+file = "mods/envelope.pw.toml"
+hash = "4e2eeb7938db3ea3bfb37a8e3bf5b493a8ff6301789e636f30a8dfcb1fccac81"
+metafile = true
+
+[[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "a7a48611cc432ef7f2aa8f0160cc9f1ced9bbda57cc9ebb404a2829b15f6148b"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "20af764affa7c65142b1adc0055f718a98abbd1f45ac6e11b2a9d7e2ddef7c60"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
@@ -362,8 +377,18 @@ hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
+file = "mods/fireflight.pw.toml"
+hash = "f3697eedc592add8e0e642dea8f4dfa0765261505259d1b8aa38e495ce22baea"
+metafile = true
+
+[[files]]
 file = "mods/first-person-model.pw.toml"
 hash = "2918fe2177e50df2a10be1539cc2db3f9b555577ed2ae3e6de351eb2b8fdbd38"
+metafile = true
+
+[[files]]
+file = "mods/food-pouch.pw.toml"
+hash = "0ce17f74c458f0ebf3eb012528c68c80c9faad77d76ed4c0cec848d56062dd34"
 metafile = true
 
 [[files]]
@@ -539,6 +564,11 @@ metafile = true
 [[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "88d0940d7ad2c7dc63b1ce6b6b260587bcc3063a7e7ac4db670223b933e8336d"
+metafile = true
+
+[[files]]
+file = "mods/remapped.pw.toml"
+hash = "c6d065400201339ef97a2925595170b034d71f4acbf185591b48ca5d1511ebff"
 metafile = true
 
 [[files]]

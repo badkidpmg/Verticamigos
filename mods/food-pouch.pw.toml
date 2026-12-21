@@ -1,0 +1,13 @@
+name = "Food Pouch"
+filename = "foodpouch-1.21.1-fabric-0.1.2-alpha.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/w1NPtrg6/versions/15b9eJGh/foodpouch-1.21.1-fabric-0.1.2-alpha.jar"
+hash-format = "sha512"
+hash = "b1e46498d91dd395acb4414feb9794699eb4973febf525910fd0db7f3ef4e2c11cb0f266c47557c4c0dde2988d3f7c80903498ab12192a78e93050af1ee4dad1"
+
+[update]
+[update.modrinth]
+mod-id = "w1NPtrg6"
+version = "15b9eJGh"
