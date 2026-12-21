@@ -1,15 +1,15 @@
 name = "Verticamigos Companion"
-filename = "verticamigos-companion-2.3.0.jar"
+filename = "verticamigos-companion-2.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/badkidpmg/verticamigos-companion/releases/download/v2.3.0/verticamigos-companion-2.3.0.jar"
+url = "https://github.com/badkidpmg/verticamigos-companion/releases/download/v2.3.1/verticamigos-companion-2.3.1.jar"
 hash-format = "sha512"
-hash = "aa5ed2953cd1a8867eb99fad90ca96a475e7f1c674c1bbb2539760f912645e9c82c7a0bacd6a7936c49a3ffa7eda106770c228a056e75be0b3f8dc3b8cfb142e"
+hash = "39cfbbb37c279560f224c068db2276d5e080fdd4468a0631c61364878dcf03fc460627ba0598e75c1835e0ef152e42efea4f008061dc0baefcf45cdee8297242"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "badkidpmg/verticamigos-companion"
-tag = "v2.3.0"
+tag = "v2.3.1"
