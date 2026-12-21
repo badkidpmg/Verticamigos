@@ -3,9 +3,9 @@ filename = "pstoken_mod-0.3-1.21.1_Fabric.jar"
 side = "client"
 
 [download]
+url = "https://www.curseforge.com/api/v1/mods/1791636/files/10187076/download"
 hash-format = "sha1"
 hash = "4e308b48ca8af589c0b073cf10aa191d39db372e"
-mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
