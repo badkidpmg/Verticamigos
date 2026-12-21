@@ -4,3 +4,4 @@ AGENTS.md
 scripts/
 __pycache__/
 *.pyc
+patches/
