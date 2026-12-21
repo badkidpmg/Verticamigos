@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/PandaAntiDupe.json"
+hash = "1d9c8c8ba761efebb6bc5a9cf2bcd020a28e1c43d30908f6a1cd705e8b965892"
+
+[[files]]
 file = "config/access_denied/dimension/minecraft_the_end.json"
 hash = "d401438ec2a23be8d50b0312c16860643618bb1074adf433a65fdcf0d425ccef"
 
@@ -47,6 +51,10 @@ hash = "b3a505b3ce392c1bf59d08f17dbf8bd785dad0377d6fcd6e50d12644a98a8e75"
 [[files]]
 file = "config/gravestones.json"
 hash = "ae077638882b2ad23cfeef22563a55a1ca8acfced8ec8e7cd0d09591dbaf8c90"
+
+[[files]]
+file = "config/justenoughbackups.json"
+hash = "e025fbbe691589979e203518edffc6a4b8c281347c37432f02e0188c2f207863"
 
 [[files]]
 file = "config/mapstitch/config.toml"
@@ -321,6 +329,11 @@ hash = "582070fa54fe1743a837c0351eee7ea4a79080e647d5438656d372ae9433b272"
 metafile = true
 
 [[files]]
+file = "mods/easyauth.pw.toml"
+hash = "4e0be59d50be4534dba5d38fe581a7db28c7852e760cd0bacb565f1656642ed3"
+metafile = true
+
+[[files]]
 file = "mods/ebe.pw.toml"
 hash = "b1f89407254a20cde6c60994a6315bd841b7f562669a1d29b436ec97463ff2ae"
 metafile = true
@@ -486,6 +499,11 @@ hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
 
 [[files]]
+file = "mods/justenoughbackups-jeb.pw.toml"
+hash = "ab6ae0bc5ec56e54b3f3cedb0361c1398ca246308ba9c2c80d536031446e5189"
+metafile = true
+
+[[files]]
 file = "mods/kiwi.pw.toml"
 hash = "498994551f645611883f8fe3aca15bb2a16844e024904405c9bbfb5ec749fc84"
 metafile = true
@@ -588,6 +606,16 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "c517b903b17426346733da0d0a1bae5da16dc5710ccc465c1fb0a6f4b15860e7"
+metafile = true
+
+[[files]]
+file = "mods/offline-tab-head.pw.toml"
+hash = "aa3c7d531a2deecc10ad3434fc4192fba380d5b1280c24333d349af494d9cc24"
+metafile = true
+
+[[files]]
+file = "mods/pandaantidupe.pw.toml"
+hash = "8cd42f1aea714572022377748b82e13bae1b5717ab92b1f665803dc09360d9c6"
 metafile = true
 
 [[files]]
@@ -723,6 +751,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
+metafile = true
+
+[[files]]
+file = "mods/stackdeobf.pw.toml"
+hash = "b97b297fab12e137c58874ae776402cfa29374c8ff50c9f18ef27442b65336e6"
 metafile = true
 
 [[files]]

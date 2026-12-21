@@ -1,0 +1,13 @@
+name = "EasyAuth"
+filename = "easyauth-mc1.21-3.5.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/aZj58GfX/versions/uUtIhUub/easyauth-mc1.21-3.5.3.jar"
+hash-format = "sha512"
+hash = "0f4736827f9c8c423c78c850b3b05970e8880990fc3895cea1bfade78b7bf6a7b577fe199bccf8f0ac4ff66615e933243096dd4bbd17f9258b662e003ddfb83a"
+
+[update]
+[update.modrinth]
+mod-id = "aZj58GfX"
+version = "uUtIhUub"
