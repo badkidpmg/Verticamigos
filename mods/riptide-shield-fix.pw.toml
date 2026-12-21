@@ -1,0 +1,13 @@
+name = "Riptide Shield Fix"
+filename = "riptideshieldfix-1.1.0+1.20.5+A.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pu0BaLmL/versions/Oue4SgZI/riptideshieldfix-1.1.0%2B1.20.5%2BA.jar"
+hash-format = "sha512"
+hash = "201df70d7b071069ce817abb4a71f52df0e02e4496a201990dd5a3314afbf1f98ff62c653185476c3b5a30ba58cbd857440cd1a090867a4c6d2c98a268a72270"
+
+[update]
+[update.modrinth]
+mod-id = "pu0BaLmL"
+version = "Oue4SgZI"
