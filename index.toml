@@ -38,7 +38,7 @@ hash = "53b389db7248573b87b23a60e59014a35270405dd4a637b98c546e5c289186fd"
 
 [[files]]
 file = "config/enhanced_bes.properties"
-hash = "f324ef3ab4d10291bdacabc7a6cdde8bf0d3355ea3ac18a1cc917c596bcf0bb1"
+hash = "d289bb090663b1ecfab73b13c1c96dc906373564353492cfcf396a1b7b5ed222"
 
 [[files]]
 file = "config/fireflight-server.toml"
