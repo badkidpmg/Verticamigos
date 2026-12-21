@@ -1,0 +1,13 @@
+name = "Mino++"
+filename = "minopp-1.5.0+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QitwNm0/versions/J4KCjL3v/minopp-1.5.0%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "ae9f601966a9488125b974d87b65bfcf4cb17fb80fa32f9d24aa02124607df9e7f375bf77bef397692232ce22d03df86a042bf7d1da234f940d896d4236ac5fd"
+
+[update]
+[update.modrinth]
+mod-id = "4QitwNm0"
+version = "J4KCjL3v"

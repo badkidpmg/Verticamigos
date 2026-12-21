@@ -509,6 +509,11 @@ hash = "bfcfc7a89cf04917106f44d9132afd201cf3d304eb54822aa7b6e429019b4f01"
 metafile = true
 
 [[files]]
+file = "mods/minopp.pw.toml"
+hash = "001fef38440f045e37c4e33c56edbb2daa10cd0cc53b736a46f8b6a583feee41"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224"
 metafile = true
@@ -576,6 +581,11 @@ metafile = true
 [[files]]
 file = "mods/ramel.pw.toml"
 hash = "98c9e072e100f09ec5b2685ab4bd127956f8f3253158b9b800fb51a44f4a84f9"
+metafile = true
+
+[[files]]
+file = "mods/real-football.pw.toml"
+hash = "c6c9f644608f9192b9290cdbe4cf6f132c1a37049d2d7bdd9afb4253ef46938c"
 metafile = true
 
 [[files]]
