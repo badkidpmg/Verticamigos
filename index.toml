@@ -146,7 +146,7 @@ hash = "7588e4725aca888818cf7b9f6e1216f130fa047a92c47fc0042855ac5e319ce5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "6ff0c04cf7ea0530f423f75c164a4f89fcae4cb2464aa6a593e738ae9eaf84f7"
+hash = "3900132b7905fe072984ee1817835d5d56a0a5ab35f7dc81f5b28ef365930452"
 
 [[files]]
 file = "config/zipline.json"
@@ -232,7 +232,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "74b290970ee35d3a50bf816451e6f7b5138068fde1d908d397458ba36f6960f2"
+hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
 metafile = true
 
 [[files]]
