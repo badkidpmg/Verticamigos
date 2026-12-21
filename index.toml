@@ -70,7 +70,7 @@ hash = "022d2d12d807220b048a04b57122a2146a5583ebd5509a7ed0eb6f6f42364859"
 
 [[files]]
 file = "config/paxi/datapacks/faster_happy_ghast/data/diesse/function/fgh/main.mcfunction"
-hash = "75e0917d78050d8515860bdbec895e9ca57517b6988edee519df658994b933cc"
+hash = "430932f7cfc18c1d60c1957f1609e03cae9f0e5c8f43b6d23f2264bcaf6a681a"
 
 [[files]]
 file = "config/paxi/datapacks/faster_happy_ghast/data/diesse/predicate/is_vehicle.json"
@@ -146,7 +146,7 @@ hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "e3997ce0ff34fe75d093289e3cad4d8e4ef82b5521a3c37d6fe92df1a93ca414"
+hash = "886456b994141ba4e25e0c9997eac2a0625e909831bd966703732e8c28d8e791"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
