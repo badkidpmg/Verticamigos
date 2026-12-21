@@ -256,11 +256,6 @@ hash = "7010e7233694242c654bf8b2bf8bfb9f4a872f6f08a28fd5e14a8dadcdc6048d"
 metafile = true
 
 [[files]]
-file = "mods/c2me-fabric.pw.toml"
-hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
-metafile = true
-
-[[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
 metafile = true
