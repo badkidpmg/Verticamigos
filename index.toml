@@ -158,6 +158,11 @@ hash = "f09b1dd37807467ca1d8e02364f6d443beb00fa0e8d434b1d950a1207ba7cbb0"
 metafile = true
 
 [[files]]
+file = "mods/accessdenied_api.pw.toml"
+hash = "a1483a6b48288120566ebe1a7dae3e9993ab72287db078af800fbc29b4ab988e"
+metafile = true
+
+[[files]]
 file = "mods/adaptive-difficulty-fabric-compat.pw.toml"
 hash = "9f855add6f314b9de2789c31b8d5b40552814a069d09a1b15a0558d325119578"
 metafile = true
