@@ -430,7 +430,7 @@ metafile = true
 
 [[files]]
 file = "mods/handcrafted-elytra-1.21.1-local.jar"
-hash = "c9e86093c0e2fca205e6558a84dc6cbd3ce1c1d5741b6e981f3f335e341bca01"
+hash = "cd00d41188558f76bf55a0cccde7639d1173383dc8b5ac5862d398f63c90b569"
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
