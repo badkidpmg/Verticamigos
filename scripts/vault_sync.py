@@ -403,7 +403,10 @@ def parse_config_text(path: str, text: str) -> Any:
         try:
             return tomllib.loads(text)
         except Exception:
-            return None
+            try:
+                return parse_properties_text(text)
+            except Exception:
+                return None
     if path.endswith(".properties"):
         try:
             return parse_properties_text(text)
@@ -493,7 +496,7 @@ def extract_documented_config(section: str) -> tuple[list[Any], bool]:
             try:
                 data = tomllib.loads(block)
             except Exception:
-                if info.strip().lower() in {"properties", "conf", "cfg"}:
+                if info.strip().lower() in {"properties", "conf", "cfg", "toml"}:
                     try:
                         data = parse_properties_text(block)
                     except Exception:
