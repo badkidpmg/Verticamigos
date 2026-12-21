@@ -109,10 +109,6 @@ file = "config/stellarview-client.toml"
 hash = "63682bd2b32572fef4a79ead1d72d0206fdbda3e331582dce7eec8c525990d44"
 
 [[files]]
-file = "config/tectonic.json"
-hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
-
-[[files]]
 file = "config/vanillabackport-client.toml"
 hash = "1259a9ed523575c7e0cb69601c637610e63d1cb223162a6a737f292640a7379b"
 
@@ -618,6 +614,11 @@ hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
 metafile = true
 
 [[files]]
+file = "mods/roadweaver.pw.toml"
+hash = "f03655541e578031e5a585debbcbb2c84de9014db48b9fa25299136afe1548ec"
+metafile = true
+
+[[files]]
 file = "mods/rope.pw.toml"
 hash = "68f01c31c5fa2cb41085afd7e0c6c88dbf4284aabd8f05ac6fdee6524e4500bd"
 metafile = true
@@ -695,11 +696,6 @@ metafile = true
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "82c2312676126d67c37523a39efa5113e5e5378b011a06075d8e9c57fcb9b93d"
-metafile = true
-
-[[files]]
-file = "mods/tectonic.pw.toml"
-hash = "f1bfac1c5060b9e0ec9166de25bce8305d16dee48fb31583380567c37ee6b349"
 metafile = true
 
 [[files]]
