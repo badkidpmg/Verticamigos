@@ -1,0 +1,13 @@
+name = "Stellar View"
+filename = "Stellar.View-1.21.1-0.5.3-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Iairjv0A/versions/KXBFkVRh/Stellar.View-1.21.1-0.5.3-Fabric.jar"
+hash-format = "sha512"
+hash = "04f8588e6cb156916a14158843429d9d9c432834ed993c9f02bb0c1823534f2199f87c4a62b458f014440ded6a56c0d189c01bcd5c9611c3aef7d530177a0851"
+
+[update]
+[update.modrinth]
+mod-id = "Iairjv0A"
+version = "KXBFkVRh"

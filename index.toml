@@ -93,6 +93,10 @@ file = "config/serilum/wheredididie.json"
 hash = "838e2d8454ee602f8c9aecb66376b5b63dd87b7c92df5ad39c65a675727c71d8"
 
 [[files]]
+file = "config/stellarview-client.toml"
+hash = "63682bd2b32572fef4a79ead1d72d0206fdbda3e331582dce7eec8c525990d44"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
 
@@ -195,6 +199,16 @@ metafile = true
 [[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
+file = "mods/chalk-chars.pw.toml"
+hash = "d2af448d2290681195037eb0db0b5ba85fbc5a625e11023948dd87f49b68089c"
+metafile = true
+
+[[files]]
+file = "mods/chalk-mod.pw.toml"
+hash = "167092919e2b1be12a15d53af6be71381d0822945def1665a9b4507dd8caf83b"
 metafile = true
 
 [[files]]
@@ -315,6 +329,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/falling-wind.pw.toml"
+hash = "78a2f32364a5dac59ccc2edfffa801437a228418dd1714720e51cbfdc9165864"
 metafile = true
 
 [[files]]
@@ -580,6 +599,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
+metafile = true
+
+[[files]]
+file = "mods/stellarview.pw.toml"
+hash = "4d3be4c023e8e83de81b254c119e7fe94ca4cb6903081fe9f1d70eb37e7cecad"
 metafile = true
 
 [[files]]
