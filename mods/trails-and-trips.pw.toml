@@ -1,0 +1,13 @@
+name = "Trails and Trips"
+filename = "trails-and-trips-v1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QuKFEio7/versions/zi3lKbb5/trails-and-trips-v1.2.jar"
+hash-format = "sha512"
+hash = "e0d7d91e80d950c0331fc558bf18b03c3033c56a36945f3e3147e9620edcb0450f626731127a20b1cc9902781a9932d562381a8c2d012b28abb4582a8f2da3cc"
+
+[update]
+[update.modrinth]
+mod-id = "QuKFEio7"
+version = "zi3lKbb5"

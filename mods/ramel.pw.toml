@@ -1,0 +1,13 @@
+name = "ramel"
+filename = "ramel-fabric-1.3.0+mc1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Uw92C2y/versions/AlFCvsKt/ramel-fabric-1.3.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "38c3dae1e5e6afdc6c9b101ee1b8e847ec86c85816f0920a87018f1ce60af5ff4a67583868f293028f4a5a795e657b94cd8bb87f4aded36a9885cf2fbc7c8f34"
+
+[update]
+[update.modrinth]
+mod-id = "4Uw92C2y"
+version = "AlFCvsKt"

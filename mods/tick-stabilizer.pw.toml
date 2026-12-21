@@ -1,0 +1,13 @@
+name = "Tick Stabilizer"
+filename = "tickstabilizer-mc1.21.1-fabric-1.0.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/FWhIEIlv/versions/hr2Fu4oO/tickstabilizer-mc1.21.1-fabric-1.0.3.jar"
+hash-format = "sha512"
+hash = "4960f312863fcef70459b09c89929957a8498c39a2558b1c84d80dd437b5308045ae97e364a4e0a6af6c83bfecf9952747d9aef2d092333c16d96a63e9baa320"
+
+[update]
+[update.modrinth]
+mod-id = "FWhIEIlv"
+version = "hr2Fu4oO"
