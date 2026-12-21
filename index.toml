@@ -552,6 +552,11 @@ hash = "da7a9689fcaccd7bbe679b6bd45609d91c70c4158436a9a76743a5b7e6c8e236"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "bf9bc897d01cf9943f1e2fc97c9e73fc2536d88668f8349154160486da219efb"
+metafile = true
+
+[[files]]
 file = "mods/lost-sky-islands.pw.toml"
 hash = "76e9f65c015263d2e460e50257aadd34361f44ea9ec56bdd7b2fc0e43f9eee60"
 metafile = true
