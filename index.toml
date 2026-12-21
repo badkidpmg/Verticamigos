@@ -242,6 +242,11 @@ hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "5b7c3628b06ad141b98458be2b2040ca493c93491e9b6217c7b93f9b5dc02e61"
+metafile = true
+
+[[files]]
 file = "mods/crouch-cushion.pw.toml"
 hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
 metafile = true
@@ -564,6 +569,11 @@ metafile = true
 [[files]]
 file = "mods/scholar.pw.toml"
 hash = "fc0eeaed7e90e314b14359b6c1bfcca60668d134ae31744c5da1d457e54a5b20"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "8302da862578554b012b2cfe58a3c1e75b514d09f94d842e7303be41a2157aeb"
 metafile = true
 
 [[files]]
