@@ -6,11 +6,7 @@ hash = "1d9c8c8ba761efebb6bc5a9cf2bcd020a28e1c43d30908f6a1cd705e8b965892"
 
 [[files]]
 file = "config/access_denied/dimension/minecraft_the_end.json"
-hash = "d401438ec2a23be8d50b0312c16860643618bb1074adf433a65fdcf0d425ccef"
-
-[[files]]
-file = "config/access_denied/dimension/minecraft_the_nether.json"
-hash = "5f4baae31dece891c4a65d3e443dbce5d790b28519fb9dc2adc55af22e0481d8"
+hash = "9c5cfbfd25091565af46b29d6f41357841d6b1a16fa6b5624d9c6cf898a5ba29"
 
 [[files]]
 file = "config/aileron.json"
