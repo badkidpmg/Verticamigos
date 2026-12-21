@@ -434,6 +434,11 @@ hash = "95b8b79bfbf4b8c00ab75f6f2026da22f800908cb577068dacf789beb9eb8e03"
 metafile = true
 
 [[files]]
+file = "mods/im-fast.pw.toml"
+hash = "9fdda275d9874460d750d49a181fa6b8393294c50292e9c47ca3af00e9f77349"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
