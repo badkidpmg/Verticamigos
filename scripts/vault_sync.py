@@ -19,6 +19,8 @@ Uso:
     python3 scripts/vault_sync.py --check
     python3 scripts/vault_sync.py --link-notes
     python3 scripts/vault_sync.py --strict --check
+    python3 scripts/vault_sync.py --server "Verano 2026"
+    python3 scripts/vault_sync.py --server "Verano 2026" --check
 """
 
 from __future__ import annotations
@@ -54,6 +56,35 @@ CONFIG_EXCEPTIONS = {
     "yosbr": "options.txt cambia con el cliente; se ignora la verificación",
     "emi": "emi.css no es JSON/TOML; se ignora la verificación",
 }
+
+# Perfiles por servidor. El repo por defecto de cada servidor se usa cuando no
+# se pasa --repo; las rutas de entorno y los comandos se muestran en Packwiz.md.
+SERVER_PROFILES: dict[str, dict[str, Any]] = {
+    "Navidad 2026": {
+        "repo": REPO_PATH,
+        "desktop": DESKTOP_INSTANCE_PATH,
+        "laptop": LAPTOP_INSTANCE_PATH,
+        "sync_commands": [
+            f"cd {REPO_PATH}",
+            "python3 scripts/vault_sync.py",
+            "python3 scripts/vault_sync.py --check",
+        ],
+    },
+    "Verano 2026": {
+        "repo": "/home/badkidpmg/Proyectos/Cobble-migos",
+        "desktop": "/home/badkidpmg/.local/share/PrismLauncher/instances/Cobble-migos",
+        "laptop": "No aplica (una sola instancia de escritorio)",
+        "sync_commands": [
+            f"cd {REPO_PATH}",
+            'python3 scripts/vault_sync.py --server "Verano 2026"',
+            'python3 scripts/vault_sync.py --server "Verano 2026" --check',
+        ],
+    },
+}
+
+
+def server_profile(server: str) -> dict[str, Any]:
+    return SERVER_PROFILES.get(server, SERVER_PROFILES[DEFAULT_SERVER])
 
 
 # ---------------------------------------------------------------------------
@@ -255,7 +286,7 @@ def load_configs_from_git(repo: Path, rev: str) -> dict[str, Any]:
     paths = [
         path
         for path in git_text(repo, "ls-tree", "-r", "--name-only", rev, "--", "config").splitlines()
-        if path
+        if path and path.endswith((".json", ".toml", ".properties"))
     ]
     configs: dict[str, Any] = {}
     for path in paths:
@@ -275,10 +306,88 @@ def load_configs_from_worktree(repo: Path) -> dict[str, Any]:
         if not path.is_file():
             continue
         rel = path.relative_to(repo).as_posix()
-        data = parse_config_text(rel, path.read_text(encoding="utf-8"))
+        if not rel.endswith((".json", ".toml", ".properties")):
+            continue
+        try:
+            data = parse_config_text(rel, path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError):
+            continue
         if data is not None:
             configs[rel] = data
     return configs
+
+
+def strip_jsonc(text: str) -> str:
+    """Quita comentarios // y /* */ fuera de strings y comas finales."""
+    out: list[str] = []
+    i = 0
+    n = len(text)
+    in_string = False
+    escape = False
+    while i < n:
+        ch = text[i]
+        if in_string:
+            out.append(ch)
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+            continue
+        if ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+            continue
+        if ch == "/" and i + 1 < n and text[i + 1] == "/":
+            i += 2
+            while i < n and text[i] not in "\r\n":
+                i += 1
+            continue
+        if ch == "/" and i + 1 < n and text[i + 1] == "*":
+            i += 2
+            while i + 1 < n and not (text[i] == "*" and text[i + 1] == "/"):
+                i += 1
+            i += 2
+            continue
+        out.append(ch)
+        i += 1
+    cleaned = "".join(out)
+    return re.sub(r",(\s*[}\]])", r"\1", cleaned)
+
+
+def parse_properties_text(text: str) -> dict[str, Any]:
+    data: dict[str, Any] = {}
+    logical_lines: list[str] = []
+    pending = ""
+    for raw in text.splitlines():
+        line = pending + raw
+        if line.endswith("\\") and not line.endswith("\\\\"):
+            pending = line[:-1]
+            continue
+        pending = ""
+        logical_lines.append(line)
+    if pending:
+        logical_lines.append(pending)
+    for line in logical_lines:
+        stripped = line.strip()
+        if not stripped or stripped.startswith(("#", "!")):
+            continue
+        sep = "=" if "=" in stripped else ":" if ":" in stripped else None
+        if sep is None:
+            continue
+        key, value = stripped.split(sep, 1)
+        key = key.strip()
+        value = value.strip()
+        low = value.lower()
+        if low in {"true", "false"}:
+            parsed: Any = low == "true"
+        else:
+            parsed = value
+        data[key] = parsed
+    return data
 
 
 def parse_config_text(path: str, text: str) -> Any:
@@ -286,10 +395,18 @@ def parse_config_text(path: str, text: str) -> Any:
         try:
             return json.loads(text)
         except Exception:
-            return None
+            try:
+                return json.loads(strip_jsonc(text))
+            except Exception:
+                return None
     if path.endswith(".toml"):
         try:
             return tomllib.loads(text)
+        except Exception:
+            return None
+    if path.endswith(".properties"):
+        try:
+            return parse_properties_text(text)
         except Exception:
             return None
     return None
@@ -439,6 +556,7 @@ def annotate_config(
                 if any(is_subset(block, data) for block in parsed)
             ]
             if matched_work:
+                inferred = CONFIG_DONE
                 reason = f"aplicado en working tree (`{matched_work[0]}`), no en main"
 
     explicit = normalize_config_status(note.config_explicit)
@@ -755,6 +873,7 @@ def render_note(
     report: Report,
     server: str,
 ) -> str:
+    profile = server_profile(server)
     note_by_name = {note.name: note for note in notes}
     mod_to_note: dict[str, Note] = {
         slug: note_by_name[note_name] for note_name, slug in resolved.items()
@@ -823,9 +942,9 @@ def render_note(
     lines.append("")
     lines.append("| Entorno | Ruta |")
     lines.append("| --- | --- |")
-    lines.append(f"| Repo packwiz | `{REPO_PATH}` |")
-    lines.append(f"| Escritorio (PrismLauncher) | `{DESKTOP_INSTANCE_PATH}` |")
-    lines.append(f"| Portátil (ElyPrismLauncher) | `{LAPTOP_INSTANCE_PATH}` |")
+    lines.append(f"| Repo packwiz | `{profile['repo']}` |")
+    lines.append(f"| Escritorio (PrismLauncher) | `{profile['desktop']}` |")
+    lines.append(f"| Portátil (ElyPrismLauncher) | `{profile['laptop']}` |")
     lines.append("")
 
     state_counts: dict[str, int] = {}
@@ -980,9 +1099,7 @@ def render_note(
     lines.append("## Cómo actualizar")
     lines.append("")
     lines.append("```bash")
-    lines.append(f"cd {REPO_PATH}")
-    lines.append("python3 scripts/vault_sync.py")
-    lines.append("python3 scripts/vault_sync.py --check")
+    lines.extend(profile["sync_commands"])
     lines.append("```")
     lines.append("")
     lines.append(
@@ -1064,8 +1181,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--repo",
         type=Path,
-        default=Path(__file__).resolve().parents[1],
-        help="Raíz del repo packwiz (por defecto, el padre de scripts/).",
+        default=None,
+        help="Raíz del repo packwiz (por defecto, el repo del perfil de --server).",
     )
     parser.add_argument(
         "--vault",
@@ -1092,7 +1209,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    repo = args.repo.resolve()
+    profile = server_profile(args.server)
+    repo = (args.repo if args.repo is not None else Path(profile["repo"])).resolve()
     vault = args.vault.expanduser().resolve()
     notes_dir = vault / "Servidores" / args.server / "Mods"
     output_path = vault / "Servidores" / args.server / "Packwiz.md"
