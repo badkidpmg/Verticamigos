@@ -37,6 +37,10 @@ file = "config/firstperson.json"
 hash = "b3a505b3ce392c1bf59d08f17dbf8bd785dad0377d6fcd6e50d12644a98a8e75"
 
 [[files]]
+file = "config/gravestones.json"
+hash = "ae077638882b2ad23cfeef22563a55a1ca8acfced8ec8e7cd0d09591dbaf8c90"
+
+[[files]]
 file = "config/mapstitch/config.toml"
 hash = "b4b57b7d1949136da7c5aafafb78e7d433beeca0f1ca2732dfbae0d00d725a48"
 
@@ -584,6 +588,16 @@ hash = "11993496610f018fd777af45b14a4f3d6748de1f46307aa3d76ff41b7b62b675"
 metafile = true
 
 [[files]]
+file = "mods/pneumono_core.pw.toml"
+hash = "9be080be11214e809cb69d400e69ccd20f535835c02acfe49aed61dfecb2c619"
+metafile = true
+
+[[files]]
+file = "mods/pneumono_gravestones.pw.toml"
+hash = "654d5644efc337c771dca57bdb6ee252bb179095dc0ac6705290a0520033f884"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "989cde9caba6f1b61aae36f9048725335a8da1d90ad33dc57a58ef3c04d6858b"
 metafile = true
@@ -611,6 +625,11 @@ metafile = true
 [[files]]
 file = "mods/ricoshot-compat.pw.toml"
 hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
+metafile = true
+
+[[files]]
+file = "mods/riptide-shield-fix.pw.toml"
+hash = "117f604185c654022a6812502a9a99a1874708a69b09ce178f0c1012616b99ce"
 metafile = true
 
 [[files]]
@@ -711,6 +730,11 @@ metafile = true
 [[files]]
 file = "mods/trails-and-trips.pw.toml"
 hash = "451a8a7875c0cf57f07c34f7e285aee96a661501ed6352b51fec362e2ea74720"
+metafile = true
+
+[[files]]
+file = "mods/universal-smash.pw.toml"
+hash = "0c4bd2c23137a84859357ce65ca460adf566dfc1ea286c665fee8db1245dab53"
 metafile = true
 
 [[files]]

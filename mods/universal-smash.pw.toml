@@ -1,0 +1,13 @@
+name = "Universal Smash"
+filename = "universal-smash-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/iHq2egcV/versions/fjFXTa8O/universal-smash-1.0.0.jar"
+hash-format = "sha512"
+hash = "dc69bb7513e477d5dc2378d106511125c3e37c495cec975bb7af1f23c4d659a2055b573b7785e9da0a33d5baad99e22a93c6a3153bb67507a8d422ca20b36ce8"
+
+[update]
+[update.modrinth]
+mod-id = "iHq2egcV"
+version = "fjFXTa8O"
