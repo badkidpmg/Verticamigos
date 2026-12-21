@@ -355,7 +355,7 @@ metafile = true
 
 [[files]]
 file = "mods/verticamigos-companion.pw.toml"
-hash = "28c1527d57a06ccad8725ed602d7c28cd9bbd5a6f1f65f91a8d2d4438f851fd0"
+hash = "aaf392542b250b6c6ded8a2e719a3cd242338f64fa0554093a562d8cec493def"
 metafile = true
 
 [[files]]
