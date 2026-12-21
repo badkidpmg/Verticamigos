@@ -306,11 +306,6 @@ hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
 metafile = true
 
 [[files]]
-file = "mods/frostbytes-skip-server-movement-check.pw.toml"
-hash = "c1984329d0f4f69cec92b2d3a80b88092642db35c338500579516a534998b915"
-metafile = true
-
-[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
 metafile = true
