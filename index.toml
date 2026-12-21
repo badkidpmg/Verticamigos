@@ -17,6 +17,10 @@ file = "config/aileron.json"
 hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
 
 [[files]]
+file = "config/anyskin/config.toml"
+hash = "eee7bdc6d99816253b57793c11eee4c490b0d6aa229dc3d9ddec7066a39a1b89"
+
+[[files]]
 file = "config/appleskin.json5"
 hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
 

@@ -1,0 +1,65 @@
+# AnySkin Configuration File
+# Lines starting with '#' are comments designed to help you understand what each setting does.
+
+# LANGUAGES: en, es, ru, pt
+language = en
+
+# If set to true, when a player joins the server, the mod will automatically try to find
+# and apply a skin based on their username. It will search Mojang and/or TLauncher (if enabled).
+# This is highly recommended for offline/cracked servers so players get their expected skins automatically.
+auto_skin_on_join = true
+
+# If set to true, normal players (without admin/operator privileges) are allowed to use commands
+# to change their own skin. If set to false, only server operators can change skins.
+unop_set_skin = true
+
+# If set to true, normal players are allowed to upload actual skin image files (.png) from their computer
+# to use in-game. If set to false, only server operators can upload direct files.
+unop_upload_skin = true
+
+# If set to true, the mod is allowed to fetch skins from the official premium Minecraft (Mojang) database.
+# This allows players to type an official player's name and steal/borrow their skin.
+enable_mojang = true
+
+# If set to true, the mod is allowed to fetch skins from TLauncher's custom skin database.
+# This is extremely useful for TLauncher players who want their specific TLauncher skins to show up.
+enable_tlskin = true
+
+# If set to true, players can set their skin using an Imgur image link.
+enable_imgur = true
+
+# If set to true, players can set their skin by providing a direct web link (URL) to any valid skin image online.
+enable_url = true
+
+# If set to true, the mod will accept actual image file uploads (.png) to be processed as skins.
+enable_file = true
+
+# If set to true, the mod will keep a history of previously used skins.
+# This allows players to easily switch back to an older skin without needing to re-download it.
+enable_history = true
+
+# The amount of time (in seconds) a player must wait before they can change their skin again.
+# This prevents players from spamming skin commands and lagging the server. Server operators bypass this.
+# Set to 0 to disable the cooldown entirely.
+cooldown = 3
+
+# When automatically giving a player a skin by their username, the mod usually checks Mojang first.
+# If you set this to true, it will check TLauncher FIRST.
+# This is recommended for cracked servers, so TLauncher players don't accidentally get an official premium
+# player's skin who just happens to have the exact same username.
+prioritize_tl_skin = false
+
+# If set to true, the server will NEVER save players' chosen skins to a file.
+# This means every time the server restarts, everyone will lose their custom set skin and will revert
+# to default (or auto-fetch). Leave this as false if you want the server to remember skins after restarting.
+disable_saving = false
+
+# By default (false), skins are saved using the player's Username.
+# If you set this to true, skins will be saved using the player's unique ID (UUID) instead.
+# Using UUIDs is better if your server allows players to change their names, so they don't lose their skin.
+# WARNING: Changing this setting will reset everyone's current skin, as the saving method changes!
+use_uuids = true
+
+# If set to true, hides the TLauncher warning message shown when a player successfully changes their skin.
+disable_tl_warning = false
+
