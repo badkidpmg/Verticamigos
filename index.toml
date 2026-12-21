@@ -5,8 +5,20 @@ file = "config/aileron.json"
 hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
 
 [[files]]
+file = "config/appleskin.json5"
+hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
+
+[[files]]
+file = "config/companion-common.yaml"
+hash = "c9f141f6dc7f3e2b4720c02f84d4504e1a7e958193b597289eefe555fccf1825"
+
+[[files]]
 file = "config/crouch_cushion.properties"
 hash = "d654e3347515f11f89e2920cccf57104bebb812b5a3d0c634311b568f2dd442e"
+
+[[files]]
+file = "config/crowbar.json"
+hash = "2f8614e1222f80332c72a2d8f7576ad8099fa45091eaf581fbd3dcdf1c11b368"
 
 [[files]]
 file = "config/emi.css"
@@ -19,6 +31,10 @@ hash = "f324ef3ab4d10291bdacabc7a6cdde8bf0d3355ea3ac18a1cc917c596bcf0bb1"
 [[files]]
 file = "config/firstperson.json"
 hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
+
+[[files]]
+file = "config/mapstitch/config.toml"
+hash = "b4b57b7d1949136da7c5aafafb78e7d433beeca0f1ca2732dfbae0d00d725a48"
 
 [[files]]
 file = "config/paxi/datapacks/faster_happy_ghast/data/diesse/function/fgh/load.mcfunction"
@@ -65,8 +81,24 @@ file = "config/ricoshot.json"
 hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
 
 [[files]]
+file = "config/scholar-client.toml"
+hash = "799f7520359aa1751d518111da9cc77f8217442eabfbb6f21c7cc23b1619a7e1"
+
+[[files]]
+file = "config/scholar-common.toml"
+hash = "47705e0f5fd17c7ae719270878b5f701c846fd28e289755bd9d13153b9e82386"
+
+[[files]]
+file = "config/serilum/wheredididie.json"
+hash = "838e2d8454ee602f8c9aecb66376b5b63dd87b7c92df5ad39c65a675727c71d8"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
+
+[[files]]
+file = "config/vanillabackport-client.toml"
+hash = "1259a9ed523575c7e0cb69601c637610e63d1cb223162a6a737f292640a7379b"
 
 [[files]]
 file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
@@ -121,6 +153,11 @@ hash = "015053563a1d8ef3334560cd27f8e832935a26a96f151f059f814092b8db50a2"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "17fc9c6cab5ae0ea6973440f143ad6ffa4e5d373749c80077b631dbbe4df3f3b"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -138,6 +175,16 @@ metafile = true
 [[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/boat-through-lilies.pw.toml"
+hash = "af675dde9d89ac29b830ca2ce28c92d8364a80cbead1e48ca8bdd635cde6e376"
+metafile = true
+
+[[files]]
+file = "mods/bundle-as-quiver.pw.toml"
+hash = "7010e7233694242c654bf8b2bf8bfb9f4a872f6f08a28fd5e14a8dadcdc6048d"
 metafile = true
 
 [[files]]
@@ -161,8 +208,23 @@ hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
+metafile = true
+
+[[files]]
+file = "mods/companion.pw.toml"
+hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
+metafile = true
+
+[[files]]
 file = "mods/crouch-cushion.pw.toml"
 hash = "22a495ec3dc48be8996a37865655fa871b5a15dd61206e38e06c0ebf4e87770e"
+metafile = true
+
+[[files]]
+file = "mods/crowbar.pw.toml"
+hash = "573f78ec7d24154890c128b3f56f3e84794073e6aad554eeffd64fbedcda00a7"
 metafile = true
 
 [[files]]
@@ -311,6 +373,11 @@ hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
 
 [[files]]
+file = "mods/kiwi.pw.toml"
+hash = "498994551f645611883f8fe3aca15bb2a16844e024904405c9bbfb5ec749fc84"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "c4e45594c8d1ab3dacc3b49142f16fb253178dd31d97cc917bf4a4d54f21e081"
 metafile = true
@@ -353,6 +420,11 @@ metafile = true
 [[files]]
 file = "mods/mace_optimizer.pw.toml"
 hash = "2ab8109c5791eb9fde1b6fecee3028124920ac0d6eb86547e2117315a6acc00a"
+metafile = true
+
+[[files]]
+file = "mods/mapstitch.pw.toml"
+hash = "bfcfc7a89cf04917106f44d9132afd201cf3d304eb54822aa7b6e429019b4f01"
 metafile = true
 
 [[files]]
@@ -436,6 +508,11 @@ hash = "88d0940d7ad2c7dc63b1ce6b6b260587bcc3063a7e7ac4db670223b933e8336d"
 metafile = true
 
 [[files]]
+file = "mods/remember-me.pw.toml"
+hash = "b2c0edf23c68dbe97497edb8ca473f44e955a1d404ca8383aa019f5e271c719a"
+metafile = true
+
+[[files]]
 file = "mods/ricoshot-compat.pw.toml"
 hash = "432b8d5a6b9398327b83dcbc9da513d1c89f2a4a9fdc410c0360036da907878f"
 metafile = true
@@ -453,6 +530,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "fc0eeaed7e90e314b14359b6c1bfcca60668d134ae31744c5da1d457e54a5b20"
 metafile = true
 
 [[files]]
@@ -538,6 +620,16 @@ metafile = true
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
+metafile = true
+
+[[files]]
+file = "mods/where-did-i-die.pw.toml"
+hash = "a6d57770d8427ec083a59796b3b9e62e847446a6b35b56fe556c306abe71b69f"
+metafile = true
+
+[[files]]
+file = "mods/wind-charge-optimizer.pw.toml"
+hash = "bfc99fe7cea4dc331e8863ec265a3309f10485ac4f3fc2ec1055863059e5a04a"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Where Did I Die?"
+filename = "wheredididie-1.21.1-1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bzsPcleL/versions/U6F5wELW/wheredididie-1.21.1-1.1.jar"
+hash-format = "sha512"
+hash = "e1adde4daf5e350b4973e37fbc2cc570db6b5af3c9739ae68e1b22e7163deb921ef37ca0c0b490b4c93b433d0b6554dd9d7a6d2980e774cf9eb64ab803cc7c61"
+
+[update]
+[update.modrinth]
+mod-id = "bzsPcleL"
+version = "U6F5wELW"

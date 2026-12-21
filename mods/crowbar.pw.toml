@@ -1,0 +1,13 @@
+name = "CrowBar"
+filename = "CrowBar-1.21-1.21.1-2.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yP7IdsBH/versions/w2VZ83gy/CrowBar-1.21-1.21.1-2.0.3.jar"
+hash-format = "sha512"
+hash = "2ff39fab9b778d7e6d1f957c01ae933776d5b57697162d503754fb633310ca8188b251d8d909a02607439ae1b28e84385f652272c89db4a558fafcf0aafc5371"
+
+[update]
+[update.modrinth]
+mod-id = "yP7IdsBH"
+version = "w2VZ83gy"

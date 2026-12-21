@@ -1,0 +1,13 @@
+name = "Scholar"
+filename = "scholar-fabric-1.21.1-1.2.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fX4dIQCo/versions/JYIgDluu/scholar-fabric-1.21.1-1.2.11.jar"
+hash-format = "sha512"
+hash = "ee5704e61e9128308d8cd0716f9b594a813feb7ab7a1da6f022d26044dc5f6a4469c8cb4b4adfb5a77ba421107833403668d509218977233acfa60792bf28b85"
+
+[update]
+[update.modrinth]
+mod-id = "fX4dIQCo"
+version = "JYIgDluu"

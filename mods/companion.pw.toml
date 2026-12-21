@@ -1,0 +1,13 @@
+name = "Companion 🐕"
+filename = "Companion-1.21.1-Fabric-6.3.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/YkpTDIPs/Companion-1.21.1-Fabric-6.3.1.jar"
+hash-format = "sha512"
+hash = "fe74b361ebaed14ecb3a9943d5b70be3cc4f6307e43993a85ff54009270a2ec6d62bab93469fb13e0115a20ba23fa7d0734dc2ff5433fdb939515850e968fc90"
+
+[update]
+[update.modrinth]
+mod-id = "4w0EzGRW"
+version = "YkpTDIPs"

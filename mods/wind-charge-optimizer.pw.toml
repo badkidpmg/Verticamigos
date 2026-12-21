@@ -1,0 +1,13 @@
+name = "Wind Charge Optimizer"
+filename = "WindChargeOptimizer-1.21.X.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/b2HLcN4D/versions/RHeGsEB0/WindChargeOptimizer-1.21.X.jar"
+hash-format = "sha512"
+hash = "b69312900a1640eb05a588d8ec21a99792cf20a34c3f0d39b337e0a1d233c2a3770bebea09cfe6e0fa42be0fa1245efa2da46b69db37127fc9d079f9e1560e32"
+
+[update]
+[update.modrinth]
+mod-id = "b2HLcN4D"
+version = "RHeGsEB0"

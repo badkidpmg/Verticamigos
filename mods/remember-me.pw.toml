@@ -1,0 +1,13 @@
+name = "Remember Me"
+filename = "remember_me-fabric-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/IQl5efk2/versions/FmzuYdn4/remember_me-fabric-1.0.0.jar"
+hash-format = "sha512"
+hash = "2c31d08e8c568ca620241b491cf7ad2179b8606be2132ad9e59d3dafd6fa51eeaa548477d48cde378acf3b36feecf1c5d9df819e7c81c2395ea96aea6808879e"
+
+[update]
+[update.modrinth]
+mod-id = "IQl5efk2"
+version = "FmzuYdn4"
