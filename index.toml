@@ -147,6 +147,11 @@ hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
 
 [[files]]
+file = "mods/air-puffers.pw.toml"
+hash = "610c3a4964f2e6e7baa8a85f61c269ddcfb5b1c77a405b671d4fb448cfb1c0c0"
+metafile = true
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "b2e97ae594ad0ee9dede1e159b4972dbf757f3dc85475abd29f3a076866bd172"
 metafile = true
@@ -199,6 +204,11 @@ metafile = true
 [[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
+file = "mods/cats-dont-care.pw.toml"
+hash = "3bc09d3c34dbea6779721a7fbbe6fe83d46ef42e979fb757cc38dafb27780dce"
 metafile = true
 
 [[files]]
