@@ -5,8 +5,20 @@ file = "config/aileron.json"
 hash = "e091732bd1ea53341ce064297edbcd56de6b0ecda51e8f8a6873d29508f37768"
 
 [[files]]
+file = "config/appleskin.json5"
+hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
+
+[[files]]
+file = "config/companion-common.yaml"
+hash = "2befa1e8b4ecc7762943b51937b35f167cbf83d5b1be56f4d656e40e6a5cf5d1"
+
+[[files]]
 file = "config/crouch_cushion.properties"
 hash = "d654e3347515f11f89e2920cccf57104bebb812b5a3d0c634311b568f2dd442e"
+
+[[files]]
+file = "config/crowbar.json"
+hash = "2f8614e1222f80332c72a2d8f7576ad8099fa45091eaf581fbd3dcdf1c11b368"
 
 [[files]]
 file = "config/emi.css"
@@ -65,8 +77,20 @@ file = "config/ricoshot.json"
 hash = "035c8e522a4142debc7442950845c205ed33030e5548cb10937b850d5bde2efd"
 
 [[files]]
+file = "config/scholar-client.toml"
+hash = "799f7520359aa1751d518111da9cc77f8217442eabfbb6f21c7cc23b1619a7e1"
+
+[[files]]
+file = "config/scholar-common.toml"
+hash = "47705e0f5fd17c7ae719270878b5f701c846fd28e289755bd9d13153b9e82386"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
+
+[[files]]
+file = "config/vanillabackport-client.toml"
+hash = "1259a9ed523575c7e0cb69601c637610e63d1cb223162a6a737f292640a7379b"
 
 [[files]]
 file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
