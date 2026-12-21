@@ -1,0 +1,13 @@
+name = "Access Denied API"
+filename = "access_denied_api-fabric-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bRBQLxKF/versions/1b5xmf3r/access_denied_api-fabric-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "5aa4bfb9400a3cd4b3c4a55e9a135d690f819fdfbaaa1760f92db7d0add1ff76f97249043f278379272ae0e8e16da5f4a7e0302dfda3ce3784bede24564112a8"
+
+[update]
+[update.modrinth]
+mod-id = "bRBQLxKF"
+version = "1b5xmf3r"

@@ -1,0 +1,13 @@
+name = "Access Denied"
+filename = "access_denied-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UqdL217I/versions/W8N42q8o/access_denied-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "e51700c79bcd0afed3da7c45c0f564f5cd8684218638b1d4658cfceb3cccb28e16cfee0be211d4a28c87b89a529c2f043f18c057ec7198446fdaf51ebc91ccd8"
+
+[update]
+[update.modrinth]
+mod-id = "UqdL217I"
+version = "W8N42q8o"
