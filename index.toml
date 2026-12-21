@@ -210,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "74b290970ee35d3a50bf816451e6f7b5138068fde1d908d397458ba36f6960f2"
+hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
 metafile = true
 
 [[files]]
@@ -427,6 +427,10 @@ metafile = true
 file = "mods/gouge.pw.toml"
 hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
 metafile = true
+
+[[files]]
+file = "mods/handcrafted-elytra-1.21.1-local.jar"
+hash = "c9e86093c0e2fca205e6558a84dc6cbd3ce1c1d5741b6e981f3f335e341bca01"
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
@@ -725,7 +729,7 @@ metafile = true
 
 [[files]]
 file = "mods/verticamigos-companion-2.4.0-test2.jar"
-hash = "c561f6c90775dfda0c34d070c1fb7574ce327c7f22262534bddd2356f95f10f0"
+hash = "c22a877c6a6ef2699ec01dfa9035832e956880c5c0bc1d3b10d077e019e9dcec"
 
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
