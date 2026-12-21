@@ -728,8 +728,8 @@ hash = "a17763690bb43a875602809d78127c96482bebd5e4eebdc2889f625cc9460e96"
 metafile = true
 
 [[files]]
-file = "mods/verticamigos-companion-2.4.0-test3.jar"
-hash = "dfe8f5eb4f37818102d72fd5c010fee16e269ee02193bb8fb9eadeff6e6e07b5"
+file = "mods/verticamigos-companion-2.4.0-test4.jar"
+hash = "66106e6424edf194a5d2d12276e0b07b1ac7f55de0b743cad214dfa0bef959f9"
 
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
