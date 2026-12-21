@@ -483,18 +483,24 @@ def config_section(text: str) -> str:
 def extract_documented_config(section: str) -> tuple[list[Any], bool]:
     parsed: list[Any] = []
     unparsed_block = False
-    for block in re.findall(r"```[^\n]*\n(.*?)```", section, re.DOTALL):
+    for info, block in re.findall(r"```([^\n]*)\n(.*?)```", section, re.DOTALL):
         if not block.strip() or PLACEHOLDER in block:
             continue
-        data: Any
+        data: Any = None
         try:
             data = json.loads(block)
         except Exception:
             try:
                 data = tomllib.loads(block)
             except Exception:
-                unparsed_block = True
-                continue
+                if info.strip().lower() in {"properties", "conf", "cfg"}:
+                    try:
+                        data = parse_properties_text(block)
+                    except Exception:
+                        data = None
+        if data is None:
+            unparsed_block = True
+            continue
         if data not in ({}, [], None, ""):
             parsed.append(data)
 
