@@ -6,7 +6,7 @@
   "sitXOffset": 9,
   "renderStuckFeatures": true,
   "vanillaHandsMode": "ALL",
-  "dynamicMode": false,
+  "dynamicMode": true,
   "vanillaHandsSkipSwimming": true,
   "autoVanillaHands": [
     "create:potato_cannon",
