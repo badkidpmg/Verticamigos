@@ -3,9 +3,9 @@ filename = "icys-better-horses-2.1.8-fab-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XlUm5I57/versions/IPJEtiHQ/icys-better-horses-2.1.8-fab-1.21.1.jar"
+url = "https://raw.githubusercontent.com/badkidpmg/Verticamigos/main/patches/icys-better-horses-2.1.8-fab-1.21.1.jar"
 hash-format = "sha512"
-hash = "f070b5cb678455401198386773e74525e7c532f9f5bbb36073b2181e515023503175c0ac4aba9ebd3648ee2313ec857bc03e66823f4e023fa17c9ad1f2b0a0f4"
+hash = "bf78e0a3d60d7a6a194a44efbb000f9d16824c81b57feef0f7c29ad29d1c076a71f83992278303095a4ef2caf9894dfe5514655985728f3bd37b7adfdc323338"
 
 [update]
 [update.modrinth]
