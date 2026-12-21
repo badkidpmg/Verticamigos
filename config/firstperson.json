@@ -1,9 +1,9 @@
 {
   "configVersion": 2,
   "enabledByDefault": true,
-  "xOffset": 0,
-  "sneakXOffset": 0,
-  "sitXOffset": 0,
+  "xOffset": 9,
+  "sneakXOffset": 9,
+  "sitXOffset": 9,
   "renderStuckFeatures": true,
   "vanillaHandsMode": "ALL",
   "dynamicMode": false,
