@@ -1,0 +1,13 @@
+name = "Lost Sky Islands"
+filename = "lost-sky-islands-1.21.1-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UtOoKVRk/versions/uPnX7eLv/lost-sky-islands-1.21.1-1.0.5.jar"
+hash-format = "sha512"
+hash = "1b35b3dce50310d6bf8c45e5152594305086ca6e2bac206df73d7a2bd6da8fa452d7548c87797dee7288cba8610c068e0e27a9b534a581aa40bbddfe7f3b12c4"
+
+[update]
+[update.modrinth]
+mod-id = "UtOoKVRk"
+version = "uPnX7eLv"
