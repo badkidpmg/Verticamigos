@@ -125,6 +125,14 @@ file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
 hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
 [[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "e3997ce0ff34fe75d093289e3cad4d8e4ef82b5521a3c37d6fe92df1a93ca414"
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "37a363e1e5c7cc45126bc617fdb355b94aac5d58f41ecfc626723a3124ed7fef"
+
+[[files]]
 file = "config/windchargereset.json"
 hash = "308ab241009fd7cac5cd91db158a083484d34a606094852847d28230b3e9bcc1"
 
