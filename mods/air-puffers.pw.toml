@@ -1,0 +1,13 @@
+name = "Air Puffers"
+filename = "air_puffers-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zo3zFmCi/versions/HvdjunG5/air_puffers-1.0.0.jar"
+hash-format = "sha512"
+hash = "6e7eacf7875af7ea2aa70c7fd63e89ab3423f71dfe5a18265d4ff1b9b94c7b97658a417cb3f7133becf962dab0bb8485c388c21089580181527fd89f73da81f1"
+
+[update]
+[update.modrinth]
+mod-id = "zo3zFmCi"
+version = "HvdjunG5"

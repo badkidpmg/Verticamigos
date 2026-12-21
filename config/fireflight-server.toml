@@ -1,0 +1,110 @@
+#Controls when torch would be chosen as ammo, when held in offhand.
+#ALWAYS: If held - shoot
+#WHEN_STANDING: When not sneaking - shoot, if sneaking - search for other ammo in inventory.
+#WHEN_SNEAKING: When sneaking - shoot, if not - search for other ammo in inventory.
+#NEVER: Ignore torches in offhand.
+#Default: ONLY_WHEN_SNEAKING
+#Allowed Values: ALWAYS, WHEN_STANDING, WHEN_SNEAKING, NEVER
+offhand_torch_selection = "WHEN_SNEAKING"
+#Controls when and how torch would be chosen, when offhand does not have a valid ammo and the player is not sneaking.
+#ONLY_TORCHES: Only use torches, do not shoot arrows altogether (weird, if you ask me, but could be useful if you only want to shoot with arrows if they are in offhand).
+#PRIORITIZE_TORCHES: If torch is in inventory - it will be used regardless of the slot it's in.
+#INCLUDE_TORCHES: Torches would be included in the regular ammo selection (first item wins).
+#IGNORE_TORCHES: Vanilla behavior.
+#Default: PRIORITIZE_TORCHES
+#Allowed Values: ONLY_TORCHES, PRIORITIZE_TORCHES, INCLUDE_TORCHES, IGNORE_TORCHES
+inventory_torch_selection_when_standing = "IGNORE_TORCHES"
+#Controls when and how torch would be chosen, when offhand does not have a valid ammo and the player is not sneaking.
+#ONLY_TORCHES: Only use torches, do not shoot arrows altogether (weird, if you ask me, but could be useful if you only want to shoot with arrows if they are in offhand).
+#PRIORITIZE_TORCHES: If torch is in inventory - it will be used regardless of the slot it's in.
+#INCLUDE_TORCHES: Torches would be included in the regular ammo selection (first item wins).
+#IGNORE_TORCHES: Vanilla behavior.
+#Default: PRIORITIZE_TORCHES
+#Allowed Values: ONLY_TORCHES, PRIORITIZE_TORCHES, INCLUDE_TORCHES, IGNORE_TORCHES
+inventory_torch_selection_when_sneaking = "PRIORITIZE_TORCHES"
+#Prevents 'getHeldProjectile' method changes that some mods do that prevent the expected behavior of torch shooting in some cases.
+#For example: without this enabled, Supplementaries Quiver placed anywhere in inventory prevents selecting torch for shooting, unless the torch is in the offhand.
+#Try disabling this setting if you experience issues with ammo selection.
+#Default: true
+block_get_held_projectile_changes = true
+#How many ticks torch projectile will wait before dropping as an item 
+#when stuck in a face of a block (when torch wasn't placed).
+# Default: 400
+# Range: > 0
+torch_projectile_stuck_drop_time = 400
+#Dispenser will shoot torches.
+#Default: true
+dispenser_shoots_torches = true
+
+[torch]
+	#Velocity multiplier of the torch projectile. 1.0 - same as arrow.
+	# Default: 0.5
+	# Range: 0.01 ~ 10.0
+	velocity_multiplier = 0.6
+	#Base damage of the torch projectile.
+	# Default: 0.5
+	# Range: 0.0 ~ 99.0
+	damage = 0.5
+	#How long (in ticks) entity that has been hit by torch will burn.Set to 0 to disable.
+	# Default: 100
+	# Range: > 0
+	ignite_effect_duration = 100
+	#Amount of durability Bow/Crossbow loses per torch shot.
+	# Default: 3
+	# Range: > 1
+	weapon_durability_cost = 3
+
+[soul_torch]
+	#Velocity multiplier of the soul torch projectile. 1.0 - same as arrow.
+	# Default: 0.5
+	# Range: 0.01 ~ 10.0
+	velocity_multiplier = 0.6
+	#Base damage of the soul torch projectile.
+	# Default: 1.0
+	# Range: 0.01 ~ 99.0
+	damage = 1.0
+	#How long (in ticks) entity that has been hit by soul torch will have the wither debuff.Set to 0 to disable.
+	# Default: 160
+	# Range: > 0
+	wither_effect_duration = 160
+	#Amount of durability Bow/Crossbow loses per torch shot.
+	# Default: 5
+	# Range: > 1
+	weapon_durability_cost = 5
+
+[redstone_torch]
+	#Velocity multiplier of the redstone torch projectile. 1.0 - same as arrow.
+	# Default: 0.7
+	# Range: 0.01 ~ 10.0
+	velocity_multiplier = 0.8
+	#Base damage of the redstone torch projectile.
+	# Default: 1.0
+	# Range: 0.01 ~ 99.0
+	damage = 1.0
+	#How long (in ticks) entity that has been hit by redstone torch will have the slowness debuff.Set to 0 to disable.
+	# Default: 300
+	# Range: > 0
+	slowness_effect_duration = 300
+	#Amount of durability Bow/Crossbow loses per torch shot.
+	# Default: 3
+	# Range: > 1
+	weapon_durability_cost = 3
+
+[copper_torch]
+	#For Vanilla Backport and Caverns & Chasms
+	#Velocity multiplier of the copper/cupric torch projectile. 1.0 - same as arrow.
+	# Default: 0.5
+	# Range: 0.01 ~ 10.0
+	velocity_multiplier = 0.6
+	#Base damage of the copper/cupric torch projectile.
+	# Default: 1.0
+	# Range: 0.01 ~ 99.0
+	damage = 1.0
+	#How long (in ticks) entity that has been hit by copper/cupric torch will have the poison debuff.Set to 0 to disable.
+	# Default: 100
+	# Range: > 0
+	poison_effect_duration = 100
+	#Amount of durability Bow/Crossbow loses per torch shot.
+	# Default: 3
+	# Range: > 1
+	weapon_durability_cost = 3

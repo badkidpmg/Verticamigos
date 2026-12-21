@@ -29,6 +29,10 @@ file = "config/enhanced_bes.properties"
 hash = "f324ef3ab4d10291bdacabc7a6cdde8bf0d3355ea3ac18a1cc917c596bcf0bb1"
 
 [[files]]
+file = "config/fireflight-server.toml"
+hash = "e66ddfc440ba91c35de3e10b29430ad15e5f1959639b62351467eb653c153031"
+
+[[files]]
 file = "config/firstperson.json"
 hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
 
@@ -147,6 +151,11 @@ hash = "a0486fb05f4c833053cd3f8a82c6bb289f472aac3d61435a4a86ab705a11fd5c"
 metafile = true
 
 [[files]]
+file = "mods/air-puffers.pw.toml"
+hash = "610c3a4964f2e6e7baa8a85f61c269ddcfb5b1c77a405b671d4fb448cfb1c0c0"
+metafile = true
+
+[[files]]
 file = "mods/almanac.pw.toml"
 hash = "b2e97ae594ad0ee9dede1e159b4972dbf757f3dc85475abd29f3a076866bd172"
 metafile = true
@@ -202,6 +211,11 @@ hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
 metafile = true
 
 [[files]]
+file = "mods/cats-dont-care.pw.toml"
+hash = "3bc09d3c34dbea6779721a7fbbe6fe83d46ef42e979fb757cc38dafb27780dce"
+metafile = true
+
+[[files]]
 file = "mods/chalk-chars.pw.toml"
 hash = "d2af448d2290681195037eb0db0b5ba85fbc5a625e11023948dd87f49b68089c"
 metafile = true
@@ -229,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/companion.pw.toml"
 hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "5b7c3628b06ad141b98458be2b2040ca493c93491e9b6217c7b93f9b5dc02e61"
 metafile = true
 
 [[files]]
@@ -322,6 +341,21 @@ hash = "78616952a07e7a09c80301e2780018183655a248d0a06a51efa75f546c25d16f"
 metafile = true
 
 [[files]]
+file = "mods/envelope.pw.toml"
+hash = "4e2eeb7938db3ea3bfb37a8e3bf5b493a8ff6301789e636f30a8dfcb1fccac81"
+metafile = true
+
+[[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "a7a48611cc432ef7f2aa8f0160cc9f1ced9bbda57cc9ebb404a2829b15f6148b"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "20af764affa7c65142b1adc0055f718a98abbd1f45ac6e11b2a9d7e2ddef7c60"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
@@ -347,8 +381,18 @@ hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
+file = "mods/fireflight.pw.toml"
+hash = "f3697eedc592add8e0e642dea8f4dfa0765261505259d1b8aa38e495ce22baea"
+metafile = true
+
+[[files]]
 file = "mods/first-person-model.pw.toml"
 hash = "2918fe2177e50df2a10be1539cc2db3f9b555577ed2ae3e6de351eb2b8fdbd38"
+metafile = true
+
+[[files]]
+file = "mods/food-pouch.pw.toml"
+hash = "0ce17f74c458f0ebf3eb012528c68c80c9faad77d76ed4c0cec848d56062dd34"
 metafile = true
 
 [[files]]
@@ -527,6 +571,11 @@ hash = "88d0940d7ad2c7dc63b1ce6b6b260587bcc3063a7e7ac4db670223b933e8336d"
 metafile = true
 
 [[files]]
+file = "mods/remapped.pw.toml"
+hash = "c6d065400201339ef97a2925595170b034d71f4acbf185591b48ca5d1511ebff"
+metafile = true
+
+[[files]]
 file = "mods/remember-me.pw.toml"
 hash = "b2c0edf23c68dbe97497edb8ca473f44e955a1d404ca8383aa019f5e271c719a"
 metafile = true
@@ -554,6 +603,11 @@ metafile = true
 [[files]]
 file = "mods/scholar.pw.toml"
 hash = "fc0eeaed7e90e314b14359b6c1bfcca60668d134ae31744c5da1d457e54a5b20"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "8302da862578554b012b2cfe58a3c1e75b514d09f94d842e7303be41a2157aeb"
 metafile = true
 
 [[files]]
@@ -638,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "mods/verticamigos-companion-2.4.0-test.jar"
-hash = "c5ed1dbcfae1f0254ee9a0e087cc5ed40ec4e8f78d1d39f450e1b0017cd9a037"
+hash = "7823f14a05dd7c29c3df1350ce65ffde6841d0c757bfdee01d96414d2878bd2e"
 
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
