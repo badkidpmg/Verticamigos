@@ -584,11 +584,6 @@ hash = "98c9e072e100f09ec5b2685ab4bd127956f8f3253158b9b800fb51a44f4a84f9"
 metafile = true
 
 [[files]]
-file = "mods/real-football.pw.toml"
-hash = "c6c9f644608f9192b9290cdbe4cf6f132c1a37049d2d7bdd9afb4253ef46938c"
-metafile = true
-
-[[files]]
 file = "mods/reconnectible-chains.pw.toml"
 hash = "0c0ca4aee9632682e9069fef0521f6f15be5a9d2e5d0e6593f325c95a86576f3"
 metafile = true
