@@ -10,7 +10,7 @@ hash = "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9"
 
 [[files]]
 file = "config/companion-common.yaml"
-hash = "2befa1e8b4ecc7762943b51937b35f167cbf83d5b1be56f4d656e40e6a5cf5d1"
+hash = "c9f141f6dc7f3e2b4720c02f84d4504e1a7e958193b597289eefe555fccf1825"
 
 [[files]]
 file = "config/crouch_cushion.properties"

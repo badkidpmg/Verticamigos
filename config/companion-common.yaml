@@ -2,7 +2,7 @@
 ---
 shoulderPets:
   dismountFallDistance: 4.0
-  dismountDamageThreshold: 0.5
+  dismountDamageThreshold: 1.0
   smartDismount: true
   dismountUnderWater: true
   dismountWhileFlying: false
