@@ -1,0 +1,8 @@
+name = "Handcrafted Elytra"
+filename = "handcrafted-elytra-1.21.1-local.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/badkidpmg/Verticamigos/main/patches/handcrafted-elytra-1.21.1-local.jar"
+hash-format = "sha512"
+hash = "79634158ec97f5d1c93f067a69dee95047493361c9bc42cef5a1af4160b4c8a028d812c2be5d5632b8b94328e7363da852360a1b059cc73da622926a25961dd6"

@@ -34,7 +34,7 @@ hash = "e66ddfc440ba91c35de3e10b29430ad15e5f1959639b62351467eb653c153031"
 
 [[files]]
 file = "config/firstperson.json"
-hash = "efc6528fef0c059b3f9554bcdd1196c98859d8636bd0893959a338b6e6785ae6"
+hash = "b3a505b3ce392c1bf59d08f17dbf8bd785dad0377d6fcd6e50d12644a98a8e75"
 
 [[files]]
 file = "config/mapstitch/config.toml"
@@ -429,8 +429,18 @@ hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
 metafile = true
 
 [[files]]
+file = "mods/handcrafted-elytra.pw.toml"
+hash = "c6c925cb24e9f82c5ce064eec62e7aefdb489029a6208e38b1b04ec37105f21a"
+metafile = true
+
+[[files]]
 file = "mods/icys-better-horses.pw.toml"
 hash = "054b4470a3389dfb5d54a972c2175e70c4b88c75f920a4b2fdeb7cb868f9098e"
+metafile = true
+
+[[files]]
+file = "mods/im-fast.pw.toml"
+hash = "9fdda275d9874460d750d49a181fa6b8393294c50292e9c47ca3af00e9f77349"
 metafile = true
 
 [[files]]
@@ -591,11 +601,6 @@ metafile = true
 [[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "88d0940d7ad2c7dc63b1ce6b6b260587bcc3063a7e7ac4db670223b933e8336d"
-metafile = true
-
-[[files]]
-file = "mods/remapped.pw.toml"
-hash = "c6d065400201339ef97a2925595170b034d71f4acbf185591b48ca5d1511ebff"
 metafile = true
 
 [[files]]
