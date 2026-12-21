@@ -34,7 +34,7 @@ hash = "e66ddfc440ba91c35de3e10b29430ad15e5f1959639b62351467eb653c153031"
 
 [[files]]
 file = "config/firstperson.json"
-hash = "0fce31bcb0382a602a0e3acf8f493fb68dc7ce4a80e11d7b20b6f8a689d5f696"
+hash = "8b8c3a569c604cab09dc5ff2869616bbeec5eab09d8f09ed2f7216526eaa494c"
 
 [[files]]
 file = "config/mapstitch/config.toml"
