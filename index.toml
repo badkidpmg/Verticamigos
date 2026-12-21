@@ -69,6 +69,14 @@ file = "config/paxi/datapacks/faster_happy_ghast/pack.png"
 hash = "064ebb595855bba3463894107f0093137f933d4268d3e5cc314128de5fb131f6"
 
 [[files]]
+file = "config/paxi/datapacks/immersive_gateways_rarer/data/immersive_gateways/worldgen/structure_set/portals.json"
+hash = "c7b76f86231af9a88b0e92714cd1ba0bb9a40027273029340fad0f9e255043e0"
+
+[[files]]
+file = "config/paxi/datapacks/immersive_gateways_rarer/pack.mcmeta"
+hash = "3497fef28230fa110b0962cad062d759478cbff28afd3d6640cd8ae4f56ee4e0"
+
+[[files]]
 file = "config/paxi/datapacks/navidad_fall_distance/data/minecraft/tags/function/tick.json"
 hash = "af2355b602c913e16822a51c40427abe6741b8dba961ba21c9328da3fff899ef"
 
