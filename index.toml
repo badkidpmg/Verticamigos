@@ -509,6 +509,11 @@ hash = "bfcfc7a89cf04917106f44d9132afd201cf3d304eb54822aa7b6e429019b4f01"
 metafile = true
 
 [[files]]
+file = "mods/minopp.pw.toml"
+hash = "001fef38440f045e37c4e33c56edbb2daa10cd0cc53b736a46f8b6a583feee41"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224"
 metafile = true
