@@ -34,7 +34,7 @@ hash = "e66ddfc440ba91c35de3e10b29430ad15e5f1959639b62351467eb653c153031"
 
 [[files]]
 file = "config/firstperson.json"
-hash = "efc6528fef0c059b3f9554bcdd1196c98859d8636bd0893959a338b6e6785ae6"
+hash = "b3a505b3ce392c1bf59d08f17dbf8bd785dad0377d6fcd6e50d12644a98a8e75"
 
 [[files]]
 file = "config/gravestones.json"

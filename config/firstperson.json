@@ -22,7 +22,6 @@
     "antiqueatlas:antique_atlas",
     "minecraft:map",
     "minecraft:filled_map",
-    "remapped:empty_map",
     "mapstitch:atlas"
   ],
   "hiddenLayers": []
