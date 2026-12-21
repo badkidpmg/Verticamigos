@@ -85,6 +85,10 @@ file = "config/scholar-common.toml"
 hash = "47705e0f5fd17c7ae719270878b5f701c846fd28e289755bd9d13153b9e82386"
 
 [[files]]
+file = "config/serilum/wheredididie.json"
+hash = "838e2d8454ee602f8c9aecb66376b5b63dd87b7c92df5ad39c65a675727c71d8"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
 
@@ -200,6 +204,11 @@ hash = "74ca1823c7a23e2759f1c96d9b3ae711ade5d1f8b759066899a2789cce9ba876"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
+metafile = true
+
+[[files]]
 file = "mods/companion.pw.toml"
 hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
 metafile = true
@@ -212,11 +221,6 @@ metafile = true
 [[files]]
 file = "mods/crowbar.pw.toml"
 hash = "573f78ec7d24154890c128b3f56f3e84794073e6aad554eeffd64fbedcda00a7"
-metafile = true
-
-[[files]]
-file = "mods/death-stone.pw.toml"
-hash = "81a6efd99eec49639b073d2a5edd53694c2825539baa1543fe0658989faf8b39"
 metafile = true
 
 [[files]]
@@ -607,6 +611,11 @@ metafile = true
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
+metafile = true
+
+[[files]]
+file = "mods/where-did-i-die.pw.toml"
+hash = "a6d57770d8427ec083a59796b3b9e62e847446a6b35b56fe556c306abe71b69f"
 metafile = true
 
 [[files]]

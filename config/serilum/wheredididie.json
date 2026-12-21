@@ -1,0 +1,19 @@
+{
+  "//": "Where Did I Die? configuration.",
+  "Enable Where Did I Die?": {
+    "//": "Whether Where Did I Die? is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+    "value": true
+  },
+  "showCoordinatesInChat": {
+    "//": "If the death coordinates should be sent in the chat. This is visible for you only, the client.",
+    "value": true
+  },
+  "broadcastCoordinatesToServer": {
+    "//": "If the death coordinates should be broadcasted to the server. The message sent is as if you've typed it yourself.",
+    "value": false
+  },
+  "screenshotDeathCoordinates": {
+    "//": "If a screenshot should be taken when the coordinates are visible to save them across instances.",
+    "value": true
+  }
+}
