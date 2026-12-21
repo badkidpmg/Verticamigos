@@ -69,6 +69,14 @@ file = "config/paxi/datapacks/faster_happy_ghast/pack.png"
 hash = "064ebb595855bba3463894107f0093137f933d4268d3e5cc314128de5fb131f6"
 
 [[files]]
+file = "config/paxi/datapacks/immersive_gateways_rarer/data/immersive_gateways/worldgen/structure_set/portals.json"
+hash = "c7b76f86231af9a88b0e92714cd1ba0bb9a40027273029340fad0f9e255043e0"
+
+[[files]]
+file = "config/paxi/datapacks/immersive_gateways_rarer/pack.mcmeta"
+hash = "3497fef28230fa110b0962cad062d759478cbff28afd3d6640cd8ae4f56ee4e0"
+
+[[files]]
 file = "config/paxi/datapacks/navidad_fall_distance/data/minecraft/tags/function/tick.json"
 hash = "af2355b602c913e16822a51c40427abe6741b8dba961ba21c9328da3fff899ef"
 
@@ -431,6 +439,11 @@ hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
 
 [[files]]
+file = "mods/immersive-gateways.pw.toml"
+hash = "9bb79c0081a0505a95566bd763f4bf3cd750b00aad79e08840a6c5455e18de6e"
+metafile = true
+
+[[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
@@ -478,6 +491,11 @@ metafile = true
 [[files]]
 file = "mods/lmd.pw.toml"
 hash = "da7a9689fcaccd7bbe679b6bd45609d91c70c4158436a9a76743a5b7e6c8e236"
+metafile = true
+
+[[files]]
+file = "mods/lost-sky-islands.pw.toml"
+hash = "76e9f65c015263d2e460e50257aadd34361f44ea9ec56bdd7b2fc0e43f9eee60"
 metafile = true
 
 [[files]]
@@ -658,6 +676,11 @@ metafile = true
 [[files]]
 file = "mods/stellarview.pw.toml"
 hash = "4d3be4c023e8e83de81b254c119e7fe94ca4cb6903081fe9f1d70eb37e7cecad"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "82c2312676126d67c37523a39efa5113e5e5378b011a06075d8e9c57fcb9b93d"
 metafile = true
 
 [[files]]
