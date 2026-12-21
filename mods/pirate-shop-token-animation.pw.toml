@@ -1,0 +1,13 @@
+name = "Pirate Shop Token Animation"
+filename = "pstoken_mod-0.3-1.21.1_Fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "4e308b48ca8af589c0b073cf10aa191d39db372e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10187076
+project-id = 1791636
