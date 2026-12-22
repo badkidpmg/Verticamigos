@@ -4,7 +4,7 @@
   "pauseAutomaticBackupsWithoutPlayers": true,
   "backupOnServerStart": false,
   "backupOnServerStop": false,
-  "automaticIntervalMinutes": 60,
+  "automaticIntervalMinutes": 360,
   "automaticBackupWarningEnabled": true,
   "automaticBackupWarningMinutes": 5,
   "commandPermissionLevel": 2,

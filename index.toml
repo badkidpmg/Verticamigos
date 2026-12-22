@@ -54,7 +54,7 @@ hash = "ae077638882b2ad23cfeef22563a55a1ca8acfced8ec8e7cd0d09591dbaf8c90"
 
 [[files]]
 file = "config/justenoughbackups.json"
-hash = "e025fbbe691589979e203518edffc6a4b8c281347c37432f02e0188c2f207863"
+hash = "fdd98a9f8b6c9b4773d1d390b9331219b2b070710a49678a6886885062026d02"
 
 [[files]]
 file = "config/mapstitch/client_config.toml"
