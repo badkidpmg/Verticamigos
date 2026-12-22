@@ -1,0 +1,46 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+
+[minimap]
+mode = "CENTERED"
+lockMarkerNorth = false
+position = "TOP_RIGHT"
+size = 13
+background = "CLEAR"
+backgroundOpacity = 50
+preventEffectOverlap = true
+hideWithDebugScreen = true
+xOffset = 0
+yOffset = 0
+
+[worldMap]
+textHighlightColor = "YELLOW"
+textBackgroundOpacity = 50
+checkerboard = true
+smoothZoom = true
+buttons = true
+help = true
+
+[rendering]
+detailed = true
+heightShading = true
+daylightCycle = true
+worldMap = true
+minimap = true
+heldMaps = true
+itemFrames = true
+
+[minimapInfo]
+realTime = false
+realTimeFormat = "H24"
+gameTime = false
+coordinates = false
+biome = false
+weather = false
+
+[playerMarkers]
+colorOwn = true
+colorOthers = true
+
+[sounds]
+atlasMapCreation = true

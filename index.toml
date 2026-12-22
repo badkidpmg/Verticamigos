@@ -57,8 +57,12 @@ file = "config/justenoughbackups.json"
 hash = "e025fbbe691589979e203518edffc6a4b8c281347c37432f02e0188c2f207863"
 
 [[files]]
+file = "config/mapstitch/client_config.toml"
+hash = "8888d4a8a2f77898ae0ba12108ddb3a885690bb8aceba2f83f6e862c7691bc6a"
+
+[[files]]
 file = "config/mapstitch/config.toml"
-hash = "b4b57b7d1949136da7c5aafafb78e7d433beeca0f1ca2732dfbae0d00d725a48"
+hash = "d1897afc9a04d7cbf6096e92f7302b8155cf95916f0a1e22216a8592039edb64"
 
 [[files]]
 file = "config/paxi/datapacks/faster_happy_ghast/data/diesse/function/fgh/load.mcfunction"

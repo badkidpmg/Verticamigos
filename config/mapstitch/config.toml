@@ -1,1 +1,9 @@
 keepAtlasOnDeath = true
+
+[itemRequirements]
+compass = ["coordinates"]
+clock = []
+compassAndClockScan = []
+
+[minimapInfo]
+allowCoordinates = false
