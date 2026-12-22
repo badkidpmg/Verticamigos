@@ -177,6 +177,10 @@ file = "config/yosbr/options.txt"
 hash = "f9cc3a8736b8042ec03540d2b86b595faa852a7cbacab68fb545f8f95364d4ee"
 
 [[files]]
+file = "config/yosbr/servers.dat"
+hash = "f0d57497e4a46b92e98b254aeea3291dc0edf9ff35b6afb349ec368af149a19a"
+
+[[files]]
 file = "config/zipline.json"
 hash = "b6daf9df5c1dafb9d012b6e01021317b2d9cebb33ef29ba9efead8ea35ed731e"
 
@@ -1000,7 +1004,7 @@ metafile = true
 
 [[files]]
 file = "prismpack/Verticamigos.zip"
-hash = "e7a04cbda0d600af426561ccb5ad1b687a2f12a6b0f6882166aa78beb2daa889"
+hash = "6cf8c63c97cdcc47575e7e2618e082a36b95767e4fbe222216237f65c8dc6ec6"
 
 [[files]]
 file = "resourcepacks/verticamigos-tips.zip"
