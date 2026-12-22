@@ -252,11 +252,6 @@ hash = "7010e7233694242c654bf8b2bf8bfb9f4a872f6f08a28fd5e14a8dadcdc6048d"
 metafile = true
 
 [[files]]
-file = "mods/c2me-fabric.pw.toml"
-hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
-metafile = true
-
-[[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
 metafile = true
@@ -732,11 +727,6 @@ hash = "9c30553415e8f35e17cbfc760cd125a7dc603a611f261a153b52ef65138cb519"
 metafile = true
 
 [[files]]
-file = "mods/shellbound-for-airship.pw.toml"
-hash = "ed6d9e8704c1144f9c60604a246b1a838d6a5d57d0c54fdd17322afb32f3cc4a"
-metafile = true
-
-[[files]]
 file = "mods/shift-to-disable-wind-burst.pw.toml"
 hash = "4120911411ca3ca3bbe5b0058fa8b22f2f3438de2b025201e9203add5d94c957"
 metafile = true
@@ -822,8 +812,9 @@ hash = "a17763690bb43a875602809d78127c96482bebd5e4eebdc2889f625cc9460e96"
 metafile = true
 
 [[files]]
-file = "mods/verticamigos-companion-2.4.0-test5.jar"
-hash = "d4a70d0809aa1825e08f65431f143780d1b66f104b02c1fa47a1d08146099ff1"
+file = "mods/verticamigos-companion.pw.toml"
+hash = "585a7551f400dd33a3b5dbf71dac6bfb57433ae64746ff3e28ad8141ed0fa8f2"
+metafile = true
 
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
