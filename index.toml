@@ -852,6 +852,11 @@ hash = "451a8a7875c0cf57f07c34f7e285aee96a661501ed6352b51fec362e2ea74720"
 metafile = true
 
 [[files]]
+file = "mods/ui-lib.pw.toml"
+hash = "777de3d83a29d0ba945bb7f3cb5d45cfe9d7387d91acd90d31ad58e1899f318c"
+metafile = true
+
+[[files]]
 file = "mods/universal-smash.pw.toml"
 hash = "0c4bd2c23137a84859357ce65ca460adf566dfc1ea286c665fee8db1245dab53"
 metafile = true
