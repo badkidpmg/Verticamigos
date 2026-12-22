@@ -187,6 +187,11 @@ hash = "a1483a6b48288120566ebe1a7dae3e9993ab72287db078af800fbc29b4ab988e"
 metafile = true
 
 [[files]]
+file = "mods/accessories.pw.toml"
+hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
+metafile = true
+
+[[files]]
 file = "mods/adaptive-difficulty-fabric-compat.pw.toml"
 hash = "9f855add6f314b9de2789c31b8d5b40552814a069d09a1b15a0558d325119578"
 metafile = true
@@ -467,6 +472,11 @@ hash = "2918fe2177e50df2a10be1539cc2db3f9b555577ed2ae3e6de351eb2b8fdbd38"
 metafile = true
 
 [[files]]
+file = "mods/fish-n-ships.pw.toml"
+hash = "0daf2dc8b34829f67e77a3b65bf0bce84ef3095cb33b65db214c9c4203ba140a"
+metafile = true
+
+[[files]]
 file = "mods/food-pouch.pw.toml"
 hash = "0ce17f74c458f0ebf3eb012528c68c80c9faad77d76ed4c0cec848d56062dd34"
 metafile = true
@@ -504,6 +514,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-elytra.pw.toml"
 hash = "c6c925cb24e9f82c5ce064eec62e7aefdb489029a6208e38b1b04ec37105f21a"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "950cbe823a3373d05c8f48bb8cebfc9d09a6d14cdf024abd830904127f0563f4"
 metafile = true
 
 [[files]]
@@ -662,6 +677,11 @@ hash = "aa3c7d531a2deecc10ad3434fc4192fba380d5b1280c24333d349af494d9cc24"
 metafile = true
 
 [[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "50123c09c4693cf847ac3420fcef7cdb94ba57096b9dbb9f13deabedc8d9f62e"
+metafile = true
+
+[[files]]
 file = "mods/pandaantidupe.pw.toml"
 hash = "8cd42f1aea714572022377748b82e13bae1b5717ab92b1f665803dc09360d9c6"
 metafile = true
@@ -779,6 +799,16 @@ metafile = true
 [[files]]
 file = "mods/silicons.pw.toml"
 hash = "8d333bd094965ca5cca15f72fffa8dfed9ff559412af5debcb4a7dc311679ff1"
+metafile = true
+
+[[files]]
+file = "mods/simple-hats-collection.pw.toml"
+hash = "d24efe6a4b6fddbdb67908b10f4e3490a3d615495a1f3ed90489a6f05433facf"
+metafile = true
+
+[[files]]
+file = "mods/simple-hats.pw.toml"
+hash = "ac095f6fbc04eaeebd331f79fa52320d7670c91d5001f923d420d529c5a9d6db"
 metafile = true
 
 [[files]]
