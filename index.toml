@@ -309,6 +309,11 @@ hash = "167092919e2b1be12a15d53af6be71381d0822945def1665a9b4507dd8caf83b"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "14f64df0e72502d7f3a375eb92061c904dc68f8f415e7591a6345ccc12cfaba2"
+metafile = true
+
+[[files]]
 file = "mods/clifftree.pw.toml"
 hash = "b80a524900a2ad74fcd515d81b4764aa5dfb43fdaa9f308a55076d17707541eb"
 metafile = true
