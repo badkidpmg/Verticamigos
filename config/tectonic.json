@@ -4,9 +4,10 @@
     "mod_enabled": true
   },
   "global_terrain": {
-    "vertical_scale": 1.125
+    "vertical_scale": 1.5
   },
   "continents": {
-    "erosion_scale": 0.4
+    "erosion_scale": 0.3,
+    "ocean_offset": -0.65
   }
 }

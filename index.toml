@@ -134,7 +134,7 @@ hash = "3e01ea95b5b1df72d955051f8039bc3da1b9640cb586fb5492a3ec80eef401ce"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "44f48f48524859944d6d40fb198413f0805717cc4754f225dfe446701ad1f378"
+hash = "606f53f67328d4ce402337a0905625871b9f8173b17976deb3620feb81d78533"
 
 [[files]]
 file = "config/vanillabackport-client.toml"
