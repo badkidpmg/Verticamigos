@@ -357,6 +357,11 @@ hash = "4e0be59d50be4534dba5d38fe581a7db28c7852e760cd0bacb565f1656642ed3"
 metafile = true
 
 [[files]]
+file = "mods/easywhitelist.pw.toml"
+hash = "587941972418d1e64983ed6c16911da9ffcf3061500479b69436a7e1b29086cc"
+metafile = true
+
+[[files]]
 file = "mods/ebe.pw.toml"
 hash = "b1f89407254a20cde6c60994a6315bd841b7f562669a1d29b436ec97463ff2ae"
 metafile = true

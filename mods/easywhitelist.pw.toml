@@ -1,0 +1,13 @@
+name = "EasyWhitelist"
+filename = "easywhitelist-fabric-mc1.21.1-1.2.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/LODybUe5/versions/WgzHrPj9/easywhitelist-fabric-mc1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "3e89c56e26a39c22fa0e25bc420d78d4a282df8c64f07d4b8c629f062bce58be5e6df2ad07f9ab33203e11e96014b0d7461ff97f6306f31feb7ec03398cac5cc"
+
+[update]
+[update.modrinth]
+mod-id = "LODybUe5"
+version = "WgzHrPj9"
