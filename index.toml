@@ -767,11 +767,6 @@ hash = "f4f4122050d97b44e62cfdbab5e35095a7e0c73a572bb478cbc90c796c3830cd"
 metafile = true
 
 [[files]]
-file = "mods/satin-free-wakes.pw.toml"
-hash = "b7ac1f9300273ae6e04baa59deec6d1ff8325bdcad8d1aa80d0445aa3e05e67b"
-metafile = true
-
-[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
 metafile = true
@@ -1001,4 +996,4 @@ metafile = true
 
 [[files]]
 file = "unsup.toml"
-hash = "0e4424274de44defd57d370a700550e5f14c05ef03acfa50bcd1bef42df93ab1"
+hash = "36281b017ee5b4d828ff3f3d0c9aac948fee98980aca3ab4b8729ba22c0f6b5f"

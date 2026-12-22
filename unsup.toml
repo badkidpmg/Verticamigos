@@ -35,8 +35,5 @@ flavors = "high_end"
 [metafile.lambdynamiclights]
 flavors = "high_end"
 
-[metafile.satin-free-wakes]
-flavors = "high_end"
-
 [metafile.sound-physics-perfected]
 flavors = "high_end"
