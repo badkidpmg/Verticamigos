@@ -1,0 +1,13 @@
+name = "GriefLogger"
+filename = "grieflogger-fabric-9.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/8oGVUFuX/versions/m3K6dDwL/grieflogger-fabric-9.1.0.jar"
+hash-format = "sha512"
+hash = "98d27a8098f7624f1a44490bdf9dfaed327bf391a5b691bac50633f7b255c1c52ade26526c8014735765ad87bf21db2204b930b8c2711176ae7182c9dd670237"
+
+[update]
+[update.modrinth]
+mod-id = "8oGVUFuX"
+version = "m3K6dDwL"

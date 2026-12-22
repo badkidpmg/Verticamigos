@@ -497,6 +497,11 @@ hash = "9fa0da07a60fce5b9d4ca5ee1188be3ef804243ac7ad879add5510a2eece8435"
 metafile = true
 
 [[files]]
+file = "mods/grieflogger.pw.toml"
+hash = "fbba173d0d54706df0d2d8f2add5b1f1e0cc1e4366933ebeb7235effa7246760"
+metafile = true
+
+[[files]]
 file = "mods/handcrafted-elytra.pw.toml"
 hash = "c6c925cb24e9f82c5ce064eec62e7aefdb489029a6208e38b1b04ec37105f21a"
 metafile = true
@@ -534,6 +539,11 @@ metafile = true
 [[files]]
 file = "mods/kiwi.pw.toml"
 hash = "498994551f645611883f8fe3aca15bb2a16844e024904405c9bbfb5ec749fc84"
+metafile = true
+
+[[files]]
+file = "mods/knot.pw.toml"
+hash = "312edd0ee87d9fa821e8a626cb1cc31e782a84a066eefc1236238a2b97a311f2"
 metafile = true
 
 [[files]]
@@ -894,6 +904,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
+metafile = true
+
+[[files]]
+file = "mods/yaml-config.pw.toml"
+hash = "1921616085ff381aa72d801111632556dc6e8105265a7486767fa28f1b09a954"
 metafile = true
 
 [[files]]

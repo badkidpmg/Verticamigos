@@ -1,0 +1,13 @@
+name = "Knot"
+filename = "knot-fabric-core-9.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V9WxBDCZ/versions/GZYoQl5O/knot-fabric-core-9.2.1.jar"
+hash-format = "sha512"
+hash = "b8f122f56db701f5de32dd2cc55563d0d4447c75909e5084bd3014638f42327d99bfa71d3339ec0bcd58d3cc98bb846fdcd21dea61d99cb4f41faa1d2eae956d"
+
+[update]
+[update.modrinth]
+mod-id = "V9WxBDCZ"
+version = "GZYoQl5O"
