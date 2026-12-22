@@ -1,6 +1,6 @@
 name = "Trails and Trips"
 filename = "trails-and-trips-v1.2.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/QuKFEio7/versions/zi3lKbb5/trails-and-trips-v1.2.jar"

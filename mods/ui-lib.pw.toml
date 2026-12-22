@@ -1,6 +1,6 @@
 name = "UI Lib"
 filename = "uilib-fabric-9.1.0.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/AOEDs9Al/versions/6rCwyMcP/uilib-fabric-9.1.0.jar"

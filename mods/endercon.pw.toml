@@ -1,6 +1,6 @@
 name = "Endercon"
 filename = "endercon-3.3.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/wr1BCv8H/versions/hgpgghuF/endercon-3.3.jar"

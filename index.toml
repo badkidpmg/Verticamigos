@@ -242,7 +242,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambient-environment.pw.toml"
-hash = "bdf0dda60aab59a5b721fe6699aee8db22adc1bf015c1290ce0f526c4ec4ff84"
+hash = "b2cc4ed20efc41e94fc8cceaf043460092b61f47e70766022951bd13496ef4dc"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
-hash = "6d4de3bf124c98a61c022477e07c8386940d4804001f5f71b322c9b1b74cb5c2"
+hash = "f3521dda58895a0976be812f65308cad191eebaca11b1cf535bac7e7c80b1d23"
 metafile = true
 
 [[files]]
@@ -347,7 +347,7 @@ metafile = true
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "3cead5891bb39f564a7027109622607986208e79b9cdc4daa1349fc1d0e8b4db"
+hash = "4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb"
 metafile = true
 
 [[files]]
@@ -367,7 +367,7 @@ metafile = true
 
 [[files]]
 file = "mods/decubed-dungeons.pw.toml"
-hash = "2e5af28ae32fb72048e8bbe0e21e49193885e51a448107b8bb29c76713c24ff6"
+hash = "1ac19d30f317d452f1d844f010630d9bc64ff36eb2e9ed0107eb027caf4fe2ef"
 metafile = true
 
 [[files]]
@@ -447,7 +447,7 @@ metafile = true
 
 [[files]]
 file = "mods/endercon.pw.toml"
-hash = "acd5b50545fa0291f143ace731c25a562961afe5428845b51d2683199ecbf564"
+hash = "af3c24fc9357dea8c31197cc284d66cdafcc91db0f919814267816d313e8f590"
 metafile = true
 
 [[files]]
@@ -607,7 +607,7 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "222c19869dfba76788928766e4906030bda390005ba351258b324adb1baf1706"
+hash = "0c6797244d1776afb44db84333c3ab7c7d3ee169f2db99d34be8bd77dada7a91"
 metafile = true
 
 [[files]]
@@ -757,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "122659d423e8fe5c47b4121bf382e5ceea0ea2c644cd0a08d577cf58ef55d495"
+hash = "51bc186edb6f3de1c40a48353ea73068988848d95bbc5a784ee180b7a9650d2b"
 metafile = true
 
 [[files]]
@@ -827,7 +827,7 @@ metafile = true
 
 [[files]]
 file = "mods/shift-to-disable-wind-burst.pw.toml"
-hash = "4120911411ca3ca3bbe5b0058fa8b22f2f3438de2b025201e9203add5d94c957"
+hash = "1e58e1e9b668bb26ae5e5725f927ed56010dc55adfc192c2bb5f1d56ccbfab3c"
 metafile = true
 
 [[files]]
@@ -907,7 +907,7 @@ metafile = true
 
 [[files]]
 file = "mods/tips.pw.toml"
-hash = "ab209eb758421144f7c4f8cee369ab8b9197a88a0b58d0c5282824274629ab04"
+hash = "86b8e66a5d0bd757376928425aad3413fb4948b8057fdfddedc3697d107bac50"
 metafile = true
 
 [[files]]
@@ -917,12 +917,12 @@ metafile = true
 
 [[files]]
 file = "mods/trails-and-trips.pw.toml"
-hash = "451a8a7875c0cf57f07c34f7e285aee96a661501ed6352b51fec362e2ea74720"
+hash = "46cd39aa547e4966427485c40378b8b777281f0826972f4f1161c284456dd486"
 metafile = true
 
 [[files]]
 file = "mods/ui-lib.pw.toml"
-hash = "777de3d83a29d0ba945bb7f3cb5d45cfe9d7387d91acd90d31ad58e1899f318c"
+hash = "bc7b1d54104f619dfb6c52dd17985ad6a2d0742fa87ac07db620687adc2c0d35"
 metafile = true
 
 [[files]]
@@ -947,7 +947,7 @@ metafile = true
 
 [[files]]
 file = "mods/visuality.pw.toml"
-hash = "5d6abaadd99d9e779849c989017e752b93b5ad023d0a51ff84628c4bc22377fb"
+hash = "d810ab6a9384a70f3ea0b2b60fa47e768bc34b2580546074267e031b864534c3"
 metafile = true
 
 [[files]]
@@ -972,7 +972,7 @@ metafile = true
 
 [[files]]
 file = "mods/wits.pw.toml"
-hash = "df224cc503e7289ffc13de4a6a443c1e2a5c7c6050d70b9fcafc69400c1e715a"
+hash = "0334b18c537d0c011dc1864858d5666a01cc6ec1178881822978a03f53f902db"
 metafile = true
 
 [[files]]
@@ -982,7 +982,7 @@ metafile = true
 
 [[files]]
 file = "mods/yaml-config.pw.toml"
-hash = "1921616085ff381aa72d801111632556dc6e8105265a7486767fa28f1b09a954"
+hash = "9506dba0efd19076ef5903eb7d11f6bda00d9568096b86a10152198277365d2b"
 metafile = true
 
 [[files]]
