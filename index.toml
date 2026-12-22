@@ -50,7 +50,7 @@ hash = "e66ddfc440ba91c35de3e10b29430ad15e5f1959639b62351467eb653c153031"
 
 [[files]]
 file = "config/firstperson.json"
-hash = "b3a505b3ce392c1bf59d08f17dbf8bd785dad0377d6fcd6e50d12644a98a8e75"
+hash = "915d61f514b2e0bf49a38eecb983f84e29408c5288acc5b216bb848a4ed55d08"
 
 [[files]]
 file = "config/gravestones.json"

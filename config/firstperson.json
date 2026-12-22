@@ -11,9 +11,7 @@
   "autoVanillaHands": [
     "create:potato_cannon",
     "create:handheld_worldshaper",
-    "create:extendo_grip"
-  ],
-  "autoToggleModItems": [
+    "create:extendo_grip",
     "exposure:camera",
     "twilightforest:filled_ore_map",
     "map_atlases:atlas",
@@ -24,5 +22,6 @@
     "minecraft:filled_map",
     "mapstitch:atlas"
   ],
+  "autoToggleModItems": [],
   "hiddenLayers": []
 }
