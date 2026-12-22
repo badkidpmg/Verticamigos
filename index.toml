@@ -134,7 +134,7 @@ hash = "838e2d8454ee602f8c9aecb66376b5b63dd87b7c92df5ad39c65a675727c71d8"
 
 [[files]]
 file = "config/stellarview-client.toml"
-hash = "63682bd2b32572fef4a79ead1d72d0206fdbda3e331582dce7eec8c525990d44"
+hash = "0d4c21436a9b26c7e96ca243b6a4d2efeb75f88c326020756e7a724bb28c70bc"
 
 [[files]]
 file = "config/streamsreflowing.properties"

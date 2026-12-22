@@ -1,2 +1,4 @@
 # Static sky avoids conflicts with shaderpacks (Iris).
 client.static_sky = true
+# Let Iris/Complementary render the Overworld sky and moon (avoids black daytime moon).
+client.overworld.replace_vanilla = false
