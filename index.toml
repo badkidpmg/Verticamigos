@@ -212,6 +212,11 @@ hash = "015053563a1d8ef3334560cd27f8e832935a26a96f151f059f814092b8db50a2"
 metafile = true
 
 [[files]]
+file = "mods/ambient-environment.pw.toml"
+hash = "bdf0dda60aab59a5b721fe6699aee8db22adc1bf015c1290ce0f526c4ec4ff84"
+metafile = true
+
+[[files]]
 file = "mods/anyskin.pw.toml"
 hash = "47f846bdb4db9a2db1cae977137aba53229d760e0b8932839359a070110b188d"
 metafile = true
@@ -237,8 +242,18 @@ hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
 metafile = true
 
 [[files]]
+file = "mods/bad-wither-no-cookie.pw.toml"
+hash = "548fd4fb575afda9a809d45bace11a95aae191f632a90f0dde4014b9829f6e0c"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/beautiful-enchanted-books-mod-edition.pw.toml"
+hash = "f6ca3332ac86db6c3108c2f8c98da238ed8f119ca3c87b5b014e261d0bcd3f07"
 metafile = true
 
 [[files]]
@@ -289,6 +304,11 @@ metafile = true
 [[files]]
 file = "mods/companion.pw.toml"
 hash = "8c1f5928aa9a4d6e2affaf8798ff499a719fd84b3795781c3624909e0cb03da8"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "3cead5891bb39f564a7027109622607986208e79b9cdc4daa1349fc1d0e8b4db"
 metafile = true
 
 [[files]]
@@ -522,6 +542,11 @@ hash = "26c9ac5e893f015c6f46099e11fdcef4b7fd4c21592063fd3449d729b0de92a5"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "222c19869dfba76788928766e4906030bda390005ba351258b324adb1baf1706"
+metafile = true
+
+[[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "88ce962f82ca2b6ab99ab546031a9406ff053a5078002134b43fe3ab22327e85"
 metafile = true
@@ -707,6 +732,11 @@ hash = "f4f4122050d97b44e62cfdbab5e35095a7e0c73a572bb478cbc90c796c3830cd"
 metafile = true
 
 [[files]]
+file = "mods/satin-free-wakes.pw.toml"
+hash = "b7ac1f9300273ae6e04baa59deec6d1ff8325bdcad8d1aa80d0445aa3e05e67b"
+metafile = true
+
+[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "570b0f010c431efcaacf5210d9747ad671df80a67509ed61c5fe18cf4c9730b6"
 metafile = true
@@ -759,6 +789,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-perfected.pw.toml"
+hash = "f781fa5ed443f86dbba0e99b61cbd4478c4014e834f59ef486a24848d576a7a7"
 metafile = true
 
 [[files]]
@@ -819,6 +854,11 @@ metafile = true
 [[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "5d6abaadd99d9e779849c989017e752b93b5ad023d0a51ff84628c4bc22377fb"
 metafile = true
 
 [[files]]
@@ -906,4 +946,4 @@ metafile = true
 
 [[files]]
 file = "unsup.toml"
-hash = "72b7f374bbbf08bf98002ff220e720d09a17f9085f12c54a053ae6748db97c9e"
+hash = "0e4424274de44defd57d370a700550e5f14c05ef03acfa50bcd1bef42df93ab1"
