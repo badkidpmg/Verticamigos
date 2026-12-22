@@ -1,0 +1,13 @@
+name = "Show Me What You Got port"
+filename = "ShowMeWhatYouGot-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jTfT5sc3/versions/PYbpRYcO/ShowMeWhatYouGot-1.21.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "cdc5435408a16bd1656a78281f34702fd798fed3746ab56e9affd445f5a1960784af23cfbea4845f6bafe97af4dccf17bb0dea3a639d4a352f82b2147a19dbad"
+
+[update]
+[update.modrinth]
+mod-id = "jTfT5sc3"
+version = "PYbpRYcO"

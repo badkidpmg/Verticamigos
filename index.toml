@@ -830,6 +830,11 @@ hash = "1e58e1e9b668bb26ae5e5725f927ed56010dc55adfc192c2bb5f1d56ccbfab3c"
 metafile = true
 
 [[files]]
+file = "mods/show-me-what-you-got-port.pw.toml"
+hash = "1b0f844d4d66573203db8b898b25bbe9ad0c61a6f850db0ea6a4b20497fc9083"
+metafile = true
+
+[[files]]
 file = "mods/silicons.pw.toml"
 hash = "8d333bd094965ca5cca15f72fffa8dfed9ff559412af5debcb4a7dc311679ff1"
 metafile = true
