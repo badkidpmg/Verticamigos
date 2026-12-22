@@ -1,0 +1,13 @@
+name = "YAML Config"
+filename = "yamlconfig-fabric-9.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/L1FFB418/versions/rEak43gp/yamlconfig-fabric-9.1.0.jar"
+hash-format = "sha512"
+hash = "a1fcb06bc09f739d24acdacae0298c4923f9ff1a522ea34bee2fb66b158990219798bfd76613023028e9200bfaaa5894cf1e5eb7c03bf681f99ea639084839cc"
+
+[update]
+[update.modrinth]
+mod-id = "L1FFB418"
+version = "rEak43gp"
