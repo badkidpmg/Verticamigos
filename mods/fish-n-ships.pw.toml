@@ -1,0 +1,13 @@
+name = "Fish 'N' Ships"
+filename = "fish_n_ships-fabric-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dBB5hLnG/versions/B87Ea0XA/fish_n_ships-fabric-1.21.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "1cf6a53b9fdef489efa0a7a683000b53e71f29a2a73a1ea35cecadb89c940e92cefdf3f01e04b3b8736a2aeaa00649b39a63a66c05e6883179705a0fe95ac5ff"
+
+[update]
+[update.modrinth]
+mod-id = "dBB5hLnG"
+version = "B87Ea0XA"
