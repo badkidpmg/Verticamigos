@@ -141,6 +141,10 @@ file = "config/tectonic.json"
 hash = "606f53f67328d4ce402337a0905625871b9f8173b17976deb3620feb81d78533"
 
 [[files]]
+file = "config/tipsmod.json"
+hash = "b31461c4d2af7f12f0116d3ade346122f1043e5585c2a03e3e1270a98e577d8a"
+
+[[files]]
 file = "config/vanillabackport-client.toml"
 hash = "1259a9ed523575c7e0cb69601c637610e63d1cb223162a6a737f292640a7379b"
 
@@ -170,7 +174,7 @@ hash = "7588e4725aca888818cf7b9f6e1216f130fa047a92c47fc0042855ac5e319ce5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "3900132b7905fe072984ee1817835d5d56a0a5ab35f7dc81f5b28ef365930452"
+hash = "f9cc3a8736b8042ec03540d2b86b595faa852a7cbacab68fb545f8f95364d4ee"
 
 [[files]]
 file = "config/zipline.json"
@@ -272,6 +276,11 @@ metafile = true
 [[files]]
 file = "mods/boat-through-lilies.pw.toml"
 hash = "af675dde9d89ac29b830ca2ce28c92d8364a80cbead1e48ca8bdd635cde6e376"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "6d4de3bf124c98a61c022477e07c8386940d4804001f5f71b322c9b1b74cb5c2"
 metafile = true
 
 [[files]]
@@ -730,6 +739,11 @@ hash = "654d5644efc337c771dca57bdb6ee252bb179095dc0ac6705290a0520033f884"
 metafile = true
 
 [[files]]
+file = "mods/prickle.pw.toml"
+hash = "122659d423e8fe5c47b4121bf382e5ceea0ea2c644cd0a08d577cf58ef55d495"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "989cde9caba6f1b61aae36f9048725335a8da1d90ad33dc57a58ef3c04d6858b"
 metafile = true
@@ -875,6 +889,11 @@ hash = "ee6c20ec310168b0939c2024c92582fde4e3b17f029bbdfe4ef8719ad94b10c2"
 metafile = true
 
 [[files]]
+file = "mods/tips.pw.toml"
+hash = "ab209eb758421144f7c4f8cee369ab8b9197a88a0b58d0c5282824274629ab04"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "a8d6d924b7b2b2e6c0cdfaf76bc54e1d4a7cf04351b06b66a2fa6dc959beeb93"
 metafile = true
@@ -977,6 +996,10 @@ metafile = true
 [[files]]
 file = "prismpack/Verticamigos.zip"
 hash = "e7a04cbda0d600af426561ccb5ad1b687a2f12a6b0f6882166aa78beb2daa889"
+
+[[files]]
+file = "resourcepacks/verticamigos-tips.zip"
+hash = "5a3d1de538cff43935fb9a9109bf61b83b318cee61562883e390bbf384c809f9"
 
 [[files]]
 file = "server-icon.png"
