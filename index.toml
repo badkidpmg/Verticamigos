@@ -261,11 +261,6 @@ hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
 
 [[files]]
-file = "mods/async.pw.toml"
-hash = "00d56e09d6f9800aaca1fee0fba338b2910d307eeb433520431348a623eb9504"
-metafile = true
-
-[[files]]
 file = "mods/asyncparticles.pw.toml"
 hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
 metafile = true
