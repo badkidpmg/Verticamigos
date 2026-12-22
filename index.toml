@@ -25,6 +25,10 @@ file = "config/companion-common.yaml"
 hash = "c9f141f6dc7f3e2b4720c02f84d4504e1a7e958193b597289eefe555fccf1825"
 
 [[files]]
+file = "config/connectiblechains.json"
+hash = "4d3f8b7ab1872e0efe919d17bced12cbf2e14c1c0ceb8623e3d371018a7087c7"
+
+[[files]]
 file = "config/crouch_cushion.properties"
 hash = "d654e3347515f11f89e2920cccf57104bebb812b5a3d0c634311b568f2dd442e"
 
@@ -174,11 +178,15 @@ hash = "7588e4725aca888818cf7b9f6e1216f130fa047a92c47fc0042855ac5e319ce5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "f9cc3a8736b8042ec03540d2b86b595faa852a7cbacab68fb545f8f95364d4ee"
+hash = "0a2dcd20e793598fdb992f06fe72346738879b7cf5398509a291596d903418e7"
 
 [[files]]
 file = "config/yosbr/servers.dat"
 hash = "f0d57497e4a46b92e98b254aeea3291dc0edf9ff35b6afb349ec368af149a19a"
+
+[[files]]
+file = "config/yosbr/shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "c86f96c160b9b14b42050569eb99c943f485794eb93e61b28a5fe6c5bb486ed5"
 
 [[files]]
 file = "config/zipline.json"
