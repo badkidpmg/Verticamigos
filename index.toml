@@ -153,6 +153,10 @@ file = "config/vanillabackport-client.toml"
 hash = "1259a9ed523575c7e0cb69601c637610e63d1cb223162a6a737f292640a7379b"
 
 [[files]]
+file = "config/vanillabackport-common.toml"
+hash = "1745f4d90c3f7cccaa3df5194dfb277d5ea3bfb70f65a8c19b8587097262d227"
+
+[[files]]
 file = "config/visible_toggle_sprint/visible_toggle_sprint.toml"
 hash = "e5aceb6ae23fd11b8a603212dc994fda49827677775c7813810460e50bce0e36"
 
