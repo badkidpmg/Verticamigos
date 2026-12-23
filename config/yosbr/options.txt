@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","file/verticamigos-tips.zip"]
+resourcePacks:["vanilla","fabric","file/verticamigos-tips.zip","continuity:default","continuity:glass_pane_culling_fix"]
 incompatibleResourcePacks:["emiffect","emiprofessions","gouge","remi","yet_another_config_lib_v3","zipline"]
 lastServer:
 lang:en_us

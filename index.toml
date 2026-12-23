@@ -182,7 +182,7 @@ hash = "7588e4725aca888818cf7b9f6e1216f130fa047a92c47fc0042855ac5e319ce5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "0a2dcd20e793598fdb992f06fe72346738879b7cf5398509a291596d903418e7"
+hash = "c545b7d8cb9ff52451f4586815e6551adb4f7b70d7aed0ec1b8fac5862f36ca1"
 
 [[files]]
 file = "config/yosbr/servers.dat"
