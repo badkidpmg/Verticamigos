@@ -26,7 +26,7 @@ hash = "c9f141f6dc7f3e2b4720c02f84d4504e1a7e958193b597289eefe555fccf1825"
 
 [[files]]
 file = "config/connectiblechains.json"
-hash = "4d3f8b7ab1872e0efe919d17bced12cbf2e14c1c0ceb8623e3d371018a7087c7"
+hash = "fd4c41c89b377e116b930a7f77a6109b97543742623828226981ba2c99d820a4"
 
 [[files]]
 file = "config/crouch_cushion.properties"

@@ -1,6 +1,6 @@
 {
   "chainHangAmount": 8.0,
-  "maxChainRange": 128,
+  "maxChainRange": 200,
   "quality": 4,
   "showToolTip": true,
   "showRangeWarningHud": true,
