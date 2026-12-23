@@ -945,6 +945,11 @@ hash = "31bf363fbdfaecb02ecf7a2de3c530215ea16583e92479043a5f704f6104f0f3"
 metafile = true
 
 [[files]]
+file = "mods/villager-converting.pw.toml"
+hash = "6c1b1b14d3d227ddcd31606be04511705ba43e5107540d5640e3135c36967125"
+metafile = true
+
+[[files]]
 file = "mods/visible-toggle-sprint.pw.toml"
 hash = "85fdd902ac902894585c3cfb0cb8464a57f84380ed12a81c62eac55dc850a2f1"
 metafile = true
