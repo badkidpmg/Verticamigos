@@ -22,7 +22,7 @@ buttons = true
 help = true
 
 [rendering]
-detailed = true
+detailed = false
 heightShading = true
 daylightCycle = true
 worldMap = true
