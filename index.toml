@@ -941,7 +941,7 @@ metafile = true
 
 [[files]]
 file = "mods/verticamigos-companion.pw.toml"
-hash = "31bf363fbdfaecb02ecf7a2de3c530215ea16583e92479043a5f704f6104f0f3"
+hash = "8ba4e3e3a5525389fe938a7403f2fef2547cb50629b433b63b5006b3610283a9"
 metafile = true
 
 [[files]]
@@ -1021,7 +1021,7 @@ metafile = true
 
 [[files]]
 file = "prismpack/Verticamigos.zip"
-hash = "6cf8c63c97cdcc47575e7e2618e082a36b95767e4fbe222216237f65c8dc6ec6"
+hash = "504537673ee561ad8059f535148850d9ea287685870f0a24af18a159cb4c27e4"
 
 [[files]]
 file = "resourcepacks/verticamigos-tips.zip"
